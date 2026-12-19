@@ -4,165 +4,122 @@
 
 **Curated by Discord: `mth.blnn`**
 
-*Every plugin, skill, agent and command I use across **Claude Code**, **Codex**, **OpenCode** and **Antigravity** - plus the MCP server configs they ship with - is archived in this public repo and reinstallable in minutes. It also works as a Claude Code marketplace.*
+*Every plugin, skill, agent, and command I use across **Claude Code**, **Codex** (ChatGPT), **OpenCode**, and **Antigravity / Antigravity IDE** is archived in this public repo. Give the link to your AI agent and it installs everything for you.*
 
 [![Claude Plugins](https://img.shields.io/badge/Claude_Plugins-475-F97316?style=for-the-badge&logo=anthropic&logoColor=white)](https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity)
 [![Skills](https://img.shields.io/badge/Skills-8%2C538-14B8A6?style=for-the-badge)](https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity)
 [![MCP Servers](https://img.shields.io/badge/MCP_Servers-40-8B5CF6?style=for-the-badge)](#mcp-servers--api-keys)
-[![Files](https://img.shields.io/badge/Files-83%2C588-14B8A6?style=for-the-badge)](https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity)
+[![Files](https://img.shields.io/badge/Files-85%2C634-14B8A6?style=for-the-badge)](https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity)
 [![Discord](https://img.shields.io/badge/Discord-mth.blnn-8B5CF6?style=for-the-badge&logo=discord&logoColor=white)](https://github.com/mthblnnn)
 
 ![Best All Plugins & Skills for Claude Code, Codex, OpenCode and Antigravity](assets/banner.svg)
 
-<img src="assets/icons/claude.svg" width="26" alt="Claude"> &nbsp;&nbsp; <img src="assets/icons/codex.svg" width="26" alt="Codex"> &nbsp;&nbsp; <img src="assets/icons/opencode.svg" width="26" alt="OpenCode"> &nbsp;&nbsp; <img src="assets/icons/google.svg" width="26" alt="Antigravity">
+<img src="assets/icons/claude.svg" width="26" alt="Claude"> &nbsp;&nbsp; <img src="assets/icons/openai.svg" width="26" alt="ChatGPT Codex"> &nbsp;&nbsp; <img src="assets/icons/opencode.svg" width="26" alt="OpenCode"> &nbsp;&nbsp; <img src="assets/icons/google.svg" width="26" alt="Antigravity">
 
 </div>
-
-## Quick Start
-
-**Claude Code** - marketplace:
-
-```text
-/plugin marketplace add mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity
-/plugin install superpowers@best-all-plugins
-```
-
-**Codex, OpenCode and Antigravity** - PowerShell, from the repo root:
-
-```powershell
-# Codex (then enable the plugin in ~/.codex/config.toml)
-Copy-Item -Recurse "codex\plugins\kova-claude-ports\*" "$env:USERPROFILE\.codex\plugins\cache\"
-
-# OpenCode
-Copy-Item -Recurse "opencode\skills\*" "$env:USERPROFILE\.config\opencode\skills\"
-
-# Antigravity
-Copy-Item -Recurse "claude\skills\*" "$env:USERPROFILE\.gemini\config\skills\"
-```
-
-Then type `/plugin` to browse everything. All plugin names: [`claude/INVENTORY.md`](claude/INVENTORY.md).
-
-After installing, plugins load at the next session start (or run `/reload-plugins`). Update the archive with `/plugin marketplace update best-all-plugins`, remove a plugin with `/plugin uninstall <name>`. Only add the **repository root** as a marketplace - some plugins contain their own nested marketplace files. Note the first clone is heavy (~2 GB including git history, 83k+ files).
 
 > [!IMPORTANT]
 > **THIRD-PARTY CONTENT.** Every plugin comes from a public marketplace and belongs to its original authors (see [CREDITS.md](CREDITS.md)); each stays under its own license. A secret scan found no real credentials - only placeholder examples in docs and tests - and no personal settings, tokens or API keys are included.
 
-## Prerequisites
+---
 
-- **Git** (to clone) and optionally **npm / npx** (some plugins and MCP servers need them).
-- `node_modules`, Python virtualenvs and `.env` files are **not** included in this archive: run `npm install` inside a plugin folder if it needs dependencies.
-- Run every command below from the repository root (after cloning).
+## 🤖 Install With Your AI (Recommended)
 
-```powershell
-git clone https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity
+Copy the prompt that matches your tool, paste it in a new conversation with the GitHub link - the agent does every copy for you.
+
+### <img src="assets/icons/claude.svg" width="18" alt=""> Claude Code
+
+```text
+Install all Claude Code plugins from https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity
+
+1. Run: /plugin marketplace add mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity
+2. Then install every plugin listed in claude/INVENTORY.md from the "best-all-plugins" marketplace.
+3. At the end, tell me what you installed and what needs an API key.
+```
+
+### <img src="assets/icons/openai.svg" width="18" alt=""> ChatGPT / Codex
+
+```text
+Install all Codex plugins from https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity
+
+1. Copy codex/plugins/kova-claude-ports/* into ~/.codex/plugins/cache/ (keep the <plugin>/<version>/ layout).
+2. Enable each plugin in ~/.codex/config.toml, e.g. [plugins."<name>@kova-claude-ports"] enabled = true
+3. Restart Codex and list what you installed. Do not copy the openai-* folders, Codex manages them itself.
+```
+
+### <img src="assets/icons/opencode.svg" width="18" alt=""> OpenCode
+
+```text
+Install all OpenCode skills, agents and commands from https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity
+
+Copy:
+- opencode/skills/*   into ~/.config/opencode/skills/
+- opencode/agents/*   into ~/.config/opencode/agents/
+- opencode/commands/* into ~/.config/opencode/commands/
+
+Then list what you installed. No restart is needed.
+```
+
+### <img src="assets/icons/google.svg" width="18" alt=""> Antigravity / Antigravity IDE
+
+```text
+Install all Antigravity skills from https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity
+
+1. Copy antigravity/plugins/best-all-skills/skills/* into ~/.gemini/config/skills/
+2. Merge antigravity/mcp_config.json into ~/.gemini/config/mcp_config.json (replace C:\Users\<you> with my home path).
+3. Copy antigravity/workflows/*.md into ~/.gemini/config/global_workflows/
+4. Restart Antigravity and list what you installed.
 ```
 
 ---
 
-## Step-by-Step Installation
+## 📊 Stats Per Tool
 
-### <img src="assets/icons/claude.svg" width="20" alt=""> Claude Code - Marketplace (Recommended)
+| Tool | Plugins | Skills | Other | MCP servers | Files | Marketplace |
+|---|---|---|---|---|---|---|
+| <img src="assets/icons/claude.svg" width="14" alt=""> **Claude Code** | 475 entries | **8,538** | 1,121 commands · 793 agents · 42 hook configs | **40+** (32 configs) | 71,913 | ✅ **Yes** - `best-all-plugins` |
+| <img src="assets/icons/openai.svg" width="14" alt=""> **ChatGPT / Codex** | 22 ports + 3 OpenAI-managed groups | **207** | plugins enabled via `config.toml` | **5** (`codex_app`, `cua_repl`, `figma`, `heygen`, `higgsfield`) | 6,324 | ❌ No - manual copy |
+| <img src="assets/icons/opencode.svg" width="14" alt=""> **OpenCode** | - | **128** folders (143 files) | 27 agents · 85 commands | configured in `opencode.json` (not exported) | 5,330 | ❌ No - manual copy |
+| <img src="assets/icons/google.svg" width="14" alt=""> **Antigravity / IDE** | 1 plugin (`best-all-skills`) | **186** in plugin · 820 listed | 3 workflow examples | **26** (example config) | 2,049 | ⚠️ Plugin folder format |
+| **Total** | | | | | **85,634** | |
 
-1. Open Claude Code.
-2. Register this repository as a marketplace:
-
-```text
-/plugin marketplace add mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity
-```
-
-3. Install any plugin by name:
-
-```text
-/plugin install superpowers@best-all-plugins
-```
-
-4. Browse interactively with `/plugin`.
+## 🛠️ Or Do It Yourself
 
 <details>
-<summary><b>Claude Code - manual copy (one skill)</b></summary>
+<summary><b>Raw commands (PowerShell / bash)</b></summary>
 
 ```powershell
-# Windows
-Copy-Item -Recurse "claude\plugins\<marketplace>\<plugin>\<version>\skills\<skill>" "$env:USERPROFILE\.claude\skills\"
-```
+# Claude Code - inside Claude Code:
+# /plugin marketplace add mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity
+# /plugin install <name>@best-all-plugins
 
-```bash
-# macOS / Linux
-cp -r claude/plugins/<marketplace>/<plugin>/<version>/skills/<skill> ~/.claude/skills/
-```
-
-</details>
-
-<details>
-<summary><b><img src="assets/icons/codex.svg" width="16" alt=""> Codex</b></summary>
-
-```powershell
-# Windows - only the community ports; the openai-* folders are managed by Codex itself
+# Codex
 Copy-Item -Recurse "codex\plugins\kova-claude-ports\*" "$env:USERPROFILE\.codex\plugins\cache\"
-```
 
-```bash
-# macOS / Linux
-mkdir -p ~/.codex/plugins/cache
-cp -r codex/plugins/kova-claude-ports/* ~/.codex/plugins/cache/
-```
-
-Then enable each plugin in `~/.codex/config.toml` (or via the in-app plugin manager), e.g. `[plugins."<name>@kova-claude-ports"] enabled = true`, and restart Codex. Copying into the cache alone does not enable anything. Keep the versioned layout (`<plugin>/<version>/`): the version folder name must match the `version` field in `plugin.json`. These ports are skill-only plugins (no commands, agents or MCP).
-
-</details>
-
-<details>
-<summary><b><img src="assets/icons/opencode.svg" width="16" alt=""> OpenCode</b></summary>
-
-```powershell
-# Windows
+# OpenCode
 Copy-Item -Recurse "opencode\skills\*"   "$env:USERPROFILE\.config\opencode\skills\"
 Copy-Item -Recurse "opencode\agents\*"   "$env:USERPROFILE\.config\opencode\agents\"
 Copy-Item -Recurse "opencode\commands\*" "$env:USERPROFILE\.config\opencode\commands\"
+
+# Antigravity
+Copy-Item -Recurse "antigravity\plugins\best-all-skills\skills\*" "$env:USERPROFILE\.gemini\config\skills\"
 ```
 
 ```bash
 # macOS / Linux
-mkdir -p ~/.config/opencode/skills ~/.config/opencode/agents ~/.config/opencode/commands
+git clone https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity
+cd Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity
+mkdir -p ~/.codex/plugins/cache ~/.config/opencode/{skills,agents,commands} ~/.gemini/config/skills
+cp -r codex/plugins/kova-claude-ports/* ~/.codex/plugins/cache/
 cp -r opencode/skills/*   ~/.config/opencode/skills/
 cp -r opencode/agents/*   ~/.config/opencode/agents/
 cp -r opencode/commands/* ~/.config/opencode/commands/
+cp -r antigravity/plugins/best-all-skills/skills/* ~/.gemini/config/skills/
 ```
-
-No restart needed: OpenCode reloads skills, agents, commands and config automatically (`/reload` forces it). It also reads `~/.claude/skills` as a compatibility source. MCP servers for OpenCode are configured in `~/.config/opencode/opencode.json` (`mcp.servers`), not in these folders.
 
 </details>
 
-<details>
-<summary><b><img src="assets/icons/google.svg" width="16" alt=""> Antigravity / Antigravity IDE</b></summary>
-
-```powershell
-# Windows
-Copy-Item -Recurse "claude\skills\*" "$env:USERPROFILE\.gemini\config\skills\"
-```
-
-```bash
-# macOS / Linux
-cp -r claude/skills/* ~/.gemini/config/skills/
-```
-
-Restart Antigravity afterwards. Full guide, MCP config example and skill list: [`antigravity/README.md`](antigravity/README.md).
-
-</details>
-
----
-
-## What's Inside (Real Numbers)
-
-| Tool | Content | Numbers |
-|---|---|---|
-| <img src="assets/icons/claude.svg" width="16" alt=""> **Claude Code** (`claude/`) | 475 marketplace entries | **8,538 skills** (SKILL.md), **1,121 commands**, **793 agents**, **40+ MCP servers** declared (32 configs + 5 in Codex), **42 hook configs** - 71,913 files |
-| <img src="assets/icons/codex.svg" width="16" alt=""> **Codex** (`codex/`) | installed plugins | **207 SKILL.md** - 6,324 files |
-| <img src="assets/icons/opencode.svg" width="16" alt=""> **OpenCode** (`opencode/`) | skills, agents, commands | **128 skill folders** (143 SKILL.md), **27 agents**, **85 commands** - 5,330 files |
-| <img src="assets/icons/google.svg" width="16" alt=""> **Antigravity** (`antigravity/`) | install guide, MCP config, skill list | **820 skills** listed, `mcp_config.json` example |
-| **Total** | all tools | **83,588 files** |
-
-## MCP Servers & API Keys
+## 🔌 MCP Servers & API Keys
 
 Some plugins bundle MCP servers (`.mcp.json`). They work out of the box when no key is needed; otherwise:
 
@@ -172,54 +129,38 @@ Some plugins bundle MCP servers (`.mcp.json`). They work out of the box when no 
 | pr-spec-analyzer | `GITHUB_TOKEN` |
 | databricks-workspace-mcp | Databricks credentials |
 | slack | `SLACK_*` |
+| figma, heygen, higgsfield (Codex) | provider account / OAuth |
 
-Financial servers (daloopa, morningstar, factset, pitchbook, and others) require an OAuth login on first use.
+Financial servers (daloopa, morningstar, factset, pitchbook, and others) require an OAuth login on first use. Remote servers need internet access and may ask you to sign in.
 
-## Troubleshooting
+## ⚠️ Known Limitations (Detailed)
 
-- **A plugin doesn't appear in Claude Code**: register the marketplace (`/plugin marketplace add ...`) before `/plugin install <name>@best-all-plugins`.
-- **A skill is missing after a manual copy**: the folder must contain a `SKILL.md` with YAML frontmatter (`name:` and `description:`); then restart the tool.
-- **A plugin fails to start**: it probably needs npm dependencies - run `npm install` in its folder.
-- **An MCP server fails**: it likely needs an API key (table above) or the external service is unreachable.
-- **Hooks don't fire outside Claude Code**: expected, since hooks are a Claude Code feature.
-
-## Repository Structure
-
-```text
-.
-+-- .claude-plugin/
-|   +-- marketplace.json      <-- [MANIFEST] This repo IS a Claude Code marketplace
-+-- claude/
-|   +-- plugins/              <-- [475 PLUGINS] Grouped by original marketplace
-|   +-- skills/               <-- [186 STANDALONE SKILLS] Outside plugins (185 with SKILL.md)
-|   +-- commands/             <-- [COMMANDS] Global commands
-|   +-- INVENTORY.md          <-- Full plugin list with descriptions
-+-- codex/
-|   +-- plugins/              <-- Codex plugins
-|   +-- INVENTORY.md          <-- Plugin list
-+-- opencode/
-|   +-- skills/ / agents/ / commands/
-|   +-- INVENTORY.md          <-- Skills, agents and commands list
-+-- antigravity/
-|   +-- README.md             <-- Install guide for Antigravity + Antigravity IDE
-|   +-- mcp_config.json       <-- MCP servers example (no secrets)
-|   +-- SKILLS.md             <-- List of the 820 installed skills
-+-- assets/
-|   +-- banner.svg
-|   +-- icons/                <-- Real brand icons
-+-- CREDITS.md                <-- Original authors and sources
-+-- NOTICE                    <-- Licensing notice
-+-- README.md
-```
-
-## Known Limitations
-
-- **Hooks** target Claude Code (one bundled plugin also ships Cursor hooks).
+- **Two kinds of content**: plugins are full packages (skills + commands + agents + hooks + MCP), while plain skills are just `SKILL.md` + reference files.
+- **Dependencies**: `node_modules` and Python virtualenvs are not included. A plugin whose MCP server or scripts need npm packages will fail until you run `npm install` in its folder.
+- **Hooks** only run in Claude Code (one bundled plugin also ships Cursor hooks).
+- **Commands**: syntax like `$ARGUMENTS` and frontmatter is Claude Code / OpenCode specific - other tools ignore it.
+- **Codex**: copying into the cache does not enable a plugin, you must enable it in `config.toml` (or the in-app manager). The `openai-*` folders are managed by Codex itself and get stale if you copy them by hand.
+- **Antigravity**: no public marketplace - skills are read from `~/.gemini/config/skills/`, MCP from `~/.gemini/config/mcp_config.json`, workflows from `~/.gemini/config/global_workflows/`. The MCP example config contains `C:\Users\<you>` placeholders and paths that must exist on your machine.
+- **MCP servers** may need API keys, OAuth, a running local service (dolt, databricks...) or internet access. Some remote endpoints may be down.
 - **Licenses**: 117 of the 475 plugin folders ship no license file - check the original marketplace in [CREDITS.md](CREDITS.md).
-- **Commands**: syntax (`$ARGUMENTS`, frontmatter) depends on the tool.
-- Some skills assume specific tooling (Git, Python, `npx`, and others). Check their `SKILL.md`.
+- **Windows specifics**: some hooks/scripts are bash scripts and need Git Bash or WSL; paths with spaces can break unquoted `${CLAUDE_PLUGIN_ROOT}` usages.
+- **Size**: the first clone is heavy (~2 GB with git history, 85k+ files) - use `git clone --depth 1` for a fast clone.
+- **Skills assume tooling**: Git, Python, Node/`npx`, `uv`... Check each `SKILL.md` for its prerequisites.
+- Some plugins are experiments or outdated - every plugin stays exactly as its author published it.
 
-## Credits
+## 🩺 Troubleshooting
+
+- **A plugin doesn't appear in Claude Code**: register the marketplace first (`/plugin marketplace add ...`), then `/plugin install <name>@best-all-plugins`; run `/reload-plugins` or restart Claude Code.
+- **A skill is missing after a copy**: the folder must contain `SKILL.md` with YAML frontmatter (`name:` and `description:`); restart the tool afterwards.
+- **A plugin fails to start**: run `npm install` in its folder, check that `node -v` works, and read its `README`.
+- **An MCP server fails**: give it its API key (see the table), check internet access, or remove it from your MCP config if the service is gone.
+- **Codex shows no plugin**: enable it in `config.toml` (`[plugins."<name>@kova-claude-ports"] enabled = true`) and restart.
+- **Antigravity ignores a skill**: verify the path is exactly `~/.gemini/config/skills/<name>/SKILL.md` and restart Antigravity.
+- **Long paths on Windows**: enable long path support (`git config core.longpaths true`) and clone into a short path like `C:\dev\`.
+- **PowerShell blocks a script**: `Set-ExecutionPolicy Bypass -Scope Process` in the current terminal only.
+- **Invalid JSON after editing a config**: validate it (`Get-Content file.json | ConvertFrom-Json`) before restarting the tool.
+
+## 🙏 Credits
 
 <div align="center">
 

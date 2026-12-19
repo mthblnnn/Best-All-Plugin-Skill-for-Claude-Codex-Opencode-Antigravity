@@ -1,0 +1,23 @@
+{
+  "name": "best-all-skills",
+  "displayName": "Best All Skills",
+  "version": "1.0.0",
+  "description": "186 standalone skills archived from Claude Code, ready to use in Antigravity and Antigravity IDE.",
+  "author": {
+    "name": "mth.blnn",
+    "url": "https://github.com/mthblnnn"
+  },
+  "homepage": "https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity",
+  "keywords": [
+    "skills",
+    "claude-code",
+    "antigravity",
+    "agent-skills"
+  ],
+  "category": "Developer Tools",
+  "suggestedPrompts": [
+    "List the skills you have and what each one does",
+    "Use the brainstorming skill before we start this feature",
+    "Apply the code review skill to this diff"
+  ]
+}
