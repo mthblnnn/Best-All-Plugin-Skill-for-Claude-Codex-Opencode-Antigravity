@@ -14,7 +14,7 @@
 
 ![Best All Plugins & Skills for Claude Code, Codex, OpenCode and Antigravity](assets/banner.svg)
 
-<img src="assets/icons/claude.svg" width="26" alt="Claude"> &nbsp;&nbsp; <img src="assets/icons/openai.svg" width="26" alt="ChatGPT Codex"> &nbsp;&nbsp; <img src="assets/icons/opencode.svg" width="26" alt="OpenCode"> &nbsp;&nbsp; <img src="assets/icons/google.svg" width="26" alt="Antigravity">
+<img src="assets/icons/claude.svg" width="26" alt="Claude"> &nbsp;&nbsp; <img src="assets/icons/openai-white.svg" width="26" alt="ChatGPT Codex"> &nbsp;&nbsp; <img src="assets/icons/opencode.svg" width="26" alt="OpenCode"> &nbsp;&nbsp; <img src="assets/icons/google.svg" width="26" alt="Antigravity">
 
 </div>
 
@@ -37,7 +37,7 @@ Install all Claude Code plugins from https://github.com/mthblnnn/Best-All-Plugin
 3. At the end, tell me what you installed and what needs an API key.
 ```
 
-### <img src="assets/icons/openai.svg" width="18" alt=""> ChatGPT / Codex
+### <img src="assets/icons/openai-white.svg" width="18" alt=""> ChatGPT / Codex
 
 ```text
 Install all Codex plugins from https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity
@@ -80,7 +80,7 @@ Install all Antigravity skills from https://github.com/mthblnnn/Best-All-Plugin-
 | Tool | Plugins | Skills | Other | MCP servers | Files | Marketplace |
 |---|---|---|---|---|---|---|
 | <img src="assets/icons/claude.svg" width="14" alt=""> **Claude Code** | 475 entries | **8,538** | 1,121 commands · 793 agents · 42 hook configs | **40+** (32 configs) | 71,826 | ✅ **Yes** - `best-all-plugins` |
-| <img src="assets/icons/openai.svg" width="14" alt=""> **ChatGPT / Codex** | 22 ports + 3 OpenAI-managed groups | **207** | plugins enabled via `config.toml` | **5** (`codex_app`, `cua_repl`, `figma`, `heygen`, `higgsfield`) | 6,315 | ❌ No - manual copy |
+| <img src="assets/icons/openai-white.svg" width="14" alt=""> **ChatGPT / Codex** | 22 ports + 3 OpenAI-managed groups | **207** | plugins enabled via `config.toml` | **5** (`codex_app`, `cua_repl`, `figma`, `heygen`, `higgsfield`) | 6,315 | ❌ No - manual copy |
 | <img src="assets/icons/opencode.svg" width="14" alt=""> **OpenCode** | - | **128** folders (143 SKILL.md files) | 27 agents · 85 commands | configured in `opencode.json` (not exported) | 5,323 | ❌ No - manual copy |
 | <img src="assets/icons/google.svg" width="14" alt=""> **Antigravity / IDE** | 1 plugin (`best-all-skills`) | **185** in plugin · 820 listed | 3 workflow examples | **26** (example config) | 2,047 | ⚠️ Plugin folder format |
 | **Total** | | | | | **85,529** | |
