@@ -9,7 +9,7 @@
 [![Claude Plugins](https://img.shields.io/badge/Claude_Plugins-475-F97316?style=for-the-badge&logo=anthropic&logoColor=white)](https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity)
 [![Skills](https://img.shields.io/badge/Skills-8%2C538-14B8A6?style=for-the-badge)](https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity)
 [![MCP Servers](https://img.shields.io/badge/MCP_Servers-40%2B-8B5CF6?style=for-the-badge)](#mcp-servers--api-keys)
-[![Files](https://img.shields.io/badge/Files-85%2C634-14B8A6?style=for-the-badge)](https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity)
+[![Files](https://img.shields.io/badge/Files-85%2C529-14B8A6?style=for-the-badge)](https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity)
 [![Discord](https://img.shields.io/badge/Discord-mth.blnn-8B5CF6?style=for-the-badge&logo=discord&logoColor=white)](https://github.com/mthblnnn)
 
 ![Best All Plugins & Skills for Claude Code, Codex, OpenCode and Antigravity](assets/banner.svg)
@@ -42,7 +42,7 @@ Install all Claude Code plugins from https://github.com/mthblnnn/Best-All-Plugin
 ```text
 Install all Codex plugins from https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity
 
-1. Copy codex/plugins/kova-claude-ports/* into ~/.codex/plugins/cache/ (keep the <plugin>/<version>/ layout).
+1. Copy the whole codex/plugins/kova-claude-ports folder into ~/.codex/plugins/cache/ so you get ~/.codex/plugins/cache/kova-claude-ports/<plugin>/<version>/.
 2. Enable each plugin in ~/.codex/config.toml:
    [plugins."<name>@kova-claude-ports"]
    enabled = true
@@ -79,11 +79,11 @@ Install all Antigravity skills from https://github.com/mthblnnn/Best-All-Plugin-
 
 | Tool | Plugins | Skills | Other | MCP servers | Files | Marketplace |
 |---|---|---|---|---|---|---|
-| <img src="assets/icons/claude.svg" width="14" alt=""> **Claude Code** | 475 entries | **8,538** | 1,121 commands · 793 agents · 42 hook configs | **40+** (32 configs) | 71,913 | ✅ **Yes** - `best-all-plugins` |
-| <img src="assets/icons/openai.svg" width="14" alt=""> **ChatGPT / Codex** | 22 ports + 3 OpenAI-managed groups | **207** | plugins enabled via `config.toml` | **5** (`codex_app`, `cua_repl`, `figma`, `heygen`, `higgsfield`) | 6,324 | ❌ No - manual copy |
-| <img src="assets/icons/opencode.svg" width="14" alt=""> **OpenCode** | - | **128** folders (143 SKILL.md files) | 27 agents · 85 commands | configured in `opencode.json` (not exported) | 5,330 | ❌ No - manual copy |
-| <img src="assets/icons/google.svg" width="14" alt=""> **Antigravity / IDE** | 1 plugin (`best-all-skills`) | **186** in plugin · 820 listed | 3 workflow examples | **26** (example config) | 2,049 | ⚠️ Plugin folder format |
-| **Total** | | | | | **85,634** | |
+| <img src="assets/icons/claude.svg" width="14" alt=""> **Claude Code** | 475 entries | **8,538** | 1,121 commands · 793 agents · 42 hook configs | **40+** (32 configs) | 71,826 | ✅ **Yes** - `best-all-plugins` |
+| <img src="assets/icons/openai.svg" width="14" alt=""> **ChatGPT / Codex** | 22 ports + 3 OpenAI-managed groups | **207** | plugins enabled via `config.toml` | **5** (`codex_app`, `cua_repl`, `figma`, `heygen`, `higgsfield`) | 6,315 | ❌ No - manual copy |
+| <img src="assets/icons/opencode.svg" width="14" alt=""> **OpenCode** | - | **128** folders (143 SKILL.md files) | 27 agents · 85 commands | configured in `opencode.json` (not exported) | 5,323 | ❌ No - manual copy |
+| <img src="assets/icons/google.svg" width="14" alt=""> **Antigravity / IDE** | 1 plugin (`best-all-skills`) | **185** in plugin · 820 listed | 3 workflow examples | **26** (example config) | 2,047 | ⚠️ Plugin folder format |
+| **Total** | | | | | **85,529** | |
 
 ## Or Do It Yourself
 
@@ -98,7 +98,7 @@ New-Item -ItemType Directory -Force "$env:USERPROFILE\.codex\plugins\cache","$en
 # /plugin install <name>@best-all-plugins
 
 # Codex
-Copy-Item -Recurse "codex\plugins\kova-claude-ports\*" "$env:USERPROFILE\.codex\plugins\cache\"
+Copy-Item -Recurse "codex\plugins\kova-claude-ports" "$env:USERPROFILE\.codex\plugins\cache\"
 
 # OpenCode
 Copy-Item -Recurse "opencode\skills\*"   "$env:USERPROFILE\.config\opencode\skills\"
@@ -114,7 +114,7 @@ Copy-Item -Recurse "antigravity\plugins\best-all-skills\skills\*" "$env:USERPROF
 git clone https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity
 cd Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity
 mkdir -p ~/.codex/plugins/cache ~/.config/opencode/{skills,agents,commands} ~/.gemini/config/skills
-cp -r codex/plugins/kova-claude-ports/* ~/.codex/plugins/cache/
+cp -r codex/plugins/kova-claude-ports ~/.codex/plugins/cache/
 cp -r opencode/skills/*   ~/.config/opencode/skills/
 cp -r opencode/agents/*   ~/.config/opencode/agents/
 cp -r opencode/commands/* ~/.config/opencode/commands/

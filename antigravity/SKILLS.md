@@ -2,7 +2,7 @@
 
 820 skills installed in `~/.gemini/config/skills/` (one folder per skill, each with a `SKILL.md`).
 
-Every one of them comes from `claude/` in this repo - see `claude/INVENTORY.md` for the source plugin.
+They were installed from the plugin collection in this repo - see `claude/INVENTORY.md` for the source plugin (a few may come from other sources).
 
 ```text
 2026
