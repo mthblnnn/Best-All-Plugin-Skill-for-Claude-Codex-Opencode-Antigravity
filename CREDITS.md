@@ -1,6 +1,6 @@
-﻿# Crédits et sources
+﻿# Credits & sources
 
-Marketplaces d'origine des plugins de ce dépôt :
+Original marketplaces for the plugins in this repository:
 
 | Marketplace | Source |
 |---|---|
@@ -27,4 +27,4 @@ Marketplaces d'origine des plugins de ce dépôt :
 | piercelamb-plugins | https://github.com/piercelamb/deep-project |
 | thedotmack | https://github.com/thedotmack/claude-mem |
 
-Chaque plugin appartient à ses auteurs d'origine et reste sous sa licence d'origine.
+Every plugin belongs to its original authors and stays under its original license.

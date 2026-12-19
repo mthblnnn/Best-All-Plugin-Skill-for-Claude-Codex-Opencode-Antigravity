@@ -1,8 +1,8 @@
-# Inventaire des plugins
+# Plugin inventory
 
-Total : 476 plugins.
+Total: 476 plugins.
 
-| Marketplace | Plugin | Version | Source d'installation |
+| Marketplace | Plugin | Version | Install source |
 |---|---|---|---|
 | agentic-awesome-skills | `agentic-awesome-skills` | 22.7.0 | `./claude/plugins/agentic-awesome-skills/agentic-awesome-skills/22.7.0` |
 | anthropic-agent-skills | `academy-guide` | c82f95bc9d46 | `./claude/plugins/anthropic-agent-skills/academy-guide/c82f95bc9d46` |

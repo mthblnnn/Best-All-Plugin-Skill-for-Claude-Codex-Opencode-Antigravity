@@ -1,21 +1,96 @@
+<div align="center">
+
 # Best All Plugin / Skill for Claude / Codex / OpenCode
 
-Tous mes plugins, skills, agents, commandes et serveurs MCP pour **Claude Code**, **Codex** et **OpenCode**, sauvegardés ici et réinstallables en quelques commandes. Bonus : compatible **Antigravity**.
+**Curated by Discord: `mth.blnn`**
 
-> Dépôt : `mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode`
+[![Plugins](https://img.shields.io/badge/Claude%20Plugins-476-F97316?style=for-the-badge)](https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode)
+[![Skills](https://img.shields.io/badge/Skills-8%2C538-14B8A6?style=for-the-badge)](https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode)
+[![Tools](https://img.shields.io/badge/Tools-Claude%20%C2%B7%20Codex%20%C2%B7%20OpenCode-8B5CF6?style=for-the-badge)](https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode)
+[![MCP](https://img.shields.io/badge/MCP%20Servers-32-0EA5E9?style=for-the-badge)](https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode)
+[![Files](https://img.shields.io/badge/Files-83%2C569-10B981?style=for-the-badge)](https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode)
+[![Discord](https://img.shields.io/badge/Discord-mth.blnn-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode)
+
+*Every plugin, skill, agent, command and MCP server I use across **Claude Code**, **Codex** and **OpenCode** - archived in one public repo and reinstallable in minutes. Bonus: **Antigravity-ready**.*
+
+[**Get the Files**](https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode) · [**Installation Guide**](#-step-by-step-installation) · [**What's Inside**](#-whats-inside-real-numbers) · [**MCP Servers**](#-mcp-servers--api-keys) · [**Troubleshooting**](#-troubleshooting)
+
+![Banner](assets/banner.svg)
+
+</div>
+
+> [!IMPORTANT]
+> **THIRD-PARTY CONTENT - NO CREDENTIALS INSIDE.** Every plugin here comes from public marketplaces and their original authors (see [CREDITS.md](CREDITS.md)); each one stays under its own license. No personal settings, tokens or API keys are included.
+
+> [!NOTE]
+> `node_modules`, Python virtualenvs and `.env` files are excluded from the export. If a plugin needs npm dependencies, run `npm install` inside its folder.
 
 ---
 
-## 🚀 Installation rapide
+## What's Inside (Real Numbers)
 
-### Claude Code
+| Tool | Content | Numbers |
+|---|---|---|
+| **Claude Code** (`claude/`) | 476 full plugins | **8,538 skills** (SKILL.md), **1,121 commands**, **793 agents**, **32 MCP servers** (`.mcp.json`), **42 hooks** - 71,913 files |
+| **Codex** (`codex/`) | installed plugins | 6,323 files |
+| **OpenCode** (`opencode/`) | skills, agents, commands | **128 skills**, **27 agents**, **85 commands** - 5,329 files |
+| **Total** | | **83,569 files** |
 
+---
+
+## Repository Structure
+
+```text
+.
++-- .claude-plugin/
+|   +-- marketplace.json      <-- [MANIFEST] This repo IS a Claude Code marketplace
++-- claude/
+|   +-- plugins/              <-- [476 PLUGINS] Grouped by original marketplace
+|   +-- skills/               <-- [186 SKILLS] Installed outside plugins
+|   +-- commands/             <-- [COMMANDS] Global commands
+|   +-- INVENTORY.md          <-- Full plugin list with descriptions
++-- codex/
+|   +-- plugins/              <-- Codex plugins
++-- opencode/
+|   +-- skills/ / agents/ / commands/
++-- assets/
+|   +-- banner.svg
++-- CREDITS.md                <-- Original authors and sources
++-- README.md
 ```
+
+---
+
+## Step-by-Step Installation
+
+### Claude Code (Marketplace - Recommended)
+
+1. Open Claude Code.
+2. Register this repository as a marketplace:
+
+```text
 /plugin marketplace add mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode
+```
+
+3. Install any plugin by name (full list in [`claude/INVENTORY.md`](claude/INVENTORY.md)):
+
+```text
 /plugin install superpowers@best-all-plugins
 ```
 
-Ou tape `/plugin` pour parcourir et installer la liste interactivement. Tous les noms sont dans [`claude/INVENTORY.md`](claude/INVENTORY.md).
+4. Or just type `/plugin` to browse everything interactively.
+
+### Claude Code (Manual Copy)
+
+```powershell
+# Windows - copy one skill
+Copy-Item -Recurse "claude\plugins\<marketplace>\<plugin>\<version>\skills\<skill>" "$env:USERPROFILE\.claude\skills\"
+```
+
+```bash
+# macOS / Linux
+cp -r claude/plugins/<marketplace>/<plugin>/<version>/skills/<skill> ~/.claude/skills/
+```
 
 ### Codex
 
@@ -29,7 +104,7 @@ Copy-Item -Recurse "codex\plugins\*" "$env:USERPROFILE\.codex\plugins\cache\"
 cp -r codex/plugins/* ~/.codex/plugins/cache/
 ```
 
-Puis redémarre Codex.
+Restart Codex afterwards - plugins are picked up at launch.
 
 ### OpenCode
 
@@ -47,7 +122,9 @@ cp -r opencode/agents/*   ~/.config/opencode/agents/
 cp -r opencode/commands/* ~/.config/opencode/commands/
 ```
 
-### Antigravity (bonus)
+OpenCode reads three folders: `skills/<name>/SKILL.md`, `agents/*.md` and `commands/*.md`.
+
+### Antigravity (Bonus)
 
 ```powershell
 Copy-Item -Recurse "claude\skills\*" "$env:USERPROFILE\.gemini\config\skills\"
@@ -55,91 +132,40 @@ Copy-Item -Recurse "claude\skills\*" "$env:USERPROFILE\.gemini\config\skills\"
 
 ---
 
-## 📦 Ce qu'il y a dedans (chiffres réels)
+## MCP Servers & API Keys
 
-| Outil | Contenu | Chiffres |
-|---|---|---|
-| **Claude Code** (`claude/`) | 476 plugins complets | **8 538 skills** (SKILL.md), **1 121 commandes**, **793 agents**, **32 serveurs MCP** (`.mcp.json`), **42 hooks** - 71 913 fichiers |
-| **Codex** (`codex/`) | plugins installés | 6 323 fichiers |
-| **OpenCode** (`opencode/`) | skills, agents, commandes | **128 skills**, **27 agents**, **85 commandes** - 5 329 fichiers |
-| **Total** | | **83 569 fichiers** |
+Some plugins bundle MCP servers (`.mcp.json`). They work out of the box when no key is needed; otherwise:
 
----
-
-## 🧭 Structure du dépôt
-
-```
-.
-├── .claude-plugin/
-│   └── marketplace.json      # Manifeste : ce dépôt EST une marketplace Claude Code
-├── claude/
-│   ├── plugins/              # 476 plugins complets (par marketplace d'origine)
-│   ├── skills/               # 186 skills installés hors plugins
-│   ├── commands/             # commandes globales
-│   └── INVENTORY.md          # liste complète des plugins + descriptions
-├── codex/
-│   └── plugins/              # plugins Codex
-├── opencode/
-│   ├── skills/
-│   ├── agents/
-│   └── commands/
-├── CREDITS.md                # auteurs et sources d'origine
-└── README.md
-```
-
----
-
-## 📖 Tutos détaillés
-
-### Claude Code : marketplace ou copie manuelle
-
-**Option A - marketplace (recommandé)** : la commande `/plugin marketplace add` enregistre ce dépôt comme marketplace, puis `/plugin install <nom>@best-all-plugins` installe un plugin précis. `/plugin` ouvre le menu pour tout parcourir.
-
-**Option B - copie manuelle** d'un skill précis :
-
-```powershell
-Copy-Item -Recurse "claude\plugins\<marketplace>\<plugin>\<version>\skills\<skill>" "$env:USERPROFILE\.claude\skills\"
-```
-
-### Codex
-
-Le dossier `codex/plugins/` contient les plugins déjà installés sur ma machine. Colle-les dans `~/.codex/plugins/cache/` et redémarre Codex : il détecte les plugins au lancement.
-
-### OpenCode
-
-OpenCode lit trois dossiers de configuration :
-- `~/.config/opencode/skills/<nom>/SKILL.md` - skills
-- `~/.config/opencode/agents/*.md` - sous-agents
-- `~/.config/opencode/commands/*.md` - commandes slash
-
-Copie ce qui t'intéresse, redémarre OpenCode, c'est prêt.
-
----
-
-## 🔌 Serveurs MCP et clés API
-
-Certains plugins embarquent des serveurs MCP (`.mcp.json`). Ils marchent direct quand aucune clé n'est demandée ; sinon :
-
-| Serveur | Variable nécessaire |
+| Server | Required variable |
 |---|---|
 | perplexity | `PERPLEXITY_API_KEY` |
 | pr-spec-analyzer | `GITHUB_TOKEN` |
-| databricks-workspace-mcp | identifiants Databricks |
+| databricks-workspace-mcp | Databricks credentials |
 | slack | `SLACK_*` |
 
-Les serveurs financiers (daloopa, morningstar, factset, pitchbook…) demandent une connexion OAuth à la première utilisation.
+Financial servers (daloopa, morningstar, factset, pitchbook...) ask for an OAuth login on first use.
 
 ---
 
-## ⚠️ Limites connues
+## Troubleshooting
 
-- **`node_modules` non inclus** : si un plugin en a besoin, lance `npm install` dans son dossier.
-- **Hooks** : uniquement fonctionnels dans Claude Code.
-- **Commandes** : la syntaxe (`$ARGUMENTS`, frontmatter) dépend de l'outil.
-- Certains skills supposent des outils précis (Git, Python, `npx`…). Vérifie leur `SKILL.md`.
+- **A plugin doesn't appear in Claude Code**: make sure the marketplace is registered (`/plugin marketplace add ...`) before running `/plugin install <name>@best-all-plugins`.
+- **A skill is missing after a manual copy**: check that the folder contains a `SKILL.md` with a YAML frontmatter (`name:` and `description:`), then restart the tool.
+- **A plugin fails to start**: it probably needs npm dependencies - run `npm install` in its folder.
+- **An MCP server fails**: it likely needs an API key (see the table above) or the external service is unreachable.
+- **Hooks don't fire outside Claude Code**: expected, hooks are a Claude Code feature.
 
 ---
 
-## 🙏 Crédits
+## Known Limitations
 
-Tout ce contenu vient de marketplaces et d'auteurs tiers, je ne fais que l'archiver. Voir [CREDITS.md](CREDITS.md) - chaque plugin reste sous sa licence d'origine.
+- **`node_modules` not included**: install dependencies when a plugin needs them.
+- **Hooks** only work in Claude Code.
+- **Commands**: syntax (`$ARGUMENTS`, frontmatter) depends on the tool.
+- Some skills assume specific tooling (Git, Python, `npx`...). Check their `SKILL.md`.
+
+---
+
+## Credits
+
+All content belongs to its original authors - I only archive it. Full source list in [CREDITS.md](CREDITS.md). Thanks to every marketplace maintainer 🙏
