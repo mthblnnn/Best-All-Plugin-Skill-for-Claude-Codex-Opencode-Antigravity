@@ -4,12 +4,12 @@
 
 **Curated by Discord: `mth.blnn`**
 
-*Every plugin, skill, agent, command, and MCP server I use across **Claude Code**, **Codex**, **OpenCode**, and **Antigravity** is archived in this public repo and can be reinstalled in minutes. It also works as a Claude Code marketplace.*
+*Every plugin, skill, agent and command I use across **Claude Code**, **Codex**, **OpenCode** and **Antigravity** - plus the MCP server configs they ship with - is archived in this public repo and reinstallable in minutes. It also works as a Claude Code marketplace.*
 
-[![Claude Plugins](https://img.shields.io/badge/Claude_Plugins-476-F97316?style=for-the-badge&logo=anthropic&logoColor=white)](https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode)
+[![Claude Plugins](https://img.shields.io/badge/Claude_Plugins-475-F97316?style=for-the-badge&logo=anthropic&logoColor=white)](https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode)
 [![Skills](https://img.shields.io/badge/Skills-8%2C538-14B8A6?style=for-the-badge)](https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode)
-[![MCP Servers](https://img.shields.io/badge/MCP_Servers-32-8B5CF6?style=for-the-badge)](#mcp-servers--api-keys)
-[![Files](https://img.shields.io/badge/Files-83%2C569-14B8A6?style=for-the-badge)](https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode)
+[![MCP Servers](https://img.shields.io/badge/MCP_Servers-40-8B5CF6?style=for-the-badge)](#mcp-servers--api-keys)
+[![Files](https://img.shields.io/badge/Files-83%2C587-14B8A6?style=for-the-badge)](https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode)
 [![Discord](https://img.shields.io/badge/Discord-mth.blnn-8B5CF6?style=for-the-badge&logo=discord&logoColor=white)](https://github.com/mthblnnn)
 
 ![Best All Plugins & Skills for Claude Code, Codex, OpenCode and Antigravity](assets/banner.svg)
@@ -27,10 +27,10 @@
 
 Then type `/plugin` to browse everything. All plugin names: [`claude/INVENTORY.md`](claude/INVENTORY.md).
 
-After installing, plugins load at the next session start (or run `/reload-plugins`). Update the archive with `/plugin marketplace update best-all-plugins`, remove a plugin with `/plugin uninstall <name>`. Only add the **repository root** as a marketplace - some plugins contain their own nested marketplace files. Note the first clone is heavy (~1.5 GB, 80k+ files).
+After installing, plugins load at the next session start (or run `/reload-plugins`). Update the archive with `/plugin marketplace update best-all-plugins`, remove a plugin with `/plugin uninstall <name>`. Only add the **repository root** as a marketplace - some plugins contain their own nested marketplace files. Note the first clone is heavy (~2 GB including git history, 83k+ files).
 
 > [!IMPORTANT]
-> **THIRD-PARTY CONTENT - NO CREDENTIALS INSIDE.** Every plugin comes from public marketplaces and their original authors (see [CREDITS.md](CREDITS.md)); each stays under its own license. No personal settings, tokens or API keys are included.
+> **THIRD-PARTY CONTENT.** Every plugin comes from public marketplaces and their original authors (see [CREDITS.md](CREDITS.md)); each stays under its own license. A secret scan found no real credentials - only placeholder examples in docs and tests - and no personal settings, tokens or API keys are included.
 
 ## Prerequisites
 
@@ -141,11 +141,11 @@ Restart Antigravity afterwards. Full guide, MCP config example and skill list: [
 
 | Tool | Content | Numbers |
 |---|---|---|
-| <img src="assets/icons/claude.svg" width="16" alt=""> **Claude Code** (`claude/`) | 476 plugins | **8,538 skills** (SKILL.md), **1,121 commands**, **793 agents**, **32 MCP servers** (`.mcp.json`), **42 hooks** - 71,913 files |
-| <img src="assets/icons/codex.svg" width="16" alt=""> **Codex** (`codex/`) | installed plugins | 6,323 files |
-| <img src="assets/icons/opencode.svg" width="16" alt=""> **OpenCode** (`opencode/`) | skills, agents, commands | **128 skills**, **27 agents**, **85 commands** - 5,329 files |
+| <img src="assets/icons/claude.svg" width="16" alt=""> **Claude Code** (`claude/`) | 475 marketplace entries | **8,538 skills** (SKILL.md), **1,121 commands**, **793 agents**, **40+ MCP servers** declared (35 configs), **59 hook configs** (182 hook entries) - 71,913 files |
+| <img src="assets/icons/codex.svg" width="16" alt=""> **Codex** (`codex/`) | installed plugins | **207 SKILL.md** - 6,323 files |
+| <img src="assets/icons/opencode.svg" width="16" alt=""> **OpenCode** (`opencode/`) | skills, agents, commands | **128 skill folders** (143 SKILL.md), **27 agents**, **85 commands** - 5,329 files |
 | <img src="assets/icons/google.svg" width="16" alt=""> **Antigravity** (`antigravity/`) | install guide, MCP config, skill list | **820 skills** listed, `mcp_config.json` example |
-| **Total** | all tools | **83,569+ files** |
+| **Total** | all tools | **83,587 files** |
 
 ## MCP Servers & API Keys
 
@@ -181,8 +181,10 @@ Financial servers (daloopa, morningstar, factset, pitchbook, and others) require
 |   +-- INVENTORY.md          <-- Full plugin list with descriptions
 +-- codex/
 |   +-- plugins/              <-- Codex plugins
+|   +-- INVENTORY.md          <-- Plugin list
 +-- opencode/
 |   +-- skills/ / agents/ / commands/
+|   +-- INVENTORY.md          <-- Skills, agents and commands list
 +-- antigravity/
 |   +-- README.md             <-- Install guide for Antigravity + Antigravity IDE
 |   +-- mcp_config.json       <-- MCP servers example (no secrets)
@@ -197,7 +199,8 @@ Financial servers (daloopa, morningstar, factset, pitchbook, and others) require
 
 ## Known Limitations
 
-- **Hooks** only work in Claude Code.
+- **Hooks** target Claude Code (one bundled plugin also ships Cursor hooks).
+- **Licenses**: 117 of the 473 plugin folders ship no license file - check the original marketplace in [CREDITS.md](CREDITS.md).
 - **Commands**: syntax (`$ARGUMENTS`, frontmatter) depends on the tool.
 - Some skills assume specific tooling (Git, Python, `npx`, and others). Check their `SKILL.md`.
 

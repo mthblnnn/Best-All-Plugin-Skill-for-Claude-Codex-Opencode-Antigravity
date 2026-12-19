@@ -1,12 +1,12 @@
-# Plugin inventory
+# Claude Code Inventory
 
-Total: 476 plugins.
+475 marketplace entries (475 unique names).
 
-| Marketplace | Plugin | Version | Install source |
+| Marketplace | Plugin | Version | Source |
 |---|---|---|---|
 | agentic-awesome-skills | `agentic-awesome-skills` | 22.7.0 | `./claude/plugins/agentic-awesome-skills/agentic-awesome-skills/22.7.0` |
 | anthropic-agent-skills | `academy-guide` | c82f95bc9d46 | `./claude/plugins/anthropic-agent-skills/academy-guide/c82f95bc9d46` |
-| anthropic-agent-skills | `claude-api` | c82f95bc9d46 | `./claude/plugins/anthropic-agent-skills/claude-api/c82f95bc9d46` |
+| anthropic-agent-skills | `api-reference` | c82f95bc9d46 | `./claude/plugins/anthropic-agent-skills/claude-api/c82f95bc9d46` |
 | anthropic-agent-skills | `discernment-nudge` | c82f95bc9d46 | `./claude/plugins/anthropic-agent-skills/discernment-nudge/c82f95bc9d46` |
 | anthropic-agent-skills | `document-skills` | c82f95bc9d46 | `./claude/plugins/anthropic-agent-skills/document-skills/c82f95bc9d46` |
 | anthropic-agent-skills | `example-skills` | c82f95bc9d46 | `./claude/plugins/anthropic-agent-skills/example-skills/c82f95bc9d46` |
@@ -21,6 +21,7 @@ Total: 476 plugins.
 | claude-code-plugins-plus | `adobe-pack` | 1.8.0 | `./claude/plugins/claude-code-plugins-plus/adobe-pack/1.8.0` |
 | claude-code-plugins-plus | `agency-os` | 0.2.0 | `./claude/plugins/claude-code-plugins-plus/agency-os/0.2.0` |
 | claude-code-plugins-plus | `agent-context-manager` | 1.24.0 | `./claude/plugins/claude-code-plugins-plus/agent-context-manager/1.24.0` |
+| claude-code-plugins-plus | `agent-pack` | 1.1.0 | `./claude/plugins/claude-code-plugins-plus/claude-pack/1.1.0` |
 | claude-code-plugins-plus | `agent-safety-preflight` | 1.2.0 | `./claude/plugins/claude-code-plugins-plus/agent-safety-preflight/1.2.0` |
 | claude-code-plugins-plus | `agent-systems-toolkit` | 1.0.0 | `./claude/plugins/claude-code-plugins-plus/agent-systems-toolkit/1.0.0` |
 | claude-code-plugins-plus | `ai-commit-gen` | 1.10.0 | `./claude/plugins/claude-code-plugins-plus/ai-commit-gen/1.10.0` |
@@ -89,10 +90,6 @@ Total: 476 plugins.
 | claude-code-plugins-plus | `ci-cd-pipeline-builder` | 1.24.0 | `./claude/plugins/claude-code-plugins-plus/ci-cd-pipeline-builder/1.24.0` |
 | claude-code-plugins-plus | `clari-pack` | 2.0.0 | `./claude/plugins/claude-code-plugins-plus/clari-pack/2.0.0` |
 | claude-code-plugins-plus | `classification-model-builder` | 1.22.0 | `./claude/plugins/claude-code-plugins-plus/classification-model-builder/1.22.0` |
-| claude-code-plugins-plus | `claude-memory-kit` | 1.1.0 | `./claude/plugins/claude-code-plugins-plus/claude-memory-kit/1.1.0` |
-| claude-code-plugins-plus | `claude-never-forgets` | 1.21.0 | `./claude/plugins/claude-code-plugins-plus/claude-never-forgets/1.21.0` |
-| claude-code-plugins-plus | `claude-pack` | 1.1.0 | `./claude/plugins/claude-code-plugins-plus/claude-pack/1.1.0` |
-| claude-code-plugins-plus | `claude-workflow-skills` | 1.7.1 | `./claude/plugins/claude-code-plugins-plus/claude-workflow-skills/1.7.1` |
 | claude-code-plugins-plus | `claudebase` | 0.2.0 | `./claude/plugins/claude-code-plugins-plus/claudebase/0.2.0` |
 | claude-code-plugins-plus | `clerk-pack` | 1.15.0 | `./claude/plugins/claude-code-plugins-plus/clerk-pack/1.15.0` |
 | claude-code-plugins-plus | `cli-power-skills` | 1.0.0 | `./claude/plugins/claude-code-plugins-plus/cli-power-skills/1.0.0` |
@@ -276,6 +273,7 @@ Total: 476 plugins.
 | claude-code-plugins-plus | `market-price-tracker` | 1.28.0 | `./claude/plugins/claude-code-plugins-plus/market-price-tracker/1.28.0` |
 | claude-code-plugins-plus | `market-sentiment-analyzer` | 1.25.0 | `./claude/plugins/claude-code-plugins-plus/market-sentiment-analyzer/1.25.0` |
 | claude-code-plugins-plus | `mattyp-changelog` | 0.4.0 | `./claude/plugins/claude-code-plugins-plus/mattyp-changelog/0.4.0` |
+| claude-code-plugins-plus | `memory-kit` | 1.1.0 | `./claude/plugins/claude-code-plugins-plus/claude-memory-kit/1.1.0` |
 | claude-code-plugins-plus | `memory-leak-detector` | 1.24.0 | `./claude/plugins/claude-code-plugins-plus/memory-leak-detector/1.24.0` |
 | claude-code-plugins-plus | `mempool-analyzer` | 1.33.0 | `./claude/plugins/claude-code-plugins-plus/mempool-analyzer/1.33.0` |
 | claude-code-plugins-plus | `metrics-aggregator` | 1.21.0 | `./claude/plugins/claude-code-plugins-plus/metrics-aggregator/1.21.0` |
@@ -298,6 +296,7 @@ Total: 476 plugins.
 | claude-code-plugins-plus | `network-policy-manager` | 1.25.0 | `./claude/plugins/claude-code-plugins-plus/network-policy-manager/1.25.0` |
 | claude-code-plugins-plus | `neural-network-builder` | 1.20.0 | `./claude/plugins/claude-code-plugins-plus/neural-network-builder/1.20.0` |
 | claude-code-plugins-plus | `neurodivergent-visual-org` | 3.10.0 | `./claude/plugins/claude-code-plugins-plus/neurodivergent-visual-org/3.10.0` |
+| claude-code-plugins-plus | `never-forgets` | 1.21.0 | `./claude/plugins/claude-code-plugins-plus/claude-never-forgets/1.21.0` |
 | claude-code-plugins-plus | `nft-rarity-analyzer` | 1.26.0 | `./claude/plugins/claude-code-plugins-plus/nft-rarity-analyzer/1.26.0` |
 | claude-code-plugins-plus | `nlp-text-analyzer` | 1.22.0 | `./claude/plugins/claude-code-plugins-plus/nlp-text-analyzer/1.22.0` |
 | claude-code-plugins-plus | `nosql-data-modeler` | 1.29.0 | `./claude/plugins/claude-code-plugins-plus/nosql-data-modeler/1.29.0` |
@@ -432,6 +431,7 @@ Total: 476 plugins.
 | claude-code-plugins-plus | `whale-alert-monitor` | 1.27.0 | `./claude/plugins/claude-code-plugins-plus/whale-alert-monitor/1.27.0` |
 | claude-code-plugins-plus | `windsurf-pack` | 1.12.0 | `./claude/plugins/claude-code-plugins-plus/windsurf-pack/1.12.0` |
 | claude-code-plugins-plus | `workflow-orchestrator` | 1.15.0 | `./claude/plugins/claude-code-plugins-plus/workflow-orchestrator/1.15.0` |
+| claude-code-plugins-plus | `workflow-skills` | 1.7.1 | `./claude/plugins/claude-code-plugins-plus/claude-workflow-skills/1.7.1` |
 | claude-code-plugins-plus | `workhuman-pack` | 1.4.0 | `./claude/plugins/claude-code-plugins-plus/workhuman-pack/1.4.0` |
 | claude-code-plugins-plus | `x-bug-triage-plugin` | 0.6.8 | `./claude/plugins/claude-code-plugins-plus/x-bug-triage/0.6.8` |
 | claude-code-plugins-plus | `x-bug-triage-plugin-2` | 0.6.8 | `./claude/plugins/claude-code-plugins-plus/x-bug-triage-plugin/0.6.8` |
@@ -444,7 +444,6 @@ Total: 476 plugins.
 | claude-community | `design-with-claude` | 1.0.0 | `./claude/plugins/claude-community/design-with-claude/1.0.0` |
 | claude-community | `design-with-claude-2` | 1.0.0 | `./claude/plugins/claude-community/design-with-claude/d5af18663b70` |
 | claude-community | `easingwizard` | 1.0.0 | `./claude/plugins/claude-community/easing-wizard/1.0.0` |
-| claude-community | `the-design-library` | .claude-plugin | `./claude/plugins/claude-community/the-design-library/.claude-plugin` |
 | claude-equity-research-marketplace | `trading-ideas` | 1.0.1 | `./claude/plugins/claude-equity-research-marketplace/trading-ideas/1.0.1` |
 | claude-for-financial-services | `equity-research` | 0.1.2 | `./claude/plugins/claude-for-financial-services/equity-research/0.1.2` |
 | claude-for-financial-services | `financial-analysis` | 0.1.2 | `./claude/plugins/claude-for-financial-services/financial-analysis/0.1.2` |
@@ -474,9 +473,202 @@ Total: 476 plugins.
 | piercelamb-plugins | `deep-plan` | 0.3.2 | `./claude/plugins/piercelamb-plugins/deep-plan/0.3.2` |
 | piercelamb-plugins | `deep-project` | 0.2.1 | `./claude/plugins/piercelamb-plugins/deep-project/0.2.1` |
 | ponytail | `ponytail` | 5.4.0 | `./claude/plugins/ponytail/ponytail/5.4.0` |
-| prompts-chat | `prompts.chat` | 1.0.0 | `./claude/plugins/prompts-chat/prompts-chat/1.0.0` |
+| prompts-chat | `prompts-chat` | 1.0.0 | `./claude/plugins/prompts-chat/prompts-chat/1.0.0` |
 | rea | `rea` | 7.1.0 | `./claude/plugins/rea/rea/7.1.0` |
 | superpowers-dev | `superpowers` | 7.1.0 | `./claude/plugins/superpowers-dev/superpowers/7.1.0` |
 | taste-skill | `taste-skill` | 2.6.0 | `./claude/plugins/taste-skill/taste-skill/2.6.0` |
-| thedotmack | `claude-mem` | 17.14.1 | `./claude/plugins/thedotmack/claude-mem/17.14.1` |
+| thedotmack | `mem` | 17.14.1 | `./claude/plugins/thedotmack/claude-mem/17.14.1` |
 | ui-ux-pro-max-skill | `ui-ux-pro-max` | 2.15.0 | `./claude/plugins/ui-ux-pro-max-skill/ui-ux-pro-max/2.15.0` |
+
+## Standalone skills (186)
+
+Installed in `~/.claude/skills` outside plugins:
+
+```text
+13c-metabolic-flux
+adaptyv
+aeon
+alphagenome
+analytical-method-validation
+animation-helper
+anndata
+arbor
+arboreto
+astropy
+autoskill
+benchling-integration
+bgpt-paper-search
+bids
+biopython
+bioservices
+bulk-rnaseq
+cantera
+cellprofiler
+cellxgene-census
+cirq
+citation-management
+clinical-decision-support
+clinical-reports
+cobrapy
+consciousness-council
+csv-data-summarizer
+dask
+data-analysis
+database-lookup
+datalad
+datamol
+deepchem
+deepspot-m
+deeptools
+depmap
+dhdna-profiler
+diffdock
+dnanexus-integration
+esm
+etetoolkit
+exa-search
+excel-automation
+experimental-design
+exploratory-data-analysis
+fictiv
+financial-modeling
+flowio
+flowkit
+fluidsim
+folklore-variant-evidence
+generate-image
+geniml
+genomic-coordinates
+genomic-intelligence
+geomaster
+geopandas
+get-available-resources
+gget
+ginkgo-cloud-lab
+glycoengineering
+gtars
+histolab
+hugging-science
+hypogenic
+hypothesis-generation
+imaging-data-commons
+infographics
+iso-standards-readiness
+lab-hardware-cad
+labarchive-integration
+lamindb
+large-file-editing
+latchbio-integration
+latex-posters
+learned
+liteparse
+literature-review
+mageck
+marine-carbonate-chemistry
+markdown-mermaid-writing
+market-research-reports
+markitdown
+matchms
+matlab
+matplotlib
+medchem
+modal
+molecular-dynamics
+molfeat
+ncats-arax
+networkx
+neurokit2
+neuropixels-analysis
+nextflow
+nmrglue
+nwb-conversion
+omero-integration
+onekgpd
+ontology-term-resolution
+open-notebook
+openpiv
+opentrons-integration
+optimize-for-gpu
+pacsomatic
+paper-lookup
+paperclip
+paperzilla
+parallel-web
+pathml
+pathogen-variant-surveillance
+pathway-enrichment
+peer-review
+pennylane
+phylogenetics
+pi-agent
+pkpd-modeling
+polars
+polars-bio
+pptx-posters
+primekg
+primer-design
+protocolsio-integration
+pufferlib
+pybamm
+pycalphad
+pydeseq2
+pydicom
+pyhealth
+pylabrobot
+pymatgen
+pymc
+pymoo
+pyopenms
+pysam
+pytdc
+pytorch-lightning
+pyzotero
+qiime2-amplicon
+qiskit
+qutip
+rdkit
+relion
+relsa-severity-assessment
+research-grants
+research-lookup
+rowan
+scanpy
+scholar-evaluation
+scientific-brainstorming
+scientific-critical-thinking
+scientific-schematics
+scientific-slides
+scientific-visualization
+scientific-writing
+scikit-bio
+scikit-learn
+scikit-survival
+scvelo
+scvi-tools
+seaborn
+shap
+simpy
+stable-baselines3
+statistical-analysis
+statistical-power
+statsmodels
+sympy
+tamarind
+tellurium
+tiledbvcf
+timesfm-forecasting
+torch-geometric
+torchdrug
+transformers
+treatment-plans
+umap-learn
+uncertainty-and-units
+usfiscaldata
+vaex
+venue-templates
+waypoint-bio
+what-if-oracle
+windows-input-automation
+xlsx-manipulation
+zarr-python
+```
