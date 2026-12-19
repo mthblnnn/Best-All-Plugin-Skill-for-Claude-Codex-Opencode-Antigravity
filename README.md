@@ -45,7 +45,7 @@ Then type `/plugin` to browse everything. All plugin names: [`claude/INVENTORY.m
 After installing, plugins load at the next session start (or run `/reload-plugins`). Update the archive with `/plugin marketplace update best-all-plugins`, remove a plugin with `/plugin uninstall <name>`. Only add the **repository root** as a marketplace - some plugins contain their own nested marketplace files. Note the first clone is heavy (~2 GB including git history, 83k+ files).
 
 > [!IMPORTANT]
-> **THIRD-PARTY CONTENT.** Every plugin comes from public marketplaces and their original authors (see [CREDITS.md](CREDITS.md)); each stays under its own license. A secret scan found no real credentials - only placeholder examples in docs and tests - and no personal settings, tokens or API keys are included.
+> **THIRD-PARTY CONTENT.** Every plugin comes from a public marketplace and belongs to its original authors (see [CREDITS.md](CREDITS.md)); each stays under its own license. A secret scan found no real credentials - only placeholder examples in docs and tests - and no personal settings, tokens or API keys are included.
 
 ## Prerequisites
 
@@ -107,7 +107,7 @@ mkdir -p ~/.codex/plugins/cache
 cp -r codex/plugins/kova-claude-ports/* ~/.codex/plugins/cache/
 ```
 
-Then enable each plugin in `~/.codex/config.toml` (or via the in-app plugin manager), e.g. `[plugins."<name>@kova-claude-ports"] enabled = true`, and restart Codex. Copying into the cache alone does not enable anything. Keep the versioned layout (`<plugin>/<version>/`): the version folder must match `plugin.json`. These ports are skill-only plugins (no commands, agents or MCP).
+Then enable each plugin in `~/.codex/config.toml` (or via the in-app plugin manager), e.g. `[plugins."<name>@kova-claude-ports"] enabled = true`, and restart Codex. Copying into the cache alone does not enable anything. Keep the versioned layout (`<plugin>/<version>/`): the version folder name must match the `version` field in `plugin.json`. These ports are skill-only plugins (no commands, agents or MCP).
 
 </details>
 
@@ -190,7 +190,7 @@ Financial servers (daloopa, morningstar, factset, pitchbook, and others) require
 +-- .claude-plugin/
 |   +-- marketplace.json      <-- [MANIFEST] This repo IS a Claude Code marketplace
 +-- claude/
-|   +-- plugins/              <-- [476 PLUGINS] Grouped by original marketplace
+|   +-- plugins/              <-- [475 PLUGINS] Grouped by original marketplace
 |   +-- skills/               <-- [186 STANDALONE SKILLS] Outside plugins (185 with SKILL.md)
 |   +-- commands/             <-- [COMMANDS] Global commands
 |   +-- INVENTORY.md          <-- Full plugin list with descriptions
@@ -215,7 +215,7 @@ Financial servers (daloopa, morningstar, factset, pitchbook, and others) require
 ## Known Limitations
 
 - **Hooks** target Claude Code (one bundled plugin also ships Cursor hooks).
-- **Licenses**: 117 of the 473 plugin folders ship no license file - check the original marketplace in [CREDITS.md](CREDITS.md).
+- **Licenses**: 117 of the 475 plugin folders ship no license file - check the original marketplace in [CREDITS.md](CREDITS.md).
 - **Commands**: syntax (`$ARGUMENTS`, frontmatter) depends on the tool.
 - Some skills assume specific tooling (Git, Python, `npx`, and others). Check their `SKILL.md`.
 

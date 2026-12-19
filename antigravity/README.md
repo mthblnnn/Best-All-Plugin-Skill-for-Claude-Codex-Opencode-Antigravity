@@ -14,7 +14,7 @@ Antigravity reads its configuration from `~/.gemini/`:
 ## Install skills
 
 ```powershell
-# Windows - every skill from this repo
+# Windows - the 186 standalone skills (plugin skills live under claude\plugins\<marketplace>\<plugin>\<version>\skills)
 Copy-Item -Recurse "claude\skills\*" "$env:USERPROFILE\.gemini\config\skills\"
 ```
 
@@ -27,7 +27,7 @@ Restart Antigravity afterwards. Skills are loaded progressively: only their name
 
 ## Install MCP servers
 
-1. Backup your current config:
+1. Back up your current config:
    ```powershell
    Copy-Item "$env:USERPROFILE\.gemini\config\mcp_config.json" "$env:USERPROFILE\.gemini\config\mcp_config.json.bak"
    ```

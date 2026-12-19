@@ -26,5 +26,6 @@ Original marketplaces for the plugins in this repository:
 | claude-code-plugins-plus | https://github.com/jeremylongshore/tons-of-skills-marketplace |
 | piercelamb-plugins | https://github.com/piercelamb/deep-project |
 | thedotmack | https://github.com/thedotmack/claude-mem |
+| financial-services-archive | local plugin archive |
 
 Every plugin belongs to its original authors and stays under its original license.
