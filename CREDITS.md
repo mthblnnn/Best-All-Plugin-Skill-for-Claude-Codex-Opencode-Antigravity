@@ -1,4 +1,4 @@
-﻿# Credits & sources
+# Credits & sources
 
 Original marketplaces for the plugins in this repository:
 

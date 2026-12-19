@@ -1,4 +1,4 @@
-﻿{
+{
   "mcpServers": {
     "context7": {
       "serverUrl": "https://mcp.context7.com/mcp"
@@ -8,51 +8,81 @@
     },
     "playwright": {
       "command": "npx",
-      "args": ["-y", "@playwright/mcp@latest"]
+      "args": [
+        "-y",
+        "@playwright/mcp@latest"
+      ]
     },
     "chrome-devtools": {
       "command": "npx",
-      "args": ["-y", "chrome-devtools-mcp@1.15.0"]
+      "args": [
+        "-y",
+        "chrome-devtools-mcp@1.15.0"
+      ]
     },
     "shadcn": {
       "command": "npx",
-      "args": ["-y", "shadcn@latest", "mcp"]
+      "args": [
+        "-y",
+        "shadcn@latest",
+        "mcp"
+      ]
     },
     "easingwizard": {
       "command": "npx",
-      "args": ["@easingwizard/mcp-server@^1.0.7"]
+      "args": [
+        "@easingwizard/mcp-server@^1.0.7"
+      ]
     },
     "open-design": {
       "command": "od",
-      "args": ["mcp", "--daemon-url", "http://127.0.0.1:7456"]
+      "args": [
+        "mcp",
+        "--daemon-url",
+        "http://127.0.0.1:7456"
+      ]
     },
     "a2a-client": {
       "command": "node",
-      "args": ["C:\\Users\\mathe\\.claude\\plugins\\cache\\claude-code-plugins-plus\\a2a-client\\0.6.0\\dist\\index.js"]
+      "args": [
+        "C:\\Users\\<you>\\.claude\\plugins\\cache\\claude-code-plugins-plus\\a2a-client\\0.6.0\\dist\\index.js"
+      ]
     },
     "api-debugger": {
       "command": "node",
-      "args": ["C:\\Users\\mathe\\.claude\\plugins\\cache\\claude-code-plugins-plus\\conversational-api-debugger\\1.14.0\\dist\\servers\\api-debugger.js"]
+      "args": [
+        "C:\\Users\\<you>\\.claude\\plugins\\cache\\claude-code-plugins-plus\\conversational-api-debugger\\1.14.0\\dist\\servers\\api-debugger.js"
+      ]
     },
     "design-converter": {
       "command": "node",
-      "args": ["C:\\Users\\mathe\\.claude\\plugins\\cache\\claude-code-plugins-plus\\design-to-code\\1.14.0\\dist\\servers\\design-converter.js"]
+      "args": [
+        "C:\\Users\\<you>\\.claude\\plugins\\cache\\claude-code-plugins-plus\\design-to-code\\1.14.0\\dist\\servers\\design-converter.js"
+      ]
     },
     "knowledge-base": {
       "command": "node",
-      "args": ["C:\\Users\\mathe\\.claude\\plugins\\cache\\claude-code-plugins-plus\\domain-memory-agent\\1.17.0\\dist\\servers\\knowledge-base.js"]
+      "args": [
+        "C:\\Users\\<you>\\.claude\\plugins\\cache\\claude-code-plugins-plus\\domain-memory-agent\\1.17.0\\dist\\servers\\knowledge-base.js"
+      ]
     },
     "pr-spec-analyzer": {
       "command": "node",
-      "args": ["C:\\Users\\mathe\\.claude\\plugins\\cache\\claude-code-plugins-plus\\pr-to-spec\\0.8.1\\dist\\mcp-bundle\\index.js"]
+      "args": [
+        "C:\\Users\\<you>\\.claude\\plugins\\cache\\claude-code-plugins-plus\\pr-to-spec\\0.8.1\\dist\\mcp-bundle\\index.js"
+      ]
     },
     "code-metrics": {
       "command": "node",
-      "args": ["C:\\Users\\mathe\\.claude\\plugins\\cache\\claude-code-plugins-plus\\project-health-auditor\\1.18.0\\dist\\servers\\code-metrics.js"]
+      "args": [
+        "C:\\Users\\<you>\\.claude\\plugins\\cache\\claude-code-plugins-plus\\project-health-auditor\\1.18.0\\dist\\servers\\code-metrics.js"
+      ]
     },
     "workflow-engine": {
       "command": "node",
-      "args": ["C:\\Users\\mathe\\.claude\\plugins\\cache\\claude-code-plugins-plus\\workflow-orchestrator\\1.15.0\\dist\\servers\\workflow-engine.js"]
+      "args": [
+        "C:\\Users\\<you>\\.claude\\plugins\\cache\\claude-code-plugins-plus\\workflow-orchestrator\\1.15.0\\dist\\servers\\workflow-engine.js"
+      ]
     },
     "daloopa": {
       "serverUrl": "https://mcp.daloopa.com/server/mcp"
@@ -92,4 +122,3 @@
     }
   }
 }
-

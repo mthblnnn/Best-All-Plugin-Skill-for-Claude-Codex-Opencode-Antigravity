@@ -7,14 +7,14 @@ Antigravity reads its configuration from `~/.gemini/`:
 | What | Where | Format |
 |---|---|---|
 | Skills | `~/.gemini/config/skills/<name>/SKILL.md` | YAML frontmatter (`name`, `description`) + markdown |
-| MCP servers | `~/.gemini/config/mcp_config.json` | `{"mcpServers": {name: {command, args, env} or {serverUrl}}}` |
+| MCP servers | `~/.gemini/config/mcp_config.json` | `{"mcpServers": {"<name>": {"command": "...", "args": [], "env": {}}}}` or `{"mcpServers": {"<name>": {"serverUrl": "..."}}}` |
 | Plugins (marketplace) | `~/.gemini/config/plugins/<name>/` | `plugin.json` + optional `skills/`, `mcp.json`, `mcp_config.json` |
 | Global workflows | `~/.gemini/config/global_workflows/<name>.md` | markdown |
 
 ## Install skills
 
 ```powershell
-# Windows - the 186 standalone skills (plugin skills live under claude\plugins\<marketplace>\<plugin>\<version>\skills)
+# Windows - the 186 standalone skills (plugin skills live under claude\plugins\<marketplace>\<plugin>\<version>\skills))
 Copy-Item -Recurse "claude\skills\*" "$env:USERPROFILE\.gemini\config\skills\"
 ```
 

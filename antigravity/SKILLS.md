@@ -1,4 +1,4 @@
-﻿# Antigravity skills installed
+# Antigravity skills installed
 
 820 skills installed in `~/.gemini/config/skills/` (one folder per skill, each with a `SKILL.md`).
 

@@ -8,13 +8,14 @@ Antigravity reads global workflows from `~/.gemini/config/global_workflows/<name
 
 ```powershell
 # Windows
-Copy-Item "antigravity\workflows\*.md" "$env:USERPROFILE\.gemini\config\global_workflows\"
+New-Item -ItemType Directory -Force "$env:USERPROFILE\.gemini\config\global_workflows" | Out-Null
+Copy-Item "antigravity\workflows\code-review.md","antigravity\workflows\test-coverage.md","antigravity\workflows\security-scan.md" "$env:USERPROFILE\.gemini\config\global_workflows\"
 ```
 
 ```bash
 # macOS / Linux
 mkdir -p ~/.gemini/config/global_workflows
-cp antigravity/workflows/*.md ~/.gemini/config/global_workflows/
+cp antigravity/workflows/{code-review,test-coverage,security-scan}.md ~/.gemini/config/global_workflows/
 ```
 
 ## Included
