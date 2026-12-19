@@ -1,0 +1,14 @@
+NOTICE
+
+This repository is an archive of third-party plugins, skills, agents, commands
+and MCP server configurations collected from public marketplaces.
+
+Every bundled plugin remains the property of its original authors and is
+distributed under its original license. This repository does not relicense
+any of that content. The list of original marketplaces and sources is in
+CREDITS.md.
+
+The repository's own metadata (README, manifest, banner, icons layout) is
+provided as-is for archival purposes.
+
+No credentials, API keys or personal settings are included.

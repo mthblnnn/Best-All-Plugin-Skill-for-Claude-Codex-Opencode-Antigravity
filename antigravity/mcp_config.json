@@ -1,0 +1,95 @@
+﻿{
+  "mcpServers": {
+    "context7": {
+      "serverUrl": "https://mcp.context7.com/mcp"
+    },
+    "prompts.chat": {
+      "serverUrl": "https://prompts.chat/api/mcp"
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest"]
+    },
+    "chrome-devtools": {
+      "command": "npx",
+      "args": ["-y", "chrome-devtools-mcp@1.15.0"]
+    },
+    "shadcn": {
+      "command": "npx",
+      "args": ["-y", "shadcn@latest", "mcp"]
+    },
+    "easingwizard": {
+      "command": "npx",
+      "args": ["@easingwizard/mcp-server@^1.0.7"]
+    },
+    "open-design": {
+      "command": "od",
+      "args": ["mcp", "--daemon-url", "http://127.0.0.1:7456"]
+    },
+    "a2a-client": {
+      "command": "node",
+      "args": ["C:\\Users\\mathe\\.claude\\plugins\\cache\\claude-code-plugins-plus\\a2a-client\\0.6.0\\dist\\index.js"]
+    },
+    "api-debugger": {
+      "command": "node",
+      "args": ["C:\\Users\\mathe\\.claude\\plugins\\cache\\claude-code-plugins-plus\\conversational-api-debugger\\1.14.0\\dist\\servers\\api-debugger.js"]
+    },
+    "design-converter": {
+      "command": "node",
+      "args": ["C:\\Users\\mathe\\.claude\\plugins\\cache\\claude-code-plugins-plus\\design-to-code\\1.14.0\\dist\\servers\\design-converter.js"]
+    },
+    "knowledge-base": {
+      "command": "node",
+      "args": ["C:\\Users\\mathe\\.claude\\plugins\\cache\\claude-code-plugins-plus\\domain-memory-agent\\1.17.0\\dist\\servers\\knowledge-base.js"]
+    },
+    "pr-spec-analyzer": {
+      "command": "node",
+      "args": ["C:\\Users\\mathe\\.claude\\plugins\\cache\\claude-code-plugins-plus\\pr-to-spec\\0.8.1\\dist\\mcp-bundle\\index.js"]
+    },
+    "code-metrics": {
+      "command": "node",
+      "args": ["C:\\Users\\mathe\\.claude\\plugins\\cache\\claude-code-plugins-plus\\project-health-auditor\\1.18.0\\dist\\servers\\code-metrics.js"]
+    },
+    "workflow-engine": {
+      "command": "node",
+      "args": ["C:\\Users\\mathe\\.claude\\plugins\\cache\\claude-code-plugins-plus\\workflow-orchestrator\\1.15.0\\dist\\servers\\workflow-engine.js"]
+    },
+    "daloopa": {
+      "serverUrl": "https://mcp.daloopa.com/server/mcp"
+    },
+    "morningstar": {
+      "serverUrl": "https://mcp.morningstar.com/mcp"
+    },
+    "sp-global": {
+      "serverUrl": "https://kfinance.kensho.com/integrations/mcp"
+    },
+    "factset": {
+      "serverUrl": "https://mcp.factset.com/mcp"
+    },
+    "moodys": {
+      "serverUrl": "https://api.moodys.com/genai-ready-data/m1/mcp"
+    },
+    "mtnewswire": {
+      "serverUrl": "https://vast-mcp.blueskyapi.com/mtnewswires"
+    },
+    "aiera": {
+      "serverUrl": "https://mcp-pub.aiera.com"
+    },
+    "lseg": {
+      "serverUrl": "https://api.analytics.lseg.com/lfa/mcp"
+    },
+    "pitchbook": {
+      "serverUrl": "https://premium.mcp.pitchbook.com/mcp"
+    },
+    "chronograph": {
+      "serverUrl": "https://ai.chronograph.pe/mcp"
+    },
+    "egnyte": {
+      "serverUrl": "https://mcp-server.egnyte.com/mcp"
+    },
+    "box": {
+      "serverUrl": "https://mcp.box.com"
+    }
+  }
+}
+

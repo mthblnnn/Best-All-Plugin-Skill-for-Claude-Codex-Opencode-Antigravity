@@ -2639,12 +2639,6 @@
       "version": "1.0.0"
     },
     {
-      "name": "the-design-library",
-      "source": "./claude/plugins/claude-community/the-design-library/.claude-plugin",
-      "description": "",
-      "version": ".claude-plugin"
-    },
-    {
       "name": "design-library",
       "source": "./claude/plugins/claude-community/the-design-library/2.2.0",
       "description": "A full design suite for Claude Code: 58 brand design systems + UI/UX, accessibility, motion, design guidelines, visual taste, web quality (Lighthouse/Core Web Vitals), and full design-process skills. Bundles Playwright MCP for in-browser verification. Auto-selects skills based on your project type.",
