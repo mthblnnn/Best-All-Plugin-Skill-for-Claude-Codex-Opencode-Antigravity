@@ -1,0 +1,33 @@
+{
+  "name": "@intentsolutionsio/kobiton-automate",
+  "private": true,
+  "version": "1.0.6",
+  "description": "Connect to Kobiton mobile testing platform - manage devices, run automation suites, and view test results",
+  "keywords": [
+    "mobile",
+    "testing",
+    "appium",
+    "automation",
+    "devices",
+    "kobiton",
+    "claude-code",
+    "claude-plugin",
+    "tonsofskills"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeremylongshore/tons-of-skills-marketplace.git",
+    "directory": "plugins/testing/kobiton-automate"
+  },
+  "homepage": "https://tonsofskills.com/plugins/kobiton-automate",
+  "bugs": "https://github.com/jeremylongshore/tons-of-skills-marketplace/issues",
+  "license": "MIT",
+  "author": {
+    "name": "Kobiton Inc."
+  },
+  "files": [
+    "README.md",
+    ".claude-plugin",
+    "skills"
+  ]
+}

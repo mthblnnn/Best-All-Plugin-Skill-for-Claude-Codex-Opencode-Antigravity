@@ -1,0 +1,21 @@
+{
+  "name": "code-review",
+  "version": "1.0.1",
+  "description": "Automated code review for pull requests using multiple specialized agents with confidence-based scoring",
+  "author": {
+    "name": "Anthropic",
+    "email": "support@anthropic.com"
+  },
+  "keywords": [],
+  "interface": {
+    "displayName": "code-review",
+    "shortDescription": "Automated code review for pull requests using multiple specialized agents with confidence-based scoring",
+    "longDescription": "Automated code review for pull requests using multiple specialized agents with confidence-based scoring",
+    "developerName": "Anthropic",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ]
+  }
+}

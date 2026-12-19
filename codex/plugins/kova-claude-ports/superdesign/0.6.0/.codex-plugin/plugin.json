@@ -1,0 +1,44 @@
+{
+  "name": "superdesign",
+  "version": "0.6.0",
+  "description": "Design or redesign frontend UI, presentations, and marketing graphics on the Superdesign infinite canvas. Uses approved slide outlines, project context, and branchable drafts you refine.",
+  "author": {
+    "name": "Superdesign dev, Inc.",
+    "email": "support@superdesign.dev",
+    "url": "https://superdesign.dev"
+  },
+  "license": "MIT",
+  "keywords": [
+    "design",
+    "ui-design",
+    "web-design",
+    "landing-pages",
+    "dashboards",
+    "wireframes",
+    "mockups",
+    "prototyping",
+    "design-systems",
+    "branding",
+    "graphics",
+    "posters",
+    "presentations",
+    "slide-decks",
+    "image-generation",
+    "infinite-canvas",
+    "design-drafts"
+  ],
+  "interface": {
+    "displayName": "Superdesign",
+    "shortDescription": "Design or redesign frontend UI, presentations, and marketing graphics on the Superdesign infinite canvas. Uses approved slide outlines, project context, and bra",
+    "longDescription": "Design or redesign frontend UI, presentations, and marketing graphics on the Superdesign infinite canvas. Uses approved slide outlines, project context, and branchable drafts you refine.",
+    "developerName": "Superdesign dev, Inc.",
+    "category": "Creative",
+    "capabilities": [
+      "Read",
+      "Write"
+    ]
+  },
+  "homepage": "https://superdesign.dev",
+  "repository": "https://github.com/superdesigndev/superdesign-skill",
+  "skills": "./skills/"
+}

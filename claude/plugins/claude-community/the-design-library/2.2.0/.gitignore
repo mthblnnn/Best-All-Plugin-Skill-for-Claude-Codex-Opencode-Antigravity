@@ -1,0 +1,11 @@
+# Local design library clone (populated by scripts/sync.sh)
+designs/
+
+# Sync logs
+*.log
+
+# Visual brainstorming sessions
+.superpowers/
+
+# Git worktrees
+.worktrees/

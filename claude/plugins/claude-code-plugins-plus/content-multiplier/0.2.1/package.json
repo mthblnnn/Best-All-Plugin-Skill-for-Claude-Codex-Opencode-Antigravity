@@ -1,0 +1,37 @@
+{
+  "name": "@intentsolutionsio/content-multiplier",
+  "private": true,
+  "version": "0.2.1",
+  "description": "Turn one idea, post, or transcript into a week of on-brand content across every channel and language — no accounts, no API keys, no setup.",
+  "keywords": [
+    "marketing",
+    "content",
+    "repurposing",
+    "brand-voice",
+    "localization",
+    "social-media",
+    "claude-code",
+    "claude-plugin",
+    "tonsofskills"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeremylongshore/tons-of-skills-marketplace.git",
+    "directory": "plugins/productivity/content-multiplier"
+  },
+  "homepage": "https://tonsofskills.com/plugins/content-multiplier",
+  "bugs": "https://github.com/jeremylongshore/tons-of-skills-marketplace/issues",
+  "license": "MIT",
+  "author": {
+    "name": "localplugins",
+    "email": "localplugins@proton.me"
+  },
+  "files": [
+    "README.md",
+    ".claude-plugin",
+    "skills",
+    "commands",
+    "agents",
+    "hooks"
+  ]
+}

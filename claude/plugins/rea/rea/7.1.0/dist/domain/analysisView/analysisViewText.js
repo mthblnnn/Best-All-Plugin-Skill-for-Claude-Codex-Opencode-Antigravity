@@ -1,0 +1,58 @@
+import { invalidAnalysisView } from "./analysisViewErrors.js";
+import { excerptEnd } from "../excerpt.js";
+import { ok } from "../result.js";
+import { z } from "zod";
+import { splitsSurrogatePair } from "../../kernel/hasUnpairedSurrogate.js";
+import { pageViewCoverage, } from "./analysisViewCoverage.js";
+/** Clip listed summary text and record when any field exceeds its limit. */
+export const createSummaryTextBound = (maximum) => {
+    let truncated = false;
+    function clip(value, limit = maximum) {
+        if (value === null || value.length <= limit)
+            return value;
+        truncated = true;
+        return value.slice(0, excerptEnd(value, limit));
+    }
+    return {
+        clip,
+        truncationNotice(evidenceId, subject = "A name") {
+            return truncated
+                ? [
+                    `${subject} was truncated to fit the summary view; inspect parent Evidence ${evidenceId} for the complete value.`,
+                ]
+                : [];
+        },
+        get truncated() {
+            return truncated;
+        },
+    };
+};
+/** Point to parent Evidence when a summary only includes part of a collection. */
+export const omissionNotice = ({ items, omitted }, subject, evidenceId, verb = "lists") => {
+    if (omitted <= 0)
+        return [];
+    const count = verb === "lists" ? items.length : omitted;
+    return [
+        `The summary ${verb} ${String(count)} of ${String(items.length + omitted)} ${subject}; inspect parent Evidence ${evidenceId} for the rest.`,
+    ];
+};
+/** Exact text pages use UTF-16 code-unit offsets without splitting surrogate pairs. */
+export const analysisTextPageItemSchema = z.strictObject({
+    text: z.string(),
+    unit: z.literal("utf16-code-units"),
+});
+/** Slice text by UTF-16 code units without losing a partial Unicode character. */
+export const analysisTextPage = (body, offset, limit, label = "Pseudocode") => {
+    const start = Math.min(offset, body.length);
+    if (splitsSurrogatePair(body, start))
+        return invalidAnalysisView(`${label} offset splits a UTF-16 surrogate pair.`);
+    let end = Math.min(start + limit, body.length);
+    if (end > start && splitsSurrogatePair(body, end))
+        end--;
+    if (end === start && start < body.length)
+        return invalidAnalysisView(`Increase ${label.toLowerCase()} limit to include the next complete Unicode character.`);
+    return ok({
+        item: { text: body.slice(start, end), unit: "utf16-code-units" },
+        coverage: pageViewCoverage(start, end - start, body.length),
+    });
+};

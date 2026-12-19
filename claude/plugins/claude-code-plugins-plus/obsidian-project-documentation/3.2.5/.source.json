@@ -1,0 +1,24 @@
+{
+  "synced_from": {
+    "repo": "ali5ter/obsidian-project-assistant",
+    "path": ".",
+    "branch": "main"
+  },
+  "last_sync": "2026-12-10T12:29:43.685Z",
+  "author": {
+    "name": "Alister Lewis-Bowen",
+    "github": "ali5ter"
+  },
+  "license": "MIT",
+  "files_synced": 8,
+  "files": [
+    ".claude-plugin/plugin.json",
+    "LICENSE",
+    "README.md",
+    "agents/manager.md",
+    "skills/obsidian-project-documentation/SKILL.md",
+    "skills/obsidian-project-documentation/area-mapping.md",
+    "skills/obsidian-project-documentation/context-detection.md",
+    "skills/obsidian-project-documentation/project-template.md"
+  ]
+}

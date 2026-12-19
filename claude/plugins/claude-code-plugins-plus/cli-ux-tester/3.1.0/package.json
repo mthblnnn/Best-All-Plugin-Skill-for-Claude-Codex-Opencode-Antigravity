@@ -1,0 +1,35 @@
+{
+  "name": "@intentsolutionsio/cli-ux-tester",
+  "private": true,
+  "version": "3.1.4",
+  "description": "Expert UX evaluator for command-line interfaces, CLIs, terminal tools, shell scripts, and developer APIs",
+  "keywords": [
+    "cli",
+    "ux",
+    "testing",
+    "developer-experience",
+    "terminal",
+    "usability",
+    "claude-code",
+    "claude-plugin",
+    "tonsofskills"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeremylongshore/tons-of-skills-marketplace.git",
+    "directory": "plugins/testing/cli-ux-tester"
+  },
+  "homepage": "https://tonsofskills.com/plugins/cli-ux-tester",
+  "bugs": "https://github.com/jeremylongshore/tons-of-skills-marketplace/issues",
+  "license": "MIT",
+  "author": {
+    "name": "Alister Lewis-Bowen",
+    "url": "https://github.com/ali5ter"
+  },
+  "files": [
+    "README.md",
+    ".claude-plugin",
+    "skills",
+    "agents"
+  ]
+}

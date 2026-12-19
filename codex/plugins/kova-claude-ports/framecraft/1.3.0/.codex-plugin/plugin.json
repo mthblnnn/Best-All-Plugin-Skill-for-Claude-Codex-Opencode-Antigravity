@@ -1,0 +1,32 @@
+{
+  "name": "framecraft",
+  "version": "1.3.0",
+  "description": "Generate polished demo videos from a single prompt. Orchestrates Playwright, FFmpeg, and Edge TTS MCP servers to produce 1920x1080 videos with voiceover, transitions, and CSS animations.",
+  "author": {
+    "name": "Srinivas Vaddisrinivas",
+    "email": "vaddisrinivas170497@gmail.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "demo-video",
+    "video-generation",
+    "playwright",
+    "ffmpeg",
+    "edge-tts",
+    "mcp",
+    "agent-skills"
+  ],
+  "interface": {
+    "displayName": "framecraft",
+    "shortDescription": "Generate polished demo videos from a single prompt. Orchestrates Playwright, FFmpeg, and Edge TTS MCP servers to produce 1920x1080 videos with voiceover, transi",
+    "longDescription": "Generate polished demo videos from a single prompt. Orchestrates Playwright, FFmpeg, and Edge TTS MCP servers to produce 1920x1080 videos with voiceover, transitions, and CSS animations.",
+    "developerName": "Srinivas Vaddisrinivas",
+    "category": "Creative",
+    "capabilities": [
+      "Read",
+      "Write"
+    ]
+  },
+  "repository": "https://github.com/vaddisrinivas/framecraft",
+  "skills": "./skills/"
+}

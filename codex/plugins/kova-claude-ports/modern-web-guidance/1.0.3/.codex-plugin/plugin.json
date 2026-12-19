@@ -1,0 +1,21 @@
+{
+  "name": "modern-web-guidance",
+  "version": "1.0.3",
+  "description": "Keep your coding agent up to date with the latest web best practices",
+  "author": {
+    "name": "Google Chrome"
+  },
+  "keywords": [],
+  "interface": {
+    "displayName": "modern-web-guidance",
+    "shortDescription": "Keep your coding agent up to date with the latest web best practices",
+    "longDescription": "Keep your coding agent up to date with the latest web best practices",
+    "developerName": "Google Chrome",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ]
+  },
+  "skills": "./skills/"
+}

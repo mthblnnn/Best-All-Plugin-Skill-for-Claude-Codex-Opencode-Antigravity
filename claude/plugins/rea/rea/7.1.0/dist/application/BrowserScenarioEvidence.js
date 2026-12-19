@@ -1,0 +1,39 @@
+import { unknownTarget } from "../domain/targetIdentity.js";
+import { isDeepStrictEqual } from "node:util";
+import { digestCanonicalValue } from "../domain/canonicalDigest.js";
+import { scenarioWithRedactedLiteralCredentials, } from "../domain/browserScenario.js";
+import { createEvidence, } from "../domain/evidence.js";
+import { jsonObjectSchema } from "../domain/jsonValue.js";
+/** Recorded parameters and their digest never contain redacted literal credentials. */
+const browserScenarioParameters = (scenario) => {
+    const recorded = scenarioWithRedactedLiteralCredentials(scenario);
+    return {
+        ...jsonObjectSchema.parse(recorded),
+        scenario_sha256: digestCanonicalValue(recorded, "Browser scenario"),
+    };
+};
+/** Create Evidence without retaining resolved scenario secret values. */
+export const createBrowserScenarioEvidence = (scenario, report, provider) => {
+    const capture = report.facts;
+    return createEvidence(unknownTarget("not-observed"), provider, {
+        predicateType: "rea.browser-scenario-capture",
+        operation: "capture_browser_scenario",
+        parameters: browserScenarioParameters(scenario),
+        result: capture,
+        rawResult: isDeepStrictEqual(report.source, capture) ? null : report.source,
+        confidence: "observed",
+        authority: "controlled-replay",
+        environment: {
+            id: `${capture.browser.product}@${capture.browser.version}`,
+            platform: "unknown",
+            architecture: "unknown",
+            isolation: capture.browser.process_ownership === "provider-owned"
+                ? "process"
+                : "none",
+        },
+        limitations: [
+            ...capture.limitations,
+            "Browser host platform and architecture were not observed.",
+        ],
+    });
+};

@@ -1,0 +1,30 @@
+{
+  "name": "deep-plan",
+  "version": "0.3.2",
+  "description": "AI-assisted deep planning with research, interview, external LLM review, and TDD approach",
+  "author": {
+    "name": "piercelamb",
+    "url": "https://github.com/piercelamb"
+  },
+  "license": "MIT",
+  "keywords": [
+    "planning",
+    "tdd",
+    "architecture",
+    "llm-review",
+    "implementation"
+  ],
+  "interface": {
+    "displayName": "deep-plan",
+    "shortDescription": "AI-assisted deep planning with research, interview, external LLM review, and TDD approach",
+    "longDescription": "AI-assisted deep planning with research, interview, external LLM review, and TDD approach",
+    "developerName": "piercelamb",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ]
+  },
+  "repository": "https://github.com/piercelamb/deep-plan",
+  "skills": "./skills/"
+}

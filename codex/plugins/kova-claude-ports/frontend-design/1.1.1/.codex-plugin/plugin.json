@@ -1,0 +1,22 @@
+{
+  "name": "frontend-design",
+  "version": "1.1.1",
+  "description": "Frontend design skill for UI/UX implementation",
+  "author": {
+    "name": "Anthropic",
+    "email": "support@anthropic.com"
+  },
+  "keywords": [],
+  "interface": {
+    "displayName": "frontend-design",
+    "shortDescription": "Frontend design skill for UI/UX implementation",
+    "longDescription": "Frontend design skill for UI/UX implementation",
+    "developerName": "Anthropic",
+    "category": "Creative",
+    "capabilities": [
+      "Read",
+      "Write"
+    ]
+  },
+  "skills": "./skills/"
+}

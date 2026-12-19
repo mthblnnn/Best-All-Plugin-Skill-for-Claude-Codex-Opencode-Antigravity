@@ -1,0 +1,35 @@
+{
+  "name": "@intentsolutionsio/publishing-skills",
+  "private": true,
+  "version": "0.2.0",
+  "description": "Governed editorial workflows for evidence-backed topic research, content scheduling, accessible SVG figures, source-grounded drafting, and approved CMS handoff. Use when planning, researching, illustrating, drafting, or handing off a publication-ready article.",
+  "keywords": [
+    "ghost",
+    "blogging",
+    "seo",
+    "content-creation",
+    "publishing",
+    "claude-code",
+    "ai-writing",
+    "claude-plugin",
+    "tonsofskills"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeremylongshore/tons-of-skills-marketplace.git",
+    "directory": "plugins/productivity/publishing-skills"
+  },
+  "homepage": "https://automatelab.tech/products/skills-and-plugins/publishing-skills/",
+  "bugs": "https://github.com/jeremylongshore/tons-of-skills-marketplace/issues",
+  "license": "MIT-0",
+  "author": {
+    "name": "AutomateLab",
+    "url": "https://github.com/AutomateLab-tech"
+  },
+  "files": [
+    "README.md",
+    ".claude-plugin",
+    "skills",
+    "LICENSE"
+  ]
+}

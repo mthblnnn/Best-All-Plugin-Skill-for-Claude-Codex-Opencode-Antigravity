@@ -1,0 +1,37 @@
+{
+  "name": "@intentsolutionsio/validate-plugin",
+  "version": "1.0.5",
+  "description": "Audit a Claude Code plugin and each of its parts (agents, hooks, MCP servers, marketplace catalog) and report two separate results: valid by Anthropic's spec, and meets the Tons of Skills marketplace tier.",
+  "keywords": [
+    "validation",
+    "plugin-development",
+    "quality-assurance",
+    "linting",
+    "claude-code",
+    "claude-plugin",
+    "tonsofskills"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeremylongshore/tons-of-skills-marketplace.git",
+    "directory": "plugins/skill-enhancers/validate-plugin"
+  },
+  "homepage": "https://tonsofskills.com/plugins/validate-plugin",
+  "bugs": "https://github.com/jeremylongshore/tons-of-skills-marketplace/issues",
+  "license": "MIT",
+  "author": {
+    "name": "Jeremy Longshore",
+    "email": "jeremy@intentsolutions.io"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "README.md",
+    ".claude-plugin",
+    "skills"
+  ],
+  "scripts": {
+    "postinstall": "node -e \"console.log(\\\"\\\\n→ This npm package is a tracking/proof artifact. Install the plugin via:\\\\n  ccpi install validate-plugin\\\\n  or /plugin install validate-plugin@claude-code-plugins-plus in Claude Code\\\\n\\\")\""
+  }
+}

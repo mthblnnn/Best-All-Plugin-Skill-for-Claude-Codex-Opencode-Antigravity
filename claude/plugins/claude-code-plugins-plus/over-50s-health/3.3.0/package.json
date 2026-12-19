@@ -1,0 +1,33 @@
+{
+  "name": "@intentsolutionsio/over-50s-health",
+  "private": true,
+  "version": "3.2.10",
+  "description": "Evidence-based health, fitness, nutrition, and longevity guidance for adults 50+",
+  "keywords": [
+    "health",
+    "fitness",
+    "nutrition",
+    "longevity",
+    "50+",
+    "claude-code",
+    "claude-plugin",
+    "tonsofskills"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeremylongshore/tons-of-skills-marketplace.git",
+    "directory": "plugins/productivity/over-50s-health"
+  },
+  "homepage": "https://tonsofskills.com/plugins/over-50s-health",
+  "bugs": "https://github.com/jeremylongshore/tons-of-skills-marketplace/issues",
+  "license": "MIT",
+  "author": {
+    "name": "Alister Lewis-Bowen",
+    "url": "https://github.com/ali5ter"
+  },
+  "files": [
+    "README.md",
+    ".claude-plugin",
+    "agents"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "@intentsolutionsio/pair-programmer",
+  "private": true,
+  "version": "1.0.11",
+  "description": "Graduated assistance framework to prevent skill atrophy when coding with AI",
+  "keywords": [
+    "pair-programming",
+    "coding",
+    "skill-development",
+    "graduated-assistance",
+    "claude-code",
+    "claude-plugin",
+    "tonsofskills"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeremylongshore/tons-of-skills-marketplace.git",
+    "directory": "plugins/productivity/pair-programmer"
+  },
+  "homepage": "https://tonsofskills.com/plugins/pair-programmer",
+  "bugs": "https://github.com/jeremylongshore/tons-of-skills-marketplace/issues",
+  "license": "MIT",
+  "author": {
+    "name": "Alister Lewis-Bowen",
+    "url": "https://github.com/ali5ter"
+  },
+  "files": [
+    "README.md",
+    ".claude-plugin",
+    "agents"
+  ]
+}

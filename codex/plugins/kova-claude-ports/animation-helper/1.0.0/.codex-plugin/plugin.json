@@ -1,0 +1,22 @@
+{
+  "name": "animation-helper",
+  "version": "1.0.0",
+  "description": "Skill animate (CSS/Framer Motion snippets) — déjà installée comme skill globale Claude Code.",
+  "author": {
+    "name": "community"
+  },
+  "license": "MIT",
+  "keywords": [],
+  "interface": {
+    "displayName": "animation-helper",
+    "shortDescription": "Skill animate (CSS/Framer Motion snippets) — déjà installée comme skill globale Claude Code.",
+    "longDescription": "Skill animate (CSS/Framer Motion snippets) — déjà installée comme skill globale Claude Code.",
+    "developerName": "community",
+    "category": "Creative",
+    "capabilities": [
+      "Read",
+      "Write"
+    ]
+  },
+  "skills": "./skills/"
+}

@@ -1,0 +1,33 @@
+{
+  "name": "@intentsolutionsio/obsidian-project-documentation",
+  "private": true,
+  "version": "3.2.11",
+  "description": "Automatically documents technical projects in Obsidian vaults during Claude Code sessions",
+  "keywords": [
+    "obsidian",
+    "documentation",
+    "notes",
+    "projects",
+    "claude-code",
+    "claude-plugin",
+    "tonsofskills"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeremylongshore/tons-of-skills-marketplace.git",
+    "directory": "plugins/productivity/obsidian-project-documentation"
+  },
+  "homepage": "https://tonsofskills.com/plugins/obsidian-project-documentation",
+  "bugs": "https://github.com/jeremylongshore/tons-of-skills-marketplace/issues",
+  "license": "MIT",
+  "author": {
+    "name": "Alister Lewis-Bowen",
+    "url": "https://github.com/ali5ter"
+  },
+  "files": [
+    "README.md",
+    ".claude-plugin",
+    "skills",
+    "agents"
+  ]
+}

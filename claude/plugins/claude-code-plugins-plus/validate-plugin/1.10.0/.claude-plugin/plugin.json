@@ -1,0 +1,21 @@
+{
+  "name": "validate-plugin",
+  "version": "1.10.0",
+  "description": "Audit a Claude Code plugin and each of its parts (agents, hooks, MCP servers, marketplace catalog) and report two separate results: valid by Anthropic's spec, and meets the Tons of Skills marketplace tier.",
+  "author": {
+    "name": "Jeremy Longshore",
+    "email": "jeremy@intentsolutions.io"
+  },
+  "repository": "https://github.com/jeremylongshore/claude-code-plugins",
+  "license": "MIT",
+  "keywords": [
+    "validation",
+    "plugin-development",
+    "quality-assurance",
+    "linting",
+    "hooks",
+    "mcp",
+    "agents",
+    "marketplace"
+  ]
+}

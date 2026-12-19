@@ -1,0 +1,21 @@
+{
+  "name": "feature-dev",
+  "version": "1.0.1",
+  "description": "Comprehensive feature development workflow with specialized agents for codebase exploration, architecture design, and quality review",
+  "author": {
+    "name": "Anthropic",
+    "email": "support@anthropic.com"
+  },
+  "keywords": [],
+  "interface": {
+    "displayName": "feature-dev",
+    "shortDescription": "Comprehensive feature development workflow with specialized agents for codebase exploration, architecture design, and quality review",
+    "longDescription": "Comprehensive feature development workflow with specialized agents for codebase exploration, architecture design, and quality review",
+    "developerName": "Anthropic",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ]
+  }
+}

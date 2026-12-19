@@ -1,0 +1,30 @@
+{
+  "name": "deep-implement",
+  "version": "0.2.1",
+  "description": "Implement code from /deep-plan sections with TDD, code review, and git workflow",
+  "author": {
+    "name": "piercelamb",
+    "url": "https://github.com/piercelamb"
+  },
+  "license": "MIT",
+  "keywords": [
+    "implementation",
+    "tdd",
+    "code-review",
+    "git",
+    "workflow"
+  ],
+  "interface": {
+    "displayName": "deep-implement",
+    "shortDescription": "Implement code from /deep-plan sections with TDD, code review, and git workflow",
+    "longDescription": "Implement code from /deep-plan sections with TDD, code review, and git workflow",
+    "developerName": "piercelamb",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ]
+  },
+  "repository": "https://github.com/piercelamb/deep-implement",
+  "skills": "./skills/"
+}

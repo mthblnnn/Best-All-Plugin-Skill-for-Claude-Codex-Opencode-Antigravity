@@ -1,0 +1,15 @@
+{
+  "name": "local",
+  "description": "Local plugins installed manually",
+  "owner": {
+    "name": "local"
+  },
+  "plugins": [
+    {
+      "name": "design-library",
+      "description": "A full design suite: 58 brand design systems + UI/UX, accessibility, motion, guidelines, and design-process skills.",
+      "source": "./design-library",
+      "category": "design"
+    }
+  ]
+}

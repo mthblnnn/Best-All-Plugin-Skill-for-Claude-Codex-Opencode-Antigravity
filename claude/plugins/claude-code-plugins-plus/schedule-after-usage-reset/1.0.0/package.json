@@ -1,0 +1,32 @@
+{
+  "name": "@intentsolutionsio/schedule-after-usage-reset",
+  "private": true,
+  "version": "1.0.1",
+  "description": "Automatically find the Claude usage reset time and schedule a deferred task to run right after the limit lifts.",
+  "keywords": [
+    "schedule",
+    "usage-reset",
+    "rate-limit",
+    "claude-code",
+    "automation",
+    "claude-plugin",
+    "tonsofskills"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeremylongshore/tons-of-skills-marketplace.git",
+    "directory": "plugins/productivity/schedule-after-usage-reset"
+  },
+  "homepage": "https://tonsofskills.com/plugins/schedule-after-usage-reset",
+  "bugs": "https://github.com/jeremylongshore/tons-of-skills-marketplace/issues",
+  "license": "MIT",
+  "author": {
+    "name": "patricksong1993",
+    "url": "https://github.com/patricksong1993"
+  },
+  "files": [
+    "README.md",
+    ".claude-plugin",
+    "skills"
+  ]
+}
