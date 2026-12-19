@@ -17,6 +17,5 @@
     "mcp",
     "devices",
     "kobiton"
-  ],
-  "mcpServers": "./.mcp.json"
+  ]
 }

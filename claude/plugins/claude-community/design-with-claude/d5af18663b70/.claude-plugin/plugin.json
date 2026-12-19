@@ -1,5 +1,5 @@
 {
-  "name": "design-with-claude",
+  "name": "design-with-claude-2",
   "description": "29 specialized design agents as slash commands — accessibility, motion, color, checkout, dashboards, and more",
   "version": "1.0.0",
   "author": {
@@ -8,5 +8,12 @@
   "homepage": "https://github.com/imsaif/design-with-claude",
   "repository": "https://github.com/imsaif/design-with-claude",
   "license": "MIT",
-  "keywords": ["design", "ux", "ui", "accessibility", "design-system", "agents"]
+  "keywords": [
+    "design",
+    "ux",
+    "ui",
+    "accessibility",
+    "design-system",
+    "agents"
+  ]
 }

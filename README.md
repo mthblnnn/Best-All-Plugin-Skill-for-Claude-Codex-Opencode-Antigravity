@@ -27,6 +27,8 @@
 
 Then type `/plugin` to browse everything. All plugin names: [`claude/INVENTORY.md`](claude/INVENTORY.md).
 
+After installing, plugins load at the next session start (or run `/reload-plugins`). Update the archive with `/plugin marketplace update best-all-plugins`, remove a plugin with `/plugin uninstall <name>`. Only add the **repository root** as a marketplace - some plugins contain their own nested marketplace files. Note the first clone is heavy (~1.5 GB, 80k+ files).
+
 > [!IMPORTANT]
 > **THIRD-PARTY CONTENT - NO CREDENTIALS INSIDE.** Every plugin comes from public marketplaces and their original authors (see [CREDITS.md](CREDITS.md)); each stays under its own license. No personal settings, tokens or API keys are included.
 

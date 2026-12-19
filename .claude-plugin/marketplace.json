@@ -17,7 +17,7 @@
       "version": "c82f95bc9d46"
     },
     {
-      "name": "claude-api",
+      "name": "api-reference",
       "source": "./claude/plugins/anthropic-agent-skills/claude-api/c82f95bc9d46",
       "description": "> **Note:** This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see [agentskills.io](http://agentskills.io).",
       "version": "c82f95bc9d46"
@@ -515,25 +515,25 @@
       "version": "1.22.0"
     },
     {
-      "name": "claude-memory-kit",
+      "name": "memory-kit",
       "source": "./claude/plugins/claude-code-plugins-plus/claude-memory-kit/1.1.0",
       "description": "5 Claude Code skills for context management. Save, load, update, share, and audit session memory across resets.",
       "version": "1.1.0"
     },
     {
-      "name": "claude-never-forgets",
+      "name": "never-forgets",
       "source": "./claude/plugins/claude-code-plugins-plus/claude-never-forgets/1.21.0",
       "description": "Persistent memory across sessions. Learns preferences, conventions, and corrections automatically.",
       "version": "1.21.0"
     },
     {
-      "name": "claude-pack",
+      "name": "agent-pack",
       "source": "./claude/plugins/claude-code-plugins-plus/claude-pack/1.1.0",
       "description": "Claude Code skill pack for building with the Claude API and Anthropic SDK (30 skills)",
       "version": "1.1.0"
     },
     {
-      "name": "claude-workflow-skills",
+      "name": "workflow-skills",
       "source": "./claude/plugins/claude-code-plugins-plus/claude-workflow-skills/1.7.1",
       "description": "Common workflow skills for Claude Code sessions: promote changes through the full release cycle, audit Claude Code plugins/skills/agents, audit project standards compliance, analyse projects for improvements, triage open GitHub issues, and review pull requests",
       "version": "1.7.1"
@@ -2819,7 +2819,7 @@
       "version": "5.4.0"
     },
     {
-      "name": "prompts.chat",
+      "name": "prompts-chat",
       "source": "./claude/plugins/prompts-chat/prompts-chat/1.0.0",
       "description": "Access thousands of AI prompts and skills directly in your AI coding assistant. Search prompts, discover skills, save your own, and improve prompts with AI.",
       "version": "1.0.0"
@@ -2843,7 +2843,7 @@
       "version": "2.6.0"
     },
     {
-      "name": "claude-mem",
+      "name": "mem",
       "source": "./claude/plugins/thedotmack/claude-mem/17.14.1",
       "description": "Persistent memory for AI coding agents: the next session starts where the last one left off. Works with Claude Code, Codex, Cursor, OpenCode and more.",
       "version": "17.14.1"
@@ -2854,5 +2854,6 @@
       "description": "UI/UX design intelligence. Searchable local database with 80 styles, 194 palettes, 74 font pairings, 25 charts, and 23 stacks (React, Next.js, Vue, Nuxt.js, Nuxt UI, Svelte, Astro, SwiftUI, React Native, Flutter, Tailwind, shadcn/ui, Jetpack Compose, Angular, Laravel, JavaFX, WPF, WinUI, Avalonia, Uno Platform, UWP, Three.js, PySide6/Qt). Use when designing, building, or reviewing UI: pages, components, color schemes, typography, layout, accessibility, animation, or data visualization.",
       "version": "2.15.0"
     }
-  ]
+  ],
+  "description": "All my AI-agent plugins, skills, agents, commands and MCP servers for Claude Code, Codex, OpenCode and Antigravity."
 }
