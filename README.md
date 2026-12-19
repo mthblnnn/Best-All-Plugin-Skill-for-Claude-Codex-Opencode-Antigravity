@@ -6,10 +6,10 @@
 
 *Every plugin, skill, agent and command I use across **Claude Code**, **Codex**, **OpenCode** and **Antigravity** - plus the MCP server configs they ship with - is archived in this public repo and reinstallable in minutes. It also works as a Claude Code marketplace.*
 
-[![Claude Plugins](https://img.shields.io/badge/Claude_Plugins-475-F97316?style=for-the-badge&logo=anthropic&logoColor=white)](https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode)
-[![Skills](https://img.shields.io/badge/Skills-8%2C538-14B8A6?style=for-the-badge)](https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode)
+[![Claude Plugins](https://img.shields.io/badge/Claude_Plugins-475-F97316?style=for-the-badge&logo=anthropic&logoColor=white)](https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity)
+[![Skills](https://img.shields.io/badge/Skills-8%2C538-14B8A6?style=for-the-badge)](https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity)
 [![MCP Servers](https://img.shields.io/badge/MCP_Servers-40-8B5CF6?style=for-the-badge)](#mcp-servers--api-keys)
-[![Files](https://img.shields.io/badge/Files-83%2C587-14B8A6?style=for-the-badge)](https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode)
+[![Files](https://img.shields.io/badge/Files-83%2C587-14B8A6?style=for-the-badge)](https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity)
 [![Discord](https://img.shields.io/badge/Discord-mth.blnn-8B5CF6?style=for-the-badge&logo=discord&logoColor=white)](https://github.com/mthblnnn)
 
 ![Best All Plugins & Skills for Claude Code, Codex, OpenCode and Antigravity](assets/banner.svg)
@@ -18,11 +18,26 @@
 
 </div>
 
-## Quick Start (Claude Code)
+## Quick Start
+
+**Claude Code** - marketplace:
 
 ```text
-/plugin marketplace add mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode
+/plugin marketplace add mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity
 /plugin install superpowers@best-all-plugins
+```
+
+**Codex, OpenCode and Antigravity** - PowerShell, from the repo root:
+
+```powershell
+# Codex (then enable the plugin in ~/.codex/config.toml)
+Copy-Item -Recurse "codex\plugins\kova-claude-ports\*" "$env:USERPROFILE\.codex\plugins\cache\"
+
+# OpenCode
+Copy-Item -Recurse "opencode\skills\*" "$env:USERPROFILE\.config\opencode\skills\"
+
+# Antigravity
+Copy-Item -Recurse "claude\skills\*" "$env:USERPROFILE\.gemini\config\skills\"
 ```
 
 Then type `/plugin` to browse everything. All plugin names: [`claude/INVENTORY.md`](claude/INVENTORY.md).
@@ -39,7 +54,7 @@ After installing, plugins load at the next session start (or run `/reload-plugin
 - Run every command below from the repository root (after cloning).
 
 ```powershell
-git clone https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode
+git clone https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity
 ```
 
 ---
@@ -52,7 +67,7 @@ git clone https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Ope
 2. Register this repository as a marketplace:
 
 ```text
-/plugin marketplace add mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode
+/plugin marketplace add mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity
 ```
 
 3. Install any plugin by name:
