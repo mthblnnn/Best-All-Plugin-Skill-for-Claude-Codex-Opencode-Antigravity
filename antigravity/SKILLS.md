@@ -2,7 +2,7 @@
 
 820 skills installed in `~/.gemini/config/skills/` (one folder per skill, each with a `SKILL.md`).
 
-They were installed from the plugin collection in this repo - see `claude/INVENTORY.md` for the source plugin (a few may come from other sources).
+This is the exact list of the 820 skills in `antigravity/plugins/best-all-skills/skills/` - see `claude/INVENTORY.md` for the source plugin.
 
 ```text
 2026
