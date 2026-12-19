@@ -14,7 +14,7 @@ Antigravity reads its configuration from `~/.gemini/`:
 ## Install skills
 
 ```powershell
-# Windows - the 186 standalone skills (plugin skills live under claude\plugins\<marketplace>\<plugin>\<version>\skills))
+# Windows - the 186 standalone skills (plugin skills live under claude\plugins\<marketplace>\<plugin>\<version>\skills)
 Copy-Item -Recurse "claude\skills\*" "$env:USERPROFILE\.gemini\config\skills\"
 ```
 
