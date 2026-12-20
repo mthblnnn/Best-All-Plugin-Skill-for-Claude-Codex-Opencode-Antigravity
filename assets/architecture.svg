@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="350" viewBox="0 0 1600 350" role="img" aria-labelledby="arch-title arch-desc">
+  <title id="arch-title">Repository Architecture Map</title>
+  <desc id="arch-desc">Visual diagram showing how this repository maps into five modules: claude, codex, opencode, antigravity, and motion-design, with exact counts and destination paths.</desc>
+  <defs>
+    <linearGradient id="archBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d111a"/>
+      <stop offset="100%" stop-color="#141b2b"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="350" rx="20" fill="url(#archBg)" stroke="#ffffff" stroke-opacity="0.11" stroke-width="1.5"/>
+
+  <!-- Root node -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <rect x="520" y="26" width="560" height="54" rx="14" fill="#1b2438" stroke="#93c5fd" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="800" y="59" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">Best-All-Plugin-Skill Repository (97,717 files)</text>
+
+    <!-- Connector lines -->
+    <g stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.8" fill="none">
+      <path d="M 800 80 V 112"/>
+      <path d="M 176 112 H 1424"/>
+      <path d="M 176 112 V 142"/>
+      <path d="M 488 112 V 142"/>
+      <path d="M 800 112 V 142"/>
+      <path d="M 1112 112 V 142"/>
+      <path d="M 1424 112 V 142"/>
+    </g>
+
+    <!-- 1. claude/ -->
+    <g transform="translate(36, 142)">
+      <rect width="280" height="176" rx="16" fill="url(#cardBg)" stroke="#D97757" stroke-opacity="0.55" stroke-width="1.5"/>
+      <text x="22" y="38" font-size="22" font-weight="800" fill="#fdba74">claude/</text>
+      <text x="22" y="68" font-size="16" font-weight="600" fill="#ffffff">475 plugins · 8,538 skills</text>
+      <text x="22" y="94" font-size="14" fill="#94a3b8">793 agents · 1,121 commands</text>
+      <text x="22" y="116" font-size="14" fill="#94a3b8">42 hooks · 40+ MCP servers</text>
+      <rect x="20" y="134" width="240" height="26" rx="8" fill="#0b0f17"/>
+      <text x="32" y="152" font-family="ui-monospace, Consolas, monospace" font-size="12.5" fill="#fdba74">/plugin marketplace add</text>
+    </g>
+
+    <!-- 2. codex/ -->
+    <g transform="translate(348, 142)">
+      <rect width="280" height="176" rx="16" fill="url(#cardBg)" stroke="#10A37F" stroke-opacity="0.55" stroke-width="1.5"/>
+      <text x="22" y="38" font-size="22" font-weight="800" fill="#5eead4">codex/</text>
+      <text x="22" y="68" font-size="16" font-weight="600" fill="#ffffff">22 ports + ECC · 1,381 skills</text>
+      <text x="22" y="94" font-size="14" fill="#94a3b8">5 MCP servers · config.toml</text>
+      <text x="22" y="116" font-size="14" fill="#94a3b8">11,602 archived files</text>
+      <rect x="20" y="134" width="240" height="26" rx="8" fill="#0b0f17"/>
+      <text x="32" y="152" font-family="ui-monospace, Consolas, monospace" font-size="12.5" fill="#5eead4">~/.codex/plugins/cache/</text>
+    </g>
+
+    <!-- 3. opencode/ -->
+    <g transform="translate(660, 142)">
+      <rect width="280" height="176" rx="16" fill="url(#cardBg)" stroke="#8B5CF6" stroke-opacity="0.55" stroke-width="1.5"/>
+      <text x="22" y="38" font-size="22" font-weight="800" fill="#c4b5fd">opencode/</text>
+      <text x="22" y="68" font-size="16" font-weight="600" fill="#ffffff">415 skills · 27 agents</text>
+      <text x="22" y="94" font-size="14" fill="#94a3b8">102 commands · ECC plugin</text>
+      <text x="22" y="116" font-size="14" fill="#94a3b8">prompts, tools &amp; instructions</text>
+      <rect x="20" y="134" width="240" height="26" rx="8" fill="#0b0f17"/>
+      <text x="32" y="152" font-family="ui-monospace, Consolas, monospace" font-size="12.5" fill="#c4b5fd">~/.config/opencode/</text>
+    </g>
+
+    <!-- 4. antigravity/ -->
+    <g transform="translate(972, 142)">
+      <rect width="280" height="176" rx="16" fill="url(#cardBg)" stroke="#4285F4" stroke-opacity="0.55" stroke-width="1.5"/>
+      <text x="22" y="38" font-size="22" font-weight="800" fill="#93c5fd">antigravity/</text>
+      <text x="22" y="68" font-size="16" font-weight="600" fill="#ffffff">820 skills · 26 MCP servers</text>
+      <text x="22" y="94" font-size="14" fill="#94a3b8">best-all-skills + ECC plugin</text>
+      <text x="22" y="116" font-size="14" fill="#94a3b8">3 workflows · GEMINI.md</text>
+      <rect x="20" y="134" width="240" height="26" rx="8" fill="#0b0f17"/>
+      <text x="32" y="152" font-family="ui-monospace, Consolas, monospace" font-size="12.5" fill="#93c5fd">~/.gemini/config/skills/</text>
+    </g>
+
+    <!-- 5. motion-design/ -->
+    <g transform="translate(1284, 142)">
+      <rect width="280" height="176" rx="16" fill="url(#cardBg)" stroke="#60a5fa" stroke-opacity="0.78" stroke-width="1.8"/>
+      <text x="22" y="38" font-size="22" font-weight="800" fill="#7dd3fc">motion-design/</text>
+      <text x="22" y="68" font-size="16" font-weight="600" fill="#ffffff">15 motion skills · V4 60 fps</text>
+      <text x="22" y="94" font-size="14" fill="#94a3b8">HyperFrames + GSAP + FFmpeg</text>
+      <text x="22" y="116" font-size="14" fill="#94a3b8">EasingWizard MCP · SFX · 16:9/9:16</text>
+      <rect x="20" y="134" width="240" height="26" rx="8" fill="#0b0f17"/>
+      <text x="32" y="152" font-family="ui-monospace, Consolas, monospace" font-size="12.5" fill="#7dd3fc">Universal · All 4 AI Tools</text>
+    </g>
+  </g>
+</svg>
