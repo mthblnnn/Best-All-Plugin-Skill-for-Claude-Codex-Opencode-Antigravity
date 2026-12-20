@@ -1,113 +1,137 @@
 {
-  "name": "studio-motion-design-v4",
-  "version": "4.0.0",
+  "name": "studio-motion-design-v8",
+  "version": "8.1.0",
+  "builtWith": "Google Antigravity (portable to Claude Code, Codex, and OpenCode)",
   "engine": {
     "composer": "hyperframes@0.10.55",
     "animation": "gsap@3.12.7",
-    "encoder": "ffmpeg (libx264 + aac)",
+    "encoder": "ffmpeg (libx264 + aac + gdigrab + delogo + loudnorm + alimiter)",
+    "automation": "Windows PowerShell + Win32 user32.dll (SetCursorPos / SetForegroundWindow)",
     "mcp": {
       "easingwizard": "@easingwizard/mcp-server@^1.0.7",
       "presetsUsed": ["SPRING", "OVERSHOOT"]
     }
   },
   "canvas": {
+    "master_16x9_4k": {
+      "width": 3840,
+      "height": 2160,
+      "stageScaleWrapper": "#stage-4k { width: 1920px; height: 1080px; transform: scale(2); transform-origin: 0 0; }",
+      "fps": 60,
+      "durationSeconds": 28.6,
+      "purpose": "True 4K UHD master for YouTube, landing pages, cinema displays"
+    },
     "discord_16x9": {
       "width": 1920,
       "height": 1080,
+      "source": "Supersampled via Lanczos from 3840x2160 4K master",
       "fps": 60,
-      "durationSeconds": 20,
-      "maxSizeMB": 9.75,
-      "purpose": "Discord (no-Nitro <10 MB), YouTube, X/Twitter, web hero"
+      "durationSeconds": 28.6,
+      "maxSizeMB": 9.5,
+      "purpose": "Discord (no-Nitro <10 MB), X/Twitter, instant web sharing"
     },
-    "reels_9x16": {
-      "width": 1080,
-      "height": 1920,
+    "reels_9x16_4k": {
+      "width": 2160,
+      "height": 3840,
+      "stageScaleWrapper": "#stage-4k { width: 1080px; height: 1920px; transform: scale(2); transform-origin: 0 0; }",
       "fps": 60,
-      "durationSeconds": 20,
-      "maxSizeMB": 9.75,
+      "durationSeconds": 28.6,
       "safeZones": {
         "captionTopGapPx": 22,
         "captionBottomGapPx": 22,
         "bottomClearancePaddingPx": 120
       },
-      "purpose": "Instagram Reels, TikTok, YouTube Shorts"
+      "purpose": "Instagram Reels, TikTok, YouTube Shorts (4K native + 1080p web export)"
+    }
+  },
+  "capturePipeline": {
+    "desktopLiveCapture": {
+      "method": "ffmpeg -f gdigrab -draw_mouse 0 -framerate 60",
+      "uiInteraction": "Programmatic Win32 SetCursorPos sweeps trigger real live charts, tooltips, and crosshairs while Windows draws ZERO cursor pixels onto the frame",
+      "upscale4k": "Lanczos 2x + micro unsharp=3:3:0.35:3:3:0.0, libx264 CRF 12, yuv420p"
+    },
+    "websiteClipCleanup": {
+      "method": "Strip audio (-an), crop browser chrome, remove any stationary pointer via targeted delogo on dark void, upscale 2x Lanczos to 3840x1984 @ 60fps CRF 12"
     }
   },
   "visualDirection": {
     "stage": {
-      "bgDeep": "#0e1118",
-      "bgCenterKeyLight": "#22293a",
-      "bgMid": "#151a24",
-      "gridSizePx": 96,
-      "gridOpacity": 0.045,
-      "ambientLightBeam": true
+      "style": "Clean matte neutral studio grey (no 3D floor grid, no bokeh circles, no heavy blue tint)",
+      "bgDeep": "#0e0f12",
+      "bgMid": "#17191d",
+      "bgCenterSoftbox": "#24272d",
+      "ambientSoftboxBreathing": true
     },
     "palette": {
       "inkPrimary": "#ffffff",
-      "inkSoft": "#cbd5e1",
-      "inkMuted": "#94a3b8",
+      "inkSoft": "#d1d5db",
+      "inkMuted": "#9ca3af",
       "accentPrimary": "#60a5fa",
       "accentBright": "#93c5fd"
     },
     "typography": {
       "display": "Plus Jakarta Sans (700-800, local TTF via @font-face)",
       "body": "Inter (400-600, local TTF via @font-face)",
-      "avoidCondensedFonts": true
+      "noDashesInCopy": true
     },
     "brandMark": {
       "bareFloatingSvg": true,
       "backgroundBox": false,
       "motionBlurPluginOnSvgMark": false,
-      "note": "Use the raw vector SVG paths directly without any square/circle card behind it, and avoid DOM-cloning motion-blur wrappers on split-polygon logos."
+      "animations": [
+        "3D polygon split-assembly entrance + cyan light glint sweep",
+        "360-degree 3D Y-spin & physical squash-and-stretch bounce",
+        "Mid-reel shutter-door polygon split dive transition",
+        "Slow SVG pathLength=100 stroke-dashoffset draw-on then fill in outro"
+      ]
     },
     "screenGrading": {
-      "darkUiVideoFilter": "brightness(1.24) contrast(1.08) saturate(1.14)",
+      "darkUiVideoFilter": "brightness(1.22) contrast(1.07) saturate(1.12)",
       "windowBorder": "1.5px solid rgba(255, 255, 255, 0.24)",
       "windowTopRim": "rgba(255, 255, 255, 0.46)",
-      "backdropAura": "radial-gradient(ellipse at center, rgba(165, 200, 255, 0.22) 0%, rgba(96, 165, 250, 0.08) 44%, transparent 72%)",
       "animatedSpecularGlareSweep": true
     },
     "outroOmnibar": {
-      "style": "Apple/Arc frosted-glass pill with lock icon, URL text, launch arrow badge, and animated specular sheen",
-      "cursor": "macOS pointer entering from off-screen bottom-right, transformOrigin 21% 14%, physical click depression synced to click.mp3 + chime.mp3"
+      "style": "Slow SVG stroke-dashoffset draw-on frosted-glass omnibar + left-to-right URL reveal (no double animation)",
+      "cursor": "Sleek black pointer (#0b0c0f) with crisp white outline (#ffffff, stroke-width 1.65), glides in slowly, clicks ONCE at 26.85s, tucks away off-screen at 28.54s, clean cut at 28.60s"
     }
   },
   "gsapGuardrails": [
     "Always load local assets/gsap.min.js so headless Chromium workers never depend on external CDNs.",
     "Put all initial hidden states in immediate gsap.set(...) outside the paused timeline to prevent frame-0 flashes.",
     "Pass immediateRender: false on every delayed tl.fromTo(...) so semi-opaque layers never stack at t=0.",
-    "Always repeat opacity: 1 explicitly in the destination vars of any fromTo that reveals a hidden element (prevents cold-seek multi-worker invisibility).",
-    "Ensure zero overlapping GSAP tweens on the same property; always validate with `npx hyperframes lint --json` before rendering."
+    "Always repeat opacity: 1 explicitly in the destination vars of any fromTo that reveals a hidden element.",
+    "Ensure zero overlapping GSAP tweens on the same property; validate with `npx hyperframes lint` before rendering."
   ],
-  "easingCurves": {
-    "snappyEntry": "expo.out",
-    "physicalBounce": "back.out(1.6) to back.out(2.2)",
-    "whipExit": "power4.in",
-    "cameraDrift": "sine.inOut",
-    "cursorGlide": "power3.out"
-  },
   "audioMastering": {
     "stripSourceCaptureAudio": true,
-    "musicStyle": "Instrumental-only energetic modern tech-house / electronic groove (zero vocals, zero synthetic AI beeps)",
+    "musicStyle": "Instrumental-only energetic modern tech-house groove (Mixkit #634 — zero vocals, zero AI synth beeps)",
     "foleySfxSource": "skills/media-use/audio/assets/sfx/",
-    "sfxUsedInV4": [
-      "whoosh-short.mp3",
-      "impact-bass-1.mp3",
-      "whoosh-cinematic.mp3",
-      "click.mp3",
-      "chime.mp3"
+    "sfxUsedInV8": [
+      "whoosh-short.mp3 (0.08s intro)",
+      "pop.mp3 (2.76s K-bounce)",
+      "impact-bass-1.mp3 (6.22s drop into website)",
+      "whoosh-cinematic.mp3 (14.12s K shutter-door split)",
+      "click.mp3 (26.85s isolated crisp click in dead silence)",
+      "chime.mp3 (26.87s delicate confirmation tail fading out cleanly by 28.50s)"
     ],
-    "loudnessTarget": {
-      "integratedLUFS": -14,
-      "truePeakDB": -1.5,
-      "lra": 9,
+    "outroFadeChoreography": {
+      "bgmNormalizedFirstLUFS": -15,
+      "fadeStartSec": 23.10,
+      "fadeDurationSec": 3.10,
+      "fadeCurve": "hsin",
+      "preClickSilenceRangeSec": "26.20 to 26.84 (-91.0 dB)",
+      "isolatedClickSec": 26.85,
+      "cleanCutEndSec": 28.60
+    },
+    "outputFormat": {
       "sampleRateHz": 48000,
-      "channels": 2
+      "channels": 2,
+      "limiter": "alimiter=limit=0.92:attack=5:release=50"
     }
   },
   "exportEncoding": {
-    "hyperframesRender": "npx --yes hyperframes render --quality looks --fps 60",
-    "ffmpegPrimary": "-c:v libx264 -preset slow -crf 19 -pix_fmt yuv420p -c:a aac -b:a 192k -ar 48000 -movflags +faststart",
-    "ffmpegDiscordFallbackIfOver975MB": "-c:v libx264 -preset slow -crf 21 -pix_fmt yuv420p -c:a aac -b:a 160k -ar 48000 -movflags +faststart"
+    "hyperframesRender4k": "npx hyperframes render <project> -o <out.mp4> --fps 60 --quality high",
+    "ffmpegDiscordSupersample": "-vf scale=1920:1080:flags=lanczos -c:v libx264 -preset slow -b:v 2400k -maxrate 3000k -bufsize 4800k -pix_fmt yuv420p -c:a aac -b:a 160k -ar 48000 -movflags +faststart"
   }
 }

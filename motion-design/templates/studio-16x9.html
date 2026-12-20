@@ -3,8 +3,8 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Studio Motion V4 Template — 16:9 (1920x1080 @ 60fps)</title>
-    <!-- Bundle GSAP 3.12.7 locally at assets/gsap.min.js for deterministic offline renders -->
+    <title>Studio Motion V8.1 4K Template — 16:9 (3840x2160 @ 60fps)</title>
+    <!-- Bundle GSAP 3.12.7 locally at assets/gsap.min.js for deterministic multi-worker renders -->
     <script src="assets/gsap.min.js"></script>
     <style>
       @font-face {
@@ -21,9 +21,10 @@
       }
 
       :root {
-        --bg-deep: #0e1118;
+        --bg-deep: #0e0f12;
         --ink: #ffffff;
-        --ink-soft: #cbd5e1;
+        --ink-soft: #d1d5db;
+        --ink-muted: #9ca3af;
         --accent-bright: #93c5fd;
         --display: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
         --body: 'Inter', system-ui, sans-serif;
@@ -32,39 +33,39 @@
       * { box-sizing: border-box; margin: 0; padding: 0; }
       html, body, #root {
         position: relative;
-        width: 1920px;
-        height: 1080px;
+        width: 3840px;
+        height: 2160px;
         overflow: hidden;
         background: var(--bg-deep);
         font-family: var(--body);
         -webkit-font-smoothing: antialiased;
+        text-rendering: geometricPrecision;
       }
 
-      /* Luminous Studio Graphite Stage (keeps dark-mode captures crisp & bright) */
+      /* True 4K UHD wrapper: design on 1920x1080 coordinates, render natively at 3840x2160 */
+      #stage-4k {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        transform: scale(2);
+        transform-origin: 0 0;
+        overflow: hidden;
+      }
+
+      /* Clean Matte Neutral Studio Grey Stage */
       .studio-stage {
         position: absolute;
         inset: 0;
         z-index: 1;
-        background: radial-gradient(ellipse 78% 64% at 50% 40%, #22293a 0%, #151a24 52%, #0d1017 100%);
+        background: radial-gradient(ellipse 76% 66% at 50% 42%, #24272d 0%, #17191d 54%, #0e0f12 100%);
       }
-      #studio-light {
+      #studio-softbox {
         position: absolute;
-        inset: -120px;
-        background:
-          radial-gradient(62% 52% at 50% 24%, rgba(226, 236, 255, 0.16) 0%, transparent 62%),
-          radial-gradient(46% 42% at 18% 82%, rgba(96, 165, 250, 0.13) 0%, transparent 66%);
-      }
-      .studio-grid {
-        position: absolute;
-        inset: 0;
-        background-image:
-          linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
-          linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
-        background-size: 96px 96px;
-        mask-image: radial-gradient(ellipse 74% 68% at 50% 50%, #000 18%, transparent 82%);
+        inset: -140px;
+        background: radial-gradient(56% 48% at 50% 34%, rgba(255, 255, 255, 0.065) 0%, transparent 66%);
       }
 
-      /* Bare floating brand mark (NO box, NO background card) */
+      /* Bare floating vector brand mark (NO box, NO background card) */
       .logo-layer {
         position: absolute;
         inset: 0;
@@ -77,7 +78,7 @@
       #brand-mark {
         width: 148px;
         height: 148px;
-        filter: drop-shadow(0 18px 34px rgba(0, 0, 0, 0.48)) drop-shadow(0 0 24px rgba(147, 197, 253, 0.22));
+        filter: drop-shadow(0 18px 34px rgba(0, 0, 0, 0.52));
       }
 
       /* Studio-lit 3D capture window with specular top rim + glare sweep */
@@ -95,16 +96,16 @@
         height: 892px;
         border-radius: 24px;
         overflow: hidden;
-        background: #141822;
+        background: #14161b;
         border: 1.5px solid rgba(255, 255, 255, 0.24);
         border-top-color: rgba(255, 255, 255, 0.46);
-        box-shadow: 0 52px 140px rgba(0, 0, 0, 0.78), 0 0 90px rgba(147, 197, 253, 0.14);
+        box-shadow: 0 52px 140px rgba(0, 0, 0, 0.78);
       }
       .studio-window video {
         width: 100%;
         height: 100%;
         object-fit: cover;
-        filter: brightness(1.24) contrast(1.08) saturate(1.14);
+        filter: brightness(1.22) contrast(1.07) saturate(1.12);
       }
       .glare-sweep {
         position: absolute;
@@ -112,124 +113,192 @@
         left: -45%;
         width: 42%;
         height: 140%;
-        background: linear-gradient(108deg, transparent 22%, rgba(255, 255, 255, 0.16) 50%, transparent 78%);
+        background: linear-gradient(108deg, transparent 22%, rgba(255, 255, 255, 0.14) 50%, transparent 78%);
         z-index: 4;
       }
 
-      /* Apple / Arc Frosted-Glass Omnibar Outro */
+      /* Slow SVG Draw-On Frosted-Glass Omnibar Outro */
       .scene-outro {
         position: absolute;
         inset: 0;
         display: flex;
-        flex-direction: column;
         align-items: center;
         justify-content: center;
-        z-index: 32;
+        z-index: 42;
       }
       #outro-stack {
         display: flex;
         flex-direction: column;
         align-items: center;
         gap: 32px;
-        margin-top: 150px;
+        margin-top: 140px;
       }
       #glass-omnibar {
         position: relative;
-        overflow: hidden;
-        padding: 22px 44px 22px 34px;
-        border-radius: 999px;
-        background: linear-gradient(180deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.07) 100%);
-        border: 1.5px solid rgba(255, 255, 255, 0.28);
-        border-top-color: rgba(255, 255, 255, 0.56);
-        box-shadow: 0 28px 80px rgba(0, 0, 0, 0.55), 0 0 60px rgba(147, 197, 253, 0.16);
-        display: inline-flex;
+        width: 780px;
+        height: 112px;
+        border-radius: 56px;
+        display: flex;
         align-items: center;
-        gap: 22px;
+        justify-content: center;
+        gap: 20px;
+      }
+      #omni-fill {
+        position: absolute;
+        inset: 0;
+        border-radius: 56px;
+        overflow: hidden;
+        background: linear-gradient(180deg, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0.05) 100%);
+        box-shadow: 0 28px 80px rgba(0, 0, 0, 0.52), inset 0 1px 0 rgba(255, 255, 255, 0.34);
+      }
+      #omni-svg-border {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+      }
+      #omni-border-rect {
+        fill: none;
+        stroke: rgba(255, 255, 255, 0.42);
+        stroke-width: 2;
       }
       #url-text {
+        position: relative;
+        z-index: 2;
         font-family: var(--display);
-        font-size: 56px;
+        font-size: 46px;
         font-weight: 700;
-        letter-spacing: -0.025em;
+        letter-spacing: -0.02em;
         color: #ffffff;
       }
-      #mac-cursor {
+      .upd-main {
+        font-family: var(--display);
+        font-size: 30px;
+        font-weight: 600;
+        color: #f3f4f6;
+      }
+
+      /* Sleek Black Pointer With Crisp White Outline */
+      #dark-cursor {
         position: absolute;
         left: 0;
         top: 0;
-        width: 112px;
-        height: 112px;
+        width: 96px;
+        height: 96px;
         z-index: 48;
-        filter: drop-shadow(0 14px 26px rgba(0, 0, 0, 0.52));
+        pointer-events: none;
+        filter: drop-shadow(0 12px 22px rgba(0, 0, 0, 0.52));
       }
     </style>
   </head>
   <body>
-    <div id="root" data-composition-id="studio-v4-16x9" data-start="0" data-duration="20" data-fps="60" data-width="1920" data-height="1080">
-      <audio id="bgm" src="assets/audio/master_mix.wav" data-start="0" data-duration="20" data-track-index="20" data-volume="1"></audio>
+    <div
+      id="root"
+      data-composition-id="studio-v8-16x9-4k"
+      data-start="0"
+      data-duration="28.6"
+      data-fps="60"
+      data-width="3840"
+      data-height="2160"
+    >
+      <audio
+        id="bgm"
+        src="assets/audio/master_v8_mix.wav"
+        data-start="0"
+        data-duration="28.6"
+        data-track-index="20"
+        data-volume="1"
+      ></audio>
 
-      <div class="studio-stage">
-        <div id="studio-light"></div>
-        <div class="studio-grid"></div>
-      </div>
+      <div id="stage-4k">
+        <div class="studio-stage"><div id="studio-softbox"></div></div>
 
-      <!-- Replace polygon/path with your own bare white brand mark SVG -->
-      <div class="logo-layer">
-        <div id="brand-mark">
-          <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <polygon points="18,20 34,20 34,80 18,80" fill="#ffffff" />
-            <polygon points="38,50 80,20 82,36 52,54 82,80 62,80" fill="#e8f1ff" />
-          </svg>
-        </div>
-      </div>
-
-      <!-- Replace clips with your cropped, audio-stripped (-an) 60fps MP4 captures -->
-      <div class="cinema-layer">
-        <div class="studio-window" id="fr-0">
-          <video id="clip-0" class="clip" src="assets/clips/clip_01.mp4" data-start="3.62" data-duration="12.80" data-track-index="4" muted playsinline></video>
-          <div class="glare-sweep" id="gl-0"></div>
-        </div>
-      </div>
-
-      <!-- Frosted-Glass Omnibar Outro with Physical macOS Cursor Click -->
-      <section id="sec-outro" class="clip scene-outro" data-start="16.45" data-duration="3.55" data-track-index="15">
-        <div id="outro-stack">
-          <div id="glass-omnibar">
-            <span id="url-text">your-product.example</span>
+        <div class="logo-layer">
+          <div id="brand-mark">
+            <!-- Replace with your own bare vector brand mark (pathLength="100" enables SVG draw-on) -->
+            <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <polygon id="mark-p1" pathLength="100" points="16,22 30.2,22 30.2,48.2 59.8,22 84.5,22 16,78" fill="#ffffff" stroke="#ffffff" stroke-width="2.2" stroke-linejoin="round" />
+              <polygon id="mark-p2" pathLength="100" points="57.8,47 84.5,78 63.8,78 46.6,57.4" fill="#ffffff" stroke="#ffffff" stroke-width="2.2" stroke-linejoin="round" />
+            </svg>
           </div>
         </div>
-        <svg id="mac-cursor" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M5 3.2L18.8 14.1L12.7 14.9L15.6 20.6L13.1 21.9L10.1 16.2L5.2 19.6L5 3.2Z" fill="#ffffff" stroke="#0d1017" stroke-width="1.35" stroke-linejoin="round" />
-        </svg>
-      </section>
+
+        <div class="cinema-layer">
+          <div class="studio-window" id="fr-0">
+            <video class="clip" src="assets/clips/demo_capture_4k.mp4" data-start="2.4" data-duration="20.6" data-track-index="4" muted playsinline></video>
+            <div class="glare-sweep" id="gl-0"></div>
+          </div>
+        </div>
+
+        <!-- BEAT 5 (23.15s - 28.60s): Slow SVG Draw-On Finale + Sleek Black Cursor Click -> Clean Cut -->
+        <section id="sec-outro" class="clip scene-outro" data-start="23.15" data-duration="5.45" data-track-index="15">
+          <div id="outro-stack">
+            <div id="glass-omnibar">
+              <div id="omni-fill"></div>
+              <svg id="omni-svg-border" viewBox="0 0 780 112" preserveAspectRatio="none">
+                <rect id="omni-border-rect" pathLength="100" x="1" y="1" width="778" height="110" rx="55" />
+              </svg>
+              <span id="url-text">yourproduct.dev</span>
+            </div>
+            <div id="outro-updates">
+              <div class="upd-main">Available now. Many more updates are coming soon.</div>
+            </div>
+          </div>
+
+          <svg id="dark-cursor" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M5 3.2L18.8 14.1L12.7 14.9L15.6 20.6L13.1 21.9L10.1 16.2L5.2 19.6L5 3.2Z" fill="#0b0c0f" stroke="#ffffff" stroke-width="1.65" stroke-linejoin="round" />
+          </svg>
+        </section>
+      </div>
     </div>
 
     <script>
-      // Immediate baselines outside timeline -> zero frame-0 flash!
       gsap.set("#fr-0", { opacity: 0, transformPerspective: 1650 });
-      gsap.set("#gl-0", { x: -240, opacity: 0 });
-      gsap.set("#mac-cursor", { x: 1680, y: 1200, scale: 1 });
+      gsap.set("#gl-0", { x: -300, opacity: 0 });
+      gsap.set(["#mark-p1", "#mark-p2"], { strokeDasharray: 100, strokeDashoffset: 0, strokeOpacity: 0, fillOpacity: 1 });
+      gsap.set("#omni-border-rect", { strokeDasharray: 100, strokeDashoffset: 100, opacity: 0 });
+      gsap.set("#omni-fill", { opacity: 0 });
+      gsap.set("#url-text", { clipPath: "inset(0 100% 0 0)" });
+      gsap.set("#outro-updates", { opacity: 0, y: 20 });
+      gsap.set("#dark-cursor", { x: 1680, y: 1200, scale: 1 });
 
       const tl = gsap.timeline({ paused: true });
 
-      // 3D Hero Tilt Entry + Glare Sweep (immediateRender: false + explicit opacity: 1 in destination!)
-      tl.fromTo("#fr-0", { y: 140, rotateX: 16, rotateY: -10, scale: 0.85, opacity: 0 }, { y: 0, rotateX: 0, rotateY: 0, scale: 1.0, opacity: 1, duration: 0.56, ease: "expo.out", immediateRender: false }, 3.62);
-      tl.fromTo("#gl-0", { x: -200, opacity: 0.9 }, { x: 2400, opacity: 0, duration: 0.95, ease: "power2.out", immediateRender: false }, 3.74);
-      tl.to("#fr-0", { scale: 0.86, filter: "blur(10px)", opacity: 0, duration: 0.26, ease: "power3.in" }, 16.20);
+      tl.to("#studio-softbox", { scale: 1.05, duration: 14.3, ease: "sine.inOut" }, 0);
+      tl.to("#studio-softbox", { scale: 1.0, duration: 14.3, ease: "sine.inOut" }, 14.3);
 
-      // Bare brand mark + frosted-glass omnibar + synced click at 17.65s
-      tl.set("#brand-mark", { x: 0, y: -340, scale: 0.72, opacity: 0 }, 16.46);
-      tl.to("#brand-mark", { x: 0, y: -185, scale: 1.15, opacity: 1, duration: 0.54, ease: "back.out(1.6)" }, 16.50);
-      tl.fromTo("#glass-omnibar", { y: 40, scale: 0.92, opacity: 0 }, { y: 0, scale: 1.0, opacity: 1, duration: 0.50, ease: "expo.out", immediateRender: false }, 16.66);
-      tl.to("#mac-cursor", { x: 1035, y: 526, duration: 0.62, ease: "power3.out" }, 16.88);
-      tl.to("#mac-cursor", { scale: 0.82, duration: 0.08, ease: "power2.in", transformOrigin: "21% 14%" }, 17.65);
-      tl.to("#mac-cursor", { scale: 1.0, duration: 0.22, ease: "back.out(2.0)", transformOrigin: "21% 14%" }, 17.73);
-      tl.to("#glass-omnibar", { scale: 0.96, duration: 0.08, ease: "power2.in" }, 17.65);
-      tl.to("#glass-omnibar", { scale: 1.02, duration: 0.24, ease: "back.out(2.2)" }, 17.73);
-      tl.to("#url-text", { color: "#93c5fd", duration: 0.20 }, 17.65);
+      // Showcase window entry + exit before outro
+      tl.fromTo("#fr-0", { y: 140, rotateX: 16, scale: 0.88, opacity: 0 }, { y: 0, rotateX: 0, scale: 1, opacity: 1, duration: 0.65, ease: "expo.out", immediateRender: false }, 2.4);
+      tl.fromTo("#gl-0", { x: -200, opacity: 0.9 }, { x: 2400, opacity: 0, duration: 1.05, ease: "power2.out", immediateRender: false }, 2.55);
+      tl.to("#fr-0", { scale: 0.88, filter: "blur(10px)", opacity: 0, duration: 0.30, ease: "power3.in" }, 22.95);
+
+      // Outro SVG draw-on (BGM smoothly fades 23.10s -> 26.20s to -91 dB silence)
+      tl.set("#brand-mark", { x: 0, y: -190, scale: 1.18, opacity: 1 }, 23.18);
+      tl.set(["#mark-p1", "#mark-p2"], { fillOpacity: 0, strokeOpacity: 1, strokeDashoffset: 100 }, 23.18);
+      tl.to("#mark-p1", { strokeDashoffset: 0, duration: 1.05, ease: "power2.inOut" }, 23.22);
+      tl.to("#mark-p2", { strokeDashoffset: 0, duration: 0.85, ease: "power2.inOut" }, 23.48);
+      tl.to(["#mark-p1", "#mark-p2"], { fillOpacity: 1, duration: 0.65, ease: "power2.out" }, 24.00);
+      tl.to(["#mark-p1", "#mark-p2"], { strokeOpacity: 0, duration: 0.50, ease: "power2.out" }, 24.25);
+
+      tl.to("#omni-border-rect", { opacity: 1, duration: 0.15 }, 24.25);
+      tl.to("#omni-border-rect", { strokeDashoffset: 0, duration: 1.15, ease: "power2.inOut" }, 24.28);
+      tl.to("#omni-fill", { opacity: 1, duration: 0.75, ease: "power2.out" }, 24.75);
+      tl.to("#url-text", { clipPath: "inset(0 0% 0 0)", duration: 0.95, ease: "power2.out" }, 24.72);
+      tl.to("#outro-updates", { opacity: 1, y: 0, duration: 0.75, ease: "power2.out" }, 25.25);
+
+      // Sleek black pointer glides in slowly -> clicks ONCE at 26.85s -> tucks away by 28.54s -> clean cut at 28.60s
+      tl.to("#dark-cursor", { x: 1030, y: 526, duration: 1.12, ease: "power2.inOut" }, 25.55);
+      tl.to("#omni-border-rect", { stroke: "rgba(147, 197, 253, 0.88)", duration: 0.28 }, 26.58);
+      tl.to("#dark-cursor", { scale: 0.86, duration: 0.10, ease: "power2.in", transformOrigin: "21% 14%" }, 26.85);
+      tl.to("#dark-cursor", { scale: 1.0, duration: 0.26, ease: "power2.out", transformOrigin: "21% 14%" }, 26.95);
+      tl.to("#glass-omnibar", { scale: 0.985, duration: 0.10, ease: "power2.in" }, 26.85);
+      tl.to("#glass-omnibar", { scale: 1.0, duration: 0.30, ease: "power2.out" }, 26.95);
+      tl.to("#url-text", { color: "#bae6fd", duration: 0.35 }, 26.85);
+      tl.to("#dark-cursor", { x: 2040, y: 980, duration: 0.92, ease: "power2.inOut" }, 27.62);
 
       window.__timelines = window.__timelines || {};
-      window.__timelines["studio-v4-16x9"] = tl;
+      window.__timelines["studio-v8-16x9-4k"] = tl;
       tl.seek(0);
     </script>
   </body>

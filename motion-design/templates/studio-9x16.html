@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Studio Motion V4 Template — 9:16 Instagram Reels (1080x1920 @ 60fps)</title>
+    <title>Studio Motion V8.1 4K Template — 9:16 Reels (2160x3840 @ 60fps)</title>
     <script src="assets/gsap.min.js"></script>
     <style>
       @font-face {
@@ -20,9 +20,9 @@
       }
 
       :root {
-        --bg-deep: #0e1118;
+        --bg-deep: #0e0f12;
         --ink: #ffffff;
-        --ink-soft: #cbd5e1;
+        --ink-soft: #d1d5db;
         --accent-bright: #93c5fd;
         --display: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
         --body: 'Inter', system-ui, sans-serif;
@@ -31,100 +31,204 @@
       * { box-sizing: border-box; margin: 0; padding: 0; }
       html, body, #root {
         position: relative;
-        width: 1080px;
-        height: 1920px;
+        width: 2160px;
+        height: 3840px;
         overflow: hidden;
         background: var(--bg-deep);
         font-family: var(--body);
         -webkit-font-smoothing: antialiased;
+        text-rendering: geometricPrecision;
+      }
+
+      /* True 4K vertical wrapper: design on 1080x1920 coordinates, render natively at 2160x3840 */
+      #stage-4k {
+        position: relative;
+        width: 1080px;
+        height: 1920px;
+        transform: scale(2);
+        transform-origin: 0 0;
+        overflow: hidden;
       }
 
       .studio-stage {
         position: absolute;
         inset: 0;
         z-index: 1;
-        background: radial-gradient(ellipse 96% 52% at 50% 42%, #232b3c 0%, #151a24 52%, #0d1017 100%);
+        background: radial-gradient(ellipse 84% 58% at 50% 42%, #24272d 0%, #17191d 54%, #0e0f12 100%);
       }
-      .studio-grid {
+      #studio-softbox {
         position: absolute;
-        inset: 0;
-        background-image:
-          linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
-          linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
-        background-size: 90px 90px;
-        mask-image: radial-gradient(ellipse 84% 64% at 50% 48%, #000 18%, transparent 82%);
+        inset: -140px;
+        background: radial-gradient(58% 42% at 50% 34%, rgba(255, 255, 255, 0.065) 0%, transparent 66%);
       }
 
-      /* Tightly paired Reels vertical showcase (safe above IG bottom UI!) */
-      .reel-showcase {
+      /* Reels / TikTok safe-zone center band */
+      .reels-stage {
         position: absolute;
         inset: 0;
-        padding-bottom: 120px;
         display: flex;
         flex-direction: column;
         align-items: center;
         justify-content: center;
+        gap: 24px;
+        padding: 0 32px 120px;
         z-index: 25;
       }
-      .reel-title {
+      .cap-title {
         font-family: var(--display);
-        font-size: 48px;
+        font-size: 46px;
         font-weight: 800;
-        letter-spacing: -0.028em;
+        letter-spacing: -0.025em;
         color: #ffffff;
-        margin-bottom: 22px;
+        text-align: center;
       }
       .studio-window {
         position: relative;
-        width: 1004px;
-        height: 626px;
-        border-radius: 24px;
+        width: 1016px;
+        height: 604px;
+        border-radius: 22px;
         overflow: hidden;
-        background: #141822;
-        border: 1.5px solid rgba(255, 255, 255, 0.26);
-        border-top-color: rgba(255, 255, 255, 0.48);
-        box-shadow: 0 48px 120px rgba(0, 0, 0, 0.78), 0 0 80px rgba(147, 197, 253, 0.16);
+        background: #14161b;
+        border: 1.5px solid rgba(255, 255, 255, 0.24);
+        border-top-color: rgba(255, 255, 255, 0.46);
+        box-shadow: 0 42px 110px rgba(0, 0, 0, 0.78);
       }
       .studio-window video {
         width: 100%;
         height: 100%;
         object-fit: cover;
-        filter: brightness(1.24) contrast(1.08) saturate(1.14);
+        filter: brightness(1.22) contrast(1.07) saturate(1.12);
       }
-      .reel-sub {
-        font-family: var(--body);
-        font-size: 27px;
-        font-weight: 500;
-        color: var(--ink-soft);
-        margin-top: 22px;
-        max-width: 880px;
+      .cap-sub {
+        font-size: 24px;
+        color: #cbd5e1;
         text-align: center;
+      }
+
+      /* Slow SVG Draw-On Vertical Outro */
+      .scene-outro {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 44px;
+        z-index: 42;
+      }
+      #brand-mark { width: 132px; height: 132px; filter: drop-shadow(0 18px 34px rgba(0, 0, 0, 0.52)); }
+      #glass-omnibar {
+        position: relative;
+        width: 720px;
+        height: 106px;
+        border-radius: 53px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      #omni-fill {
+        position: absolute;
+        inset: 0;
+        border-radius: 53px;
+        background: linear-gradient(180deg, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0.05) 100%);
+        box-shadow: 0 28px 80px rgba(0, 0, 0, 0.52), inset 0 1px 0 rgba(255, 255, 255, 0.34);
+      }
+      #omni-svg-border { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+      #omni-border-rect { fill: none; stroke: rgba(255, 255, 255, 0.42); stroke-width: 2; }
+      #url-text { position: relative; z-index: 2; font-family: var(--display); font-size: 42px; font-weight: 700; color: #ffffff; }
+      #dark-cursor {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 88px;
+        height: 88px;
+        z-index: 48;
+        pointer-events: none;
+        filter: drop-shadow(0 12px 22px rgba(0, 0, 0, 0.52));
       }
     </style>
   </head>
   <body>
-    <div id="root" data-composition-id="studio-v4-9x16" data-start="0" data-duration="20" data-fps="60" data-width="1080" data-height="1920">
-      <audio id="bgm" src="assets/audio/master_mix.wav" data-start="0" data-duration="20" data-track-index="20" data-volume="1"></audio>
+    <div
+      id="root"
+      data-composition-id="studio-v8-9x16-4k"
+      data-start="0"
+      data-duration="28.6"
+      data-fps="60"
+      data-width="2160"
+      data-height="3840"
+    >
+      <audio
+        id="bgm"
+        src="assets/audio/master_v8_mix.wav"
+        data-start="0"
+        data-duration="28.6"
+        data-track-index="20"
+        data-volume="1"
+      ></audio>
 
-      <div class="studio-stage"><div class="studio-grid"></div></div>
+      <div id="stage-4k">
+        <div class="studio-stage"><div id="studio-softbox"></div></div>
 
-      <div class="reel-showcase">
-        <div class="reel-title" id="rt-0">Your Product Title</div>
-        <div class="studio-window" id="fr-0">
-          <video id="clip-0" class="clip" src="assets/clips/clip_01.mp4" data-start="3.62" data-duration="12.80" data-track-index="4" muted playsinline></video>
+        <div class="reels-stage" id="reels-card">
+          <div class="cap-title">Your Product Headline</div>
+          <div class="studio-window">
+            <video class="clip" src="assets/clips/demo_capture_4k.mp4" data-start="2.4" data-duration="20.6" data-track-index="4" muted playsinline></video>
+          </div>
+          <div class="cap-sub">Tight caption positioned cleanly inside Reels safe zones.</div>
         </div>
-        <div class="reel-sub" id="rs-0">Dynamic per-screen description tightly paired 22px under the frame.</div>
+
+        <section id="sec-outro" class="clip scene-outro" data-start="23.15" data-duration="5.45" data-track-index="15">
+          <div id="brand-mark">
+            <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <polygon id="mark-p1" pathLength="100" points="16,22 30.2,22 30.2,48.2 59.8,22 84.5,22 16,78" fill="#ffffff" stroke="#ffffff" stroke-width="2.2" stroke-linejoin="round" />
+              <polygon id="mark-p2" pathLength="100" points="57.8,47 84.5,78 63.8,78 46.6,57.4" fill="#ffffff" stroke="#ffffff" stroke-width="2.2" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <div id="glass-omnibar">
+            <div id="omni-fill"></div>
+            <svg id="omni-svg-border" viewBox="0 0 720 106" preserveAspectRatio="none">
+              <rect id="omni-border-rect" pathLength="100" x="1" y="1" width="718" height="104" rx="52" />
+            </svg>
+            <span id="url-text">yourproduct.dev</span>
+          </div>
+          <svg id="dark-cursor" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M5 3.2L18.8 14.1L12.7 14.9L15.6 20.6L13.1 21.9L10.1 16.2L5.2 19.6L5 3.2Z" fill="#0b0c0f" stroke="#ffffff" stroke-width="1.65" stroke-linejoin="round" />
+          </svg>
+        </section>
       </div>
     </div>
 
     <script>
-      gsap.set(["#fr-0", "#rt-0", "#rs-0"], { opacity: 0, transformPerspective: 1550 });
+      gsap.set("#reels-card", { opacity: 0, y: 80 });
+      gsap.set(["#mark-p1", "#mark-p2"], { strokeDasharray: 100, strokeDashoffset: 100, strokeOpacity: 1, fillOpacity: 0 });
+      gsap.set("#omni-border-rect", { strokeDasharray: 100, strokeDashoffset: 100, opacity: 0 });
+      gsap.set("#omni-fill", { opacity: 0 });
+      gsap.set("#url-text", { clipPath: "inset(0 100% 0 0)" });
+      gsap.set("#dark-cursor", { x: 1180, y: 1960, scale: 1 });
+
       const tl = gsap.timeline({ paused: true });
-      tl.fromTo("#rt-0", { y: 18, opacity: 0 }, { y: 0, opacity: 1, duration: 0.28, ease: "power3.out", immediateRender: false }, 3.65);
-      tl.fromTo("#fr-0", { y: 120, rotateX: 16, scale: 0.86, opacity: 0 }, { y: 0, rotateX: 0, scale: 1.0, opacity: 1, duration: 0.54, ease: "expo.out", immediateRender: false }, 3.62);
-      tl.fromTo("#rs-0", { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.30, ease: "power3.out", immediateRender: false }, 3.68);
+      tl.to("#studio-softbox", { scale: 1.05, duration: 14.3, ease: "sine.inOut" }, 0);
+      tl.to("#studio-softbox", { scale: 1.0, duration: 14.3, ease: "sine.inOut" }, 14.3);
+
+      tl.fromTo("#reels-card", { opacity: 0, y: 80 }, { opacity: 1, y: 0, duration: 0.60, ease: "expo.out", immediateRender: false }, 2.4);
+      tl.to("#reels-card", { opacity: 0, scale: 0.90, filter: "blur(10px)", duration: 0.30, ease: "power3.in" }, 22.95);
+
+      tl.to("#mark-p1", { strokeDashoffset: 0, duration: 1.05, ease: "power2.inOut" }, 23.22);
+      tl.to("#mark-p2", { strokeDashoffset: 0, duration: 0.85, ease: "power2.inOut" }, 23.48);
+      tl.to(["#mark-p1", "#mark-p2"], { fillOpacity: 1, duration: 0.65 }, 24.00);
+      tl.to(["#mark-p1", "#mark-p2"], { strokeOpacity: 0, duration: 0.50 }, 24.25);
+      tl.to("#omni-border-rect", { opacity: 1, duration: 0.15 }, 24.25);
+      tl.to("#omni-border-rect", { strokeDashoffset: 0, duration: 1.15, ease: "power2.inOut" }, 24.28);
+      tl.to("#omni-fill", { opacity: 1, duration: 0.75 }, 24.75);
+      tl.to("#url-text", { clipPath: "inset(0 0% 0 0)", duration: 0.95, ease: "power2.out" }, 24.72);
+      tl.to("#dark-cursor", { x: 600, y: 924, duration: 1.12, ease: "power2.inOut" }, 25.55);
+      tl.to("#dark-cursor", { scale: 0.86, duration: 0.10, ease: "power2.in", transformOrigin: "21% 14%" }, 26.85);
+      tl.to("#dark-cursor", { scale: 1.0, duration: 0.26, ease: "power2.out", transformOrigin: "21% 14%" }, 26.95);
+      tl.to("#dark-cursor", { x: 1180, y: 1460, duration: 0.92, ease: "power2.inOut" }, 27.62);
+
       window.__timelines = window.__timelines || {};
-      window.__timelines["studio-v4-9x16"] = tl;
+      window.__timelines["studio-v8-9x16-4k"] = tl;
       tl.seek(0);
     </script>
   </body>

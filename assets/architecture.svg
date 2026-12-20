@@ -78,9 +78,9 @@
     <g transform="translate(1284, 142)">
       <rect width="280" height="176" rx="16" fill="url(#cardBg)" stroke="#60a5fa" stroke-opacity="0.78" stroke-width="1.8"/>
       <text x="22" y="38" font-size="22" font-weight="800" fill="#7dd3fc">motion-design/</text>
-      <text x="22" y="68" font-size="16" font-weight="600" fill="#ffffff">15 motion skills · V4 60 fps</text>
-      <text x="22" y="94" font-size="14" fill="#94a3b8">HyperFrames + GSAP + FFmpeg</text>
-      <text x="22" y="116" font-size="14" fill="#94a3b8">EasingWizard MCP · SFX · 16:9/9:16</text>
+      <text x="22" y="68" font-size="16" font-weight="600" fill="#ffffff">25 motion skills · V8.1 4K</text>
+      <text x="22" y="94" font-size="14" fill="#94a3b8">HyperFrames 4K + GSAP + FFmpeg</text>
+      <text x="22" y="116" font-size="14" fill="#94a3b8">EasingWizard MCP · Live Showcase</text>
       <rect x="20" y="134" width="240" height="26" rx="8" fill="#0b0f17"/>
       <text x="32" y="152" font-family="ui-monospace, Consolas, monospace" font-size="12.5" fill="#7dd3fc">Universal · All 4 AI Tools</text>
     </g>

@@ -72,7 +72,7 @@
       <text x="528" y="70" font-size="16" font-weight="500" fill="#94a3b8">MCP Servers</text>
 
       <rect x="756" y="0" width="232" height="92" rx="16" fill="url(#glassCard)" stroke="#ffffff" stroke-opacity="0.13"/>
-      <text x="780" y="42" font-size="34" font-weight="800" fill="#c4b5fd">97,717</text>
+      <text x="780" y="42" font-size="34" font-weight="800" fill="#c4b5fd">97,781</text>
       <text x="780" y="70" font-size="16" font-weight="500" fill="#94a3b8">Tracked Files</text>
     </g>
 
@@ -82,10 +82,10 @@
       <line x1="24" y1="1.5" x2="964" y2="1.5" stroke="#ffffff" stroke-opacity="0.34" stroke-width="1.2"/>
       <rect x="24" y="28" width="150" height="58" rx="14" fill="#0b1220" stroke="#93c5fd" stroke-opacity="0.48"/>
       <text x="99" y="54" text-anchor="middle" font-size="14" font-weight="800" letter-spacing="1" fill="#93c5fd">STUDIO PACK</text>
-      <text x="99" y="74" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">V4 · 60 FPS</text>
+      <text x="99" y="74" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">V8.1 · 4K 60</text>
 
-      <text x="198" y="50" font-size="25" font-weight="700" fill="#ffffff">motion-design/ — End-to-End Video &amp; Motion Stack</text>
-      <text x="198" y="82" font-size="18" font-weight="500" fill="#cbd5e1">15 skills · HyperFrames + GSAP 3.12 · EasingWizard MCP · Foley SFX · 16:9 &amp; 9:16 templates</text>
+      <text x="198" y="50" font-size="25" font-weight="700" fill="#ffffff">motion-design/ — End-to-End 4K Video &amp; Motion Stack</text>
+      <text x="198" y="82" font-size="18" font-weight="500" fill="#cbd5e1">25 skills · HyperFrames 4K + GSAP 3.12 · EasingWizard MCP · Zero-cursor capture · Live Showcase</text>
     </g>
   </g>
 

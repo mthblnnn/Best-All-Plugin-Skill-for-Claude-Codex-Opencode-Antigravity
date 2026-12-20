@@ -8,15 +8,15 @@
 
 **Curated by [`mth.blnn`](https://github.com/mthblnnn) on Discord**
 
-*Every plugin, skill, agent, command, MCP server, and **60 fps Motion Design Studio Pack** used across **Claude Code**, **ChatGPT / Codex**, **OpenCode**, and **Antigravity / IDE** — archived in one structured public repository.*
+*Every plugin, skill, agent, command, MCP server, and **True 4K UHD 60 fps Motion Design Studio Pack** used across **Claude Code**, **ChatGPT / Codex**, **OpenCode**, and **Antigravity / IDE** — archived in one structured public repository.*
 
 <br>
 
 [![Claude Plugins](https://img.shields.io/badge/Claude_Plugins-475-D97757?style=for-the-badge&logo=anthropic&logoColor=white)](claude/INVENTORY.md)
 [![Skills](https://img.shields.io/badge/Skills-8%2C538-10A37F?style=for-the-badge)](claude/INVENTORY.md)
-[![Motion Design Pack](https://img.shields.io/badge/Motion_Design-V4_60fps-60A5FA?style=for-the-badge)](motion-design/)
+[![Motion Design Pack](https://img.shields.io/badge/Motion_Design-V8.1_4K_60fps-60A5FA?style=for-the-badge)](motion-design/)
 [![MCP Servers](https://img.shields.io/badge/MCP_Servers-40%2B-8B5CF6?style=for-the-badge)](#mcp-servers-directory)
-[![Tracked Files](https://img.shields.io/badge/Files-97%2C717-3B82F6?style=for-the-badge)](#repository-architecture)
+[![Tracked Files](https://img.shields.io/badge/Files-97%2C781-3B82F6?style=for-the-badge)](#repository-architecture)
 [![Discord](https://img.shields.io/badge/Discord-mth.blnn-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://github.com/mthblnnn)
 
 <br>
@@ -28,6 +28,7 @@
 
 <br><br>
 
+[Live Showcase](#live-motion-design-showcase) &nbsp;·&nbsp;
 [Quick Install](#install-with-your-ai-recommended) &nbsp;·&nbsp;
 [Repository Map](#repository-architecture) &nbsp;·&nbsp;
 [Motion Design Pack](#motion-design-studio-pack) &nbsp;·&nbsp;
@@ -45,6 +46,46 @@
 
 ---
 
+## Live Motion Design Showcase
+
+> [!TIP]
+> **Made 100% end-to-end with Google Antigravity — zero manual video editing.**  
+> **Now imagine running this exact Motion Design Studio Pack on Claude Code or Codex.**
+
+<div align="center">
+  <a href="https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity/releases/download/v8.1-motion-showcase/Kova_Motion_16x9_Showcase.mp4">
+    <img src="motion-design/showcase/showcase-preview.gif" alt="Kova Wallet 4K UHD 60 fps Motion Design Showcase — Made with Google Antigravity" width="100%">
+  </a>
+  <br><br>
+  <strong>Watch / Download the Full 60 fps Video With Mastered Audio (Smooth URL Fade-Out + Isolated Mouse Click):</strong>
+  <br><br>
+  <a href="https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity/releases/download/v8.1-motion-showcase/Kova_Motion_16x9_Showcase.mp4">
+    <img src="https://img.shields.io/badge/▶_Watch_16:9_Full_60fps_(8.0_MB)-2563EB?style=for-the-badge" alt="Watch 16:9 60fps">
+  </a>
+  &nbsp;
+  <a href="https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity/releases/download/v8.1-motion-showcase/Kova_Motion_9x16_Showcase.mp4">
+    <img src="https://img.shields.io/badge/▶_Watch_9:16_Reels_60fps_(7.8_MB)-7C3AED?style=for-the-badge" alt="Watch 9:16 Reels 60fps">
+  </a>
+  &nbsp;
+  <a href="motion-design/showcase/Kova_Motion_16x9_Showcase.mp4">
+    <img src="https://img.shields.io/badge/Direct_Repo_MP4-0F172A?style=for-the-badge" alt="Direct Repo MP4">
+  </a>
+  &nbsp;
+  <a href="motion-design/">
+    <img src="https://img.shields.io/badge/Full_V8.1_Stack_Guide-14B8A6?style=for-the-badge" alt="Full V8.1 Stack Guide">
+  </a>
+</div>
+
+<br>
+
+Everything in this `28.6s` **4K UHD `60 fps`** Kova Wallet showcase was directed, captured, animated, audio-mastered, rendered, and visually audited directly by **Google Antigravity** using the exact [`motion-design/`](motion-design/) pack bundled in this repo:
+- **True native 4K UHD (`3840×2160` &amp; `2160×3840`) @ `60 fps`** via HyperFrames + local `GSAP 3.12.7` + `EasingWizard` MCP physics curves (`SPRING` / `OVERSHOOT`).
+- **100% cursor-free live desktop captures** (`ffmpeg -f gdigrab -draw_mouse 0` + Win32 `SetCursorPos` programmatic chart scrubbing) + `delogo`-cleaned 4K website clips.
+- **Clean neutral studio grey stage**, bare floating white vector `K` logo (3D polygon assembly, `360°` spin, shutter-door split, slow SVG `pathLength` draw-on), sleek black pointer with white outline clicking `kovawallet.pages.dev` once.
+- **Studio Foley audio fade**: instrumental tech-house groove smoothly fades (`23.10s → 26.20s` to `-91 dB` silence) so the real mouse click snaps crystal-clear on its own at `26.85s`, followed by a razor cut at `28.60s` right as the cursor tucks away.
+
+---
+
 ## Repository Architecture
 
 <div align="center">
@@ -59,8 +100,8 @@
 | <img src="assets/icons/openai-white.svg" width="15" alt=""> **ChatGPT / Codex** | [`codex/`](codex/) · [Inventory](codex/INVENTORY.md) | 22 ports + ECC + 3 OpenAI groups | **1,381** | Enabled via `~/.codex/config.toml` | **5** (`codex_app`, `cua_repl`, `figma`, `heygen`, `higgsfield`) | 11,602 | Copy to plugin cache |
 | <img src="assets/icons/opencode.svg" width="15" alt=""> **OpenCode** | [`opencode/`](opencode/) · [Inventory](opencode/INVENTORY.md) | ECC plugin | **415** folders (430 `SKILL.md`) | 27 agents · 102 commands · prompts &amp; tools | Configured in `opencode.json` | 6,015 | Direct folder copy |
 | <img src="assets/icons/google.svg" width="15" alt=""> **Antigravity / IDE** | [`antigravity/`](antigravity/) · [Skills](antigravity/SKILLS.md) | 2 plugins (`best-all-skills`, `ecc`) | **820** (837 `SKILL.md`) | 3 workflows · `GEMINI.md` · `mcp_config.json` | **26** (example config) | 7,748 | Plugin folder copy + MCP merge |
-| **Motion Design Pack** | [`motion-design/`](motion-design/) · [Guide](motion-design/README.md) | Standalone V4 Studio Pack | **15** curated skills (501 files) | Settings JSON · 16:9 &amp; 9:16 templates · FFmpeg scripts · Foley SFX | **1** (`easingwizard`) | **510** | Universal (all 4 tools) |
-| **Total Archive** | | **475+** | **8,538+** | | **40+** | **97,717** | |
+| **Motion Design Pack** | [`motion-design/`](motion-design/) · [Guide](motion-design/README.md) | Standalone V8.1 4K Studio Pack | **25** curated skills (561 files) | Showcase MP4/GIF · V8.1 settings · 4K 16:9 &amp; 9:16 templates · Live capture &amp; FFmpeg scripts · Foley SFX | **1** (`easingwizard`) | **574** | Universal (all 4 tools) |
+| **Total Archive** | | **475+** | **8,538+** | | **40+** | **97,781** | |
 
 ---
 
@@ -120,35 +161,36 @@ Install all Antigravity skills and MCP config from https://github.com/mthblnnn/B
 
 <div align="center">
   <a href="motion-design/">
-    <img src="motion-design/assets/banner-motion.svg" alt="Motion Design Studio Pack V4 — HyperFrames, GSAP 3.12, EasingWizard MCP and FFmpeg" width="100%">
+    <img src="motion-design/assets/banner-motion.svg" alt="Motion Design Studio Pack V8.1 — True 4K UHD 60 fps, HyperFrames, GSAP 3.12, EasingWizard MCP and FFmpeg" width="100%">
   </a>
 </div>
 
 <br>
 
-A dedicated, self-contained **[`motion-design/`](motion-design/)** module built to produce **60 fps studio-grade product promo videos** (`16:9` Discord `< 10 MB` no-Nitro + `9:16` Instagram Reels / TikTok / Shorts) directly from real screen recordings, vector brand marks, instrumental music, and real studio Foley SFX.
+A dedicated, self-contained **[`motion-design/`](motion-design/)** module built to produce **true 4K UHD `60 fps` studio-grade product promo videos** (`3840×2160` 16:9 master, `< 10 MB` supersampled Discord no-Nitro export, and `2160×3840` Instagram Reels / TikTok / Shorts) directly from live zero-cursor desktop captures, vector brand marks, instrumental music, and real studio Foley SFX.
 
 ### Install Only the Motion Design Pack
 
 ```text
-Install the Motion Design Studio Pack from https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity/tree/main/motion-design
+Install the Motion Design Studio Pack (V8.1 4K) from https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity/tree/main/motion-design
 
-1. Copy all 15 skill folders from motion-design/skills/* into my tool's skills folder.
+1. Copy all 25 skill folders from motion-design/skills/* into my tool's skills folder.
 2. Merge motion-design/mcp/easingwizard.mcp.json into my MCP config (@easingwizard/mcp-server@^1.0.7).
-3. Read motion-design/settings/motion-settings.json and motion-design/settings/render-pipeline.md so you apply the exact V4 60 fps studio lighting, GSAP determinism, -14 LUFS Foley audio, and <10 MB H.264/AAC export pipeline.
-4. Verify node, npx, and ffmpeg are available, then confirm everything is ready.
+3. Read motion-design/settings/motion-settings.json and motion-design/settings/render-pipeline.md so you apply the exact V8.1 true 4K 60fps stage, zero-cursor live capture, SVG draw-on outro, and silky audio fade + isolated click mastering pipeline.
+4. Verify node, npx, ffmpeg, and ffprobe are available, then confirm everything is ready.
 ```
 
 ### What Is Bundled Inside [`motion-design/`](motion-design/)
 
 | Layer | Files Included | Highlights |
 |---|---|---|
-| **Core V4 Skills** | [`skills/hyperframes-creative/`](motion-design/skills/hyperframes-creative/) · [`skills/media-use/`](motion-design/skills/media-use/) | Studio lighting &amp; typography rules (`house-style.md`, `video-composition.md`) + 5 real Foley SFX (`whoosh-short`, `impact-bass-1`, `whoosh-cinematic`, `click`, `chime`) |
-| **Companion Motion Suite** | 13 skills in [`motion-design/skills/`](motion-design/skills/) | `hyperframes`, `hyperframes-core`, `hyperframes-animation`, `hyperframes-audio`, `hyperframes-cli`, `motion`, `motion-doctrine`, `motion-advanced`, `cut-the-curve`, `seam-craft`, `oversized-cursor`, `product-launch-video`, `short-video-distribution` |
-| **Physics MCP Server** | [`mcp/easingwizard.mcp.json`](motion-design/mcp/easingwizard.mcp.json) | `@easingwizard/mcp-server@^1.0.7` (`SPRING` &amp; `OVERSHOOT` curves mapped cleanly to GSAP `back.out`, `expo.out`, `power4`) |
-| **V4 Studio Settings** | [`settings/motion-settings.json`](motion-design/settings/motion-settings.json) · [`settings/render-pipeline.md`](motion-design/settings/render-pipeline.md) | Luminous graphite stage, dark-UI grading (`brightness(1.24) contrast(1.08) saturate(1.14)`), bare floating vector logo rules, frosted-glass omnibar click, GSAP multi-worker determinism |
-| **Automation Scripts** | [`scripts/mix-audio.ps1`](motion-design/scripts/mix-audio.ps1) · [`scripts/render-and-encode.ps1`](motion-design/scripts/render-and-encode.ps1) | 48 kHz stereo `-14 LUFS` FFmpeg mastering + HyperFrames `lint --strict`, `render --quality looks --fps 60`, auto CRF 19/21 `< 10 MB` encoder |
-| **60 fps Starter Templates** | [`templates/studio-16x9.html`](motion-design/templates/studio-16x9.html) · [`templates/studio-9x16.html`](motion-design/templates/studio-9x16.html) | Drop-in `1920×1080` Discord &amp; `1080×1920` Instagram Reels safe-zone starters with local `GSAP 3.12.7` wiring |
+| **Live 4K Showcase** | [`showcase/Kova_Motion_16x9_Showcase.mp4`](motion-design/showcase/Kova_Motion_16x9_Showcase.mp4) · [`showcase-preview.gif`](motion-design/showcase/showcase-preview.gif) · [`showcase-poster.jpg`](motion-design/showcase/showcase-poster.jpg) | Real `28.6s` `60 fps` showcase **made 100% with Antigravity** (imagine on Claude Code or Codex!) |
+| **Core V8.1 Skills** | [`skills/hyperframes-creative/`](motion-design/skills/hyperframes-creative/) · [`skills/media-use/`](motion-design/skills/media-use/) | Studio lighting &amp; typography rules (`house-style.md`, `video-composition.md`) + 6 real Foley SFX (`whoosh-short`, `pop`, `impact-bass-1`, `whoosh-cinematic`, `click`, `chime`) |
+| **Full Motion Skill Suite** | **23** companion skills in [`motion-design/skills/`](motion-design/skills/) (25 total) | `hyperframes`, `hyperframes-core`, `hyperframes-animation`, `hyperframes-audio`, `hyperframes-cli`, `hyperframes-keyframes`, `hyperframes-studio`, `motion`, `motion-doctrine`, `motion-advanced`, `motion-foundations`, `motion-graphics`, `motion-patterns`, `motion-system`, `animation-principles`, `design-motion-principles`, `easing-advice`, `cut-the-curve`, `seam-craft`, `oversized-cursor`, `product-launch-video`, `short-video-distribution`, `video-editing` |
+| **Physics MCP Server** | [`mcp/easingwizard.mcp.json`](motion-design/mcp/easingwizard.mcp.json) | `@easingwizard/mcp-server@^1.0.7` (`SPRING` &amp; `OVERSHOOT` curves mapped cleanly to GSAP `back.out`, `expo.out`, `power2.inOut`, `power4.in`) |
+| **V8.1 4K Studio Settings** | [`settings/motion-settings.json`](motion-design/settings/motion-settings.json) · [`settings/render-pipeline.md`](motion-design/settings/render-pipeline.md) | True 4K `#stage-4k` scaling, matte neutral studio grey, zero-cursor `gdigrab -draw_mouse 0` capture, SVG `pathLength` draw-on outro, silky `hsin` URL fade to `-91 dB` silence before the isolated click |
+| **Automation Scripts** | [`scripts/capture-live-nocursor.ps1`](motion-design/scripts/capture-live-nocursor.ps1) · [`scripts/mix-audio.ps1`](motion-design/scripts/mix-audio.ps1) · [`scripts/render-and-encode.ps1`](motion-design/scripts/render-and-encode.ps1) | Live cursor-free `60 fps` Windows capture + 2× Lanczos 4K upscale, `loudnorm`-first Foley audio fade &amp; isolated click mixer, true 4K render + `< 10 MB` supersampled Discord encoder |
+| **True 4K 60 fps Templates** | [`templates/studio-16x9.html`](motion-design/templates/studio-16x9.html) · [`templates/studio-9x16.html`](motion-design/templates/studio-9x16.html) | Drop-in `3840×2160` 16:9 &amp; `2160×3840` 9:16 Reels starters with `#stage-4k`, SVG draw-on omnibar, and sleek black pointer with crisp white outline |
 
 ---
 
@@ -159,7 +201,7 @@ All 23 upstream marketplaces and curated packs grouped by engineering domain so 
 | Category | Included Marketplaces &amp; Packs | Key Capabilities |
 |---|---|---|
 | **Core Engineering &amp; Agent Systems** | `claude-plugins-official` (11) · `anthropic-agent-skills` (5) · `ecc` · `superpowers-dev` · `karpathy-skills` · `mattpocock` · `piercelamb-plugins` (3) · `nextjs` | TDD workflows, deep planning, code review, verification loops, Next.js &amp; TypeScript best practices, multi-agent orchestration |
-| **UI, Design Systems &amp; Motion** | [`motion-design/`](motion-design/) (15 skills) · `ui-ux-pro-max-skill` · `taste-skill` · `open-design` · `shadcn` · `easingwizard` | 60 fps product videos, WCAG 2.2 accessibility audits, design tokens, component systems, bespoke frontend direction |
+| **UI, Design Systems &amp; Motion** | [`motion-design/`](motion-design/) (25 skills) · `ui-ux-pro-max-skill` · `taste-skill` · `open-design` · `shadcn` · `easingwizard` | True 4K 60 fps product videos, zero-cursor desktop capture, WCAG 2.2 accessibility audits, design tokens, component systems |
 | **Automation, QA &amp; Developer Ops** | `n8n` · `playwright` · `chrome-devtools` · `api-debugger` · `pr-spec-analyzer` · `code-metrics` · `workflow-engine` · `a2a-client` | Headless browser testing, DevTools tracing, OpenAPI debugging, PR drift inspection, workflow orchestration |
 | **Memory, Knowledge &amp; Prompts** | `thedotmack` (`claude-mem`) · `graphify` · `prompts-chat` · `context7` · `rea` · `ponytail` | Persistent local session memory, codebase knowledge graphs, live library docs lookup, reverse-engineering helpers |
 | **Finance &amp; Market Research** | `claude-for-financial-services` (5) · `claude-equity-research-marketplace` · `financial-services-archive` | DCF/LBO/3-statement modeling, comps analysis, earnings previews, IC memos, institutional data connectors |
