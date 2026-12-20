@@ -16,7 +16,7 @@
 [![Skills](https://img.shields.io/badge/Skills-8%2C538-10A37F?style=for-the-badge)](claude/INVENTORY.md)
 [![Motion Design Pack](https://img.shields.io/badge/Motion_Design-V8.1_4K_60fps-60A5FA?style=for-the-badge)](motion-design/)
 [![MCP Servers](https://img.shields.io/badge/MCP_Servers-40%2B-8B5CF6?style=for-the-badge)](#mcp-servers-directory)
-[![Tracked Files](https://img.shields.io/badge/Files-97%2C781-3B82F6?style=for-the-badge)](#repository-architecture)
+[![Tracked Files](https://img.shields.io/badge/Files-97%2C780-3B82F6?style=for-the-badge)](#repository-architecture)
 [![Discord](https://img.shields.io/badge/Discord-mth.blnn-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://github.com/mthblnnn)
 
 <br>
@@ -52,23 +52,25 @@
 > **Made 100% end-to-end with Google Antigravity — zero manual video editing.**  
 > **Now imagine running this exact Motion Design Studio Pack on Claude Code or Codex.**
 
+https://github.com/user-attachments/assets/55eec188-1d16-43fb-9c39-541f71c93fc9
+
+<sub>🔊 Click **unmute** on the native GitHub player above to hear the full studio mix, the silky URL fade-out into dead silence, and the isolated mouse click at 26.85s.</sub>
+
+<details>
+<summary><b>▶ Watch 9:16 Instagram Reels / TikTok / Shorts 60 fps Showcase (Native Player With Audio)</b></summary>
+
+https://github.com/user-attachments/assets/1b3ef68c-94c9-4ab5-aee2-010d9b5f15be
+
+</details>
+
 <div align="center">
+  <br>
   <a href="https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity/releases/download/v8.1-motion-showcase/Kova_Motion_16x9_Showcase.mp4">
-    <img src="motion-design/showcase/showcase-preview.gif" alt="Kova Wallet 4K UHD 60 fps Motion Design Showcase — Made with Google Antigravity" width="100%">
-  </a>
-  <br><br>
-  <strong>Watch / Download the Full 60 fps Video With Mastered Audio (Smooth URL Fade-Out + Isolated Mouse Click):</strong>
-  <br><br>
-  <a href="https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity/releases/download/v8.1-motion-showcase/Kova_Motion_16x9_Showcase.mp4">
-    <img src="https://img.shields.io/badge/▶_Watch_16:9_Full_60fps_(8.0_MB)-2563EB?style=for-the-badge" alt="Watch 16:9 60fps">
+    <img src="https://img.shields.io/badge/Download_16:9_60fps_(8.0_MB)-2563EB?style=for-the-badge" alt="Download 16:9 60fps">
   </a>
   &nbsp;
   <a href="https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity/releases/download/v8.1-motion-showcase/Kova_Motion_9x16_Showcase.mp4">
-    <img src="https://img.shields.io/badge/▶_Watch_9:16_Reels_60fps_(7.8_MB)-7C3AED?style=for-the-badge" alt="Watch 9:16 Reels 60fps">
-  </a>
-  &nbsp;
-  <a href="motion-design/showcase/Kova_Motion_16x9_Showcase.mp4">
-    <img src="https://img.shields.io/badge/Direct_Repo_MP4-0F172A?style=for-the-badge" alt="Direct Repo MP4">
+    <img src="https://img.shields.io/badge/Download_9:16_Reels_60fps_(7.8_MB)-7C3AED?style=for-the-badge" alt="Download 9:16 Reels 60fps">
   </a>
   &nbsp;
   <a href="motion-design/">
@@ -100,8 +102,8 @@ Everything in this `28.6s` **4K UHD `60 fps`** Kova Wallet showcase was directed
 | <img src="assets/icons/openai-white.svg" width="15" alt=""> **ChatGPT / Codex** | [`codex/`](codex/) · [Inventory](codex/INVENTORY.md) | 22 ports + ECC + 3 OpenAI groups | **1,381** | Enabled via `~/.codex/config.toml` | **5** (`codex_app`, `cua_repl`, `figma`, `heygen`, `higgsfield`) | 11,602 | Copy to plugin cache |
 | <img src="assets/icons/opencode.svg" width="15" alt=""> **OpenCode** | [`opencode/`](opencode/) · [Inventory](opencode/INVENTORY.md) | ECC plugin | **415** folders (430 `SKILL.md`) | 27 agents · 102 commands · prompts &amp; tools | Configured in `opencode.json` | 6,015 | Direct folder copy |
 | <img src="assets/icons/google.svg" width="15" alt=""> **Antigravity / IDE** | [`antigravity/`](antigravity/) · [Skills](antigravity/SKILLS.md) | 2 plugins (`best-all-skills`, `ecc`) | **820** (837 `SKILL.md`) | 3 workflows · `GEMINI.md` · `mcp_config.json` | **26** (example config) | 7,748 | Plugin folder copy + MCP merge |
-| **Motion Design Pack** | [`motion-design/`](motion-design/) · [Guide](motion-design/README.md) | Standalone V8.1 4K Studio Pack | **25** curated skills (561 files) | Showcase MP4/GIF · V8.1 settings · 4K 16:9 &amp; 9:16 templates · Live capture &amp; FFmpeg scripts · Foley SFX | **1** (`easingwizard`) | **574** | Universal (all 4 tools) |
-| **Total Archive** | | **475+** | **8,538+** | | **40+** | **97,781** | |
+| **Motion Design Pack** | [`motion-design/`](motion-design/) · [Guide](motion-design/README.md) | Standalone V8.1 4K Studio Pack | **25** curated skills (561 files) | Native 60fps Showcase · V8.1 settings · 4K 16:9 &amp; 9:16 templates · Live capture &amp; FFmpeg scripts · Foley SFX | **1** (`easingwizard`) | **573** | Universal (all 4 tools) |
+| **Total Archive** | | **475+** | **8,538+** | | **40+** | **97,780** | |
 
 ---
 
@@ -184,7 +186,7 @@ Install the Motion Design Studio Pack (V8.1 4K) from https://github.com/mthblnnn
 
 | Layer | Files Included | Highlights |
 |---|---|---|
-| **Live 4K Showcase** | [`showcase/Kova_Motion_16x9_Showcase.mp4`](motion-design/showcase/Kova_Motion_16x9_Showcase.mp4) · [`showcase-preview.gif`](motion-design/showcase/showcase-preview.gif) · [`showcase-poster.jpg`](motion-design/showcase/showcase-poster.jpg) | Real `28.6s` `60 fps` showcase **made 100% with Antigravity** (imagine on Claude Code or Codex!) |
+| **Live 4K Showcase** | [`showcase/Kova_Motion_16x9_Showcase.mp4`](motion-design/showcase/Kova_Motion_16x9_Showcase.mp4) · [`showcase-poster.jpg`](motion-design/showcase/showcase-poster.jpg) | Real `28.6s` `60 fps` native video showcase with audio **made 100% with Antigravity** (imagine on Claude Code or Codex!) |
 | **Core V8.1 Skills** | [`skills/hyperframes-creative/`](motion-design/skills/hyperframes-creative/) · [`skills/media-use/`](motion-design/skills/media-use/) | Studio lighting &amp; typography rules (`house-style.md`, `video-composition.md`) + 6 real Foley SFX (`whoosh-short`, `pop`, `impact-bass-1`, `whoosh-cinematic`, `click`, `chime`) |
 | **Full Motion Skill Suite** | **23** companion skills in [`motion-design/skills/`](motion-design/skills/) (25 total) | `hyperframes`, `hyperframes-core`, `hyperframes-animation`, `hyperframes-audio`, `hyperframes-cli`, `hyperframes-keyframes`, `hyperframes-studio`, `motion`, `motion-doctrine`, `motion-advanced`, `motion-foundations`, `motion-graphics`, `motion-patterns`, `motion-system`, `animation-principles`, `design-motion-principles`, `easing-advice`, `cut-the-curve`, `seam-craft`, `oversized-cursor`, `product-launch-video`, `short-video-distribution`, `video-editing` |
 | **Physics MCP Server** | [`mcp/easingwizard.mcp.json`](motion-design/mcp/easingwizard.mcp.json) | `@easingwizard/mcp-server@^1.0.7` (`SPRING` &amp; `OVERSHOOT` curves mapped cleanly to GSAP `back.out`, `expo.out`, `power2.inOut`, `power4.in`) |

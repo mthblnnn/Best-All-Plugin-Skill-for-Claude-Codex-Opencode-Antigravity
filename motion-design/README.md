@@ -21,19 +21,25 @@
 > **Built 100% end-to-end with Google Antigravity.**  
 > **Now imagine running this exact Motion Design Studio Pack on Claude Code or Codex.**
 
+https://github.com/user-attachments/assets/55eec188-1d16-43fb-9c39-541f71c93fc9
+
+<sub>🔊 Click **unmute** on the native GitHub player above to hear the full studio audio mix, smooth URL fade-out into dead silence, and isolated mouse click at 26.85s.</sub>
+
+<details>
+<summary><b>▶ Watch 9:16 Instagram Reels / TikTok / Shorts 60 fps Version (Native Player With Audio)</b></summary>
+
+https://github.com/user-attachments/assets/1b3ef68c-94c9-4ab5-aee2-010d9b5f15be
+
+</details>
+
 <div align="center">
+  <br>
   <a href="https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity/releases/download/v8.1-motion-showcase/Kova_Motion_16x9_Showcase.mp4">
-    <img src="showcase/showcase-preview.gif" alt="Kova Wallet 4K 60fps Studio Motion Design Showcase — Made with Antigravity" width="100%">
-  </a>
-  <br><br>
-  <strong>Watch / Download Full 60 fps Video With Audio (Silky URL Fade-Out + Isolated Mouse Click):</strong>
-  <br><br>
-  <a href="https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity/releases/download/v8.1-motion-showcase/Kova_Motion_16x9_Showcase.mp4">
-    <img src="https://img.shields.io/badge/▶_Watch_16:9_Full_60fps_(8.0_MB)-2563EB?style=for-the-badge" alt="Watch 16:9 60fps">
+    <img src="https://img.shields.io/badge/Download_16:9_60fps_(8.0_MB)-2563EB?style=for-the-badge" alt="Download 16:9 60fps">
   </a>
   &nbsp;
   <a href="https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity/releases/download/v8.1-motion-showcase/Kova_Motion_9x16_Showcase.mp4">
-    <img src="https://img.shields.io/badge/▶_Watch_9:16_Reels_60fps_(7.8_MB)-7C3AED?style=for-the-badge" alt="Watch 9:16 Reels 60fps">
+    <img src="https://img.shields.io/badge/Download_9:16_Reels_60fps_(7.8_MB)-7C3AED?style=for-the-badge" alt="Download 9:16 Reels 60fps">
   </a>
   &nbsp;
   <a href="showcase/Kova_Motion_16x9_Showcase.mp4">
@@ -84,7 +90,6 @@ motion-design/
 │   └── banner-motion.svg                 # Studio Pack V8.1 banner
 ├── showcase/
 │   ├── Kova_Motion_16x9_Showcase.mp4     # Full 1080p 60fps supersampled-from-4K showcase (8.01 MB)
-│   ├── showcase-preview.gif              # Auto-playing multi-beat GitHub preview
 │   └── showcase-poster.jpg               # 4-panel 4K frame breakdown poster
 ├── mcp/
 │   └── easingwizard.mcp.json             # Ready-to-merge EasingWizard MCP server config
