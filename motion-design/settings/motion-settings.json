@@ -1,0 +1,113 @@
+{
+  "name": "studio-motion-design-v4",
+  "version": "4.0.0",
+  "engine": {
+    "composer": "hyperframes@0.10.55",
+    "animation": "gsap@3.12.7",
+    "encoder": "ffmpeg (libx264 + aac)",
+    "mcp": {
+      "easingwizard": "@easingwizard/mcp-server@^1.0.7",
+      "presetsUsed": ["SPRING", "OVERSHOOT"]
+    }
+  },
+  "canvas": {
+    "discord_16x9": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 60,
+      "durationSeconds": 20,
+      "maxSizeMB": 9.75,
+      "purpose": "Discord (no-Nitro <10 MB), YouTube, X/Twitter, web hero"
+    },
+    "reels_9x16": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "durationSeconds": 20,
+      "maxSizeMB": 9.75,
+      "safeZones": {
+        "captionTopGapPx": 22,
+        "captionBottomGapPx": 22,
+        "bottomClearancePaddingPx": 120
+      },
+      "purpose": "Instagram Reels, TikTok, YouTube Shorts"
+    }
+  },
+  "visualDirection": {
+    "stage": {
+      "bgDeep": "#0e1118",
+      "bgCenterKeyLight": "#22293a",
+      "bgMid": "#151a24",
+      "gridSizePx": 96,
+      "gridOpacity": 0.045,
+      "ambientLightBeam": true
+    },
+    "palette": {
+      "inkPrimary": "#ffffff",
+      "inkSoft": "#cbd5e1",
+      "inkMuted": "#94a3b8",
+      "accentPrimary": "#60a5fa",
+      "accentBright": "#93c5fd"
+    },
+    "typography": {
+      "display": "Plus Jakarta Sans (700-800, local TTF via @font-face)",
+      "body": "Inter (400-600, local TTF via @font-face)",
+      "avoidCondensedFonts": true
+    },
+    "brandMark": {
+      "bareFloatingSvg": true,
+      "backgroundBox": false,
+      "motionBlurPluginOnSvgMark": false,
+      "note": "Use the raw vector SVG paths directly without any square/circle card behind it, and avoid DOM-cloning motion-blur wrappers on split-polygon logos."
+    },
+    "screenGrading": {
+      "darkUiVideoFilter": "brightness(1.24) contrast(1.08) saturate(1.14)",
+      "windowBorder": "1.5px solid rgba(255, 255, 255, 0.24)",
+      "windowTopRim": "rgba(255, 255, 255, 0.46)",
+      "backdropAura": "radial-gradient(ellipse at center, rgba(165, 200, 255, 0.22) 0%, rgba(96, 165, 250, 0.08) 44%, transparent 72%)",
+      "animatedSpecularGlareSweep": true
+    },
+    "outroOmnibar": {
+      "style": "Apple/Arc frosted-glass pill with lock icon, URL text, launch arrow badge, and animated specular sheen",
+      "cursor": "macOS pointer entering from off-screen bottom-right, transformOrigin 21% 14%, physical click depression synced to click.mp3 + chime.mp3"
+    }
+  },
+  "gsapGuardrails": [
+    "Always load local assets/gsap.min.js so headless Chromium workers never depend on external CDNs.",
+    "Put all initial hidden states in immediate gsap.set(...) outside the paused timeline to prevent frame-0 flashes.",
+    "Pass immediateRender: false on every delayed tl.fromTo(...) so semi-opaque layers never stack at t=0.",
+    "Always repeat opacity: 1 explicitly in the destination vars of any fromTo that reveals a hidden element (prevents cold-seek multi-worker invisibility).",
+    "Ensure zero overlapping GSAP tweens on the same property; always validate with `npx hyperframes lint --json` before rendering."
+  ],
+  "easingCurves": {
+    "snappyEntry": "expo.out",
+    "physicalBounce": "back.out(1.6) to back.out(2.2)",
+    "whipExit": "power4.in",
+    "cameraDrift": "sine.inOut",
+    "cursorGlide": "power3.out"
+  },
+  "audioMastering": {
+    "stripSourceCaptureAudio": true,
+    "musicStyle": "Instrumental-only energetic modern tech-house / electronic groove (zero vocals, zero synthetic AI beeps)",
+    "foleySfxSource": "skills/media-use/audio/assets/sfx/",
+    "sfxUsedInV4": [
+      "whoosh-short.mp3",
+      "impact-bass-1.mp3",
+      "whoosh-cinematic.mp3",
+      "click.mp3",
+      "chime.mp3"
+    ],
+    "loudnessTarget": {
+      "integratedLUFS": -14,
+      "truePeakDB": -1.5,
+      "lra": 9,
+      "sampleRateHz": 48000,
+      "channels": 2
+    }
+  },
+  "exportEncoding": {
+    "hyperframesRender": "npx --yes hyperframes render --quality looks --fps 60",
+    "ffmpegPrimary": "-c:v libx264 -preset slow -crf 19 -pix_fmt yuv420p -c:a aac -b:a 192k -ar 48000 -movflags +faststart",
+    "ffmpegDiscordFallbackIfOver975MB": "-c:v libx264 -preset slow -crf 21 -pix_fmt yuv420p -c:a aac -b:a 160k -ar 48000 -movflags +faststart"
+  }
+}

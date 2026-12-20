@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "easingwizard": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@easingwizard/mcp-server@^1.0.7"
+      ]
+    }
+  }
+}

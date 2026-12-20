@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="460" viewBox="0 0 1600 460" role="img" aria-labelledby="md-title">
+  <title id="md-title">Motion Design Studio Pack — HyperFrames, GSAP, EasingWizard MCP and FFmpeg</title>
+  <defs>
+    <radialGradient id="stage" cx="50%" cy="34%" r="72%">
+      <stop offset="0%" stop-color="#222a3c"/>
+      <stop offset="55%" stop-color="#141923"/>
+      <stop offset="100%" stop-color="#0b0f17"/>
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowTeal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.05"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#ffffff" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="460" fill="url(#stage)"/>
+  <rect width="1600" height="460" fill="url(#grid)"/>
+  <circle cx="1220" cy="210" r="240" fill="url(#glowBlue)"/>
+  <circle cx="1410" cy="330" r="180" fill="url(#glowTeal)"/>
+
+  <!-- Left editorial copy -->
+  <g font-family="system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <rect x="76" y="76" width="248" height="36" rx="18" fill="url(#glass)" stroke="#ffffff" stroke-opacity="0.24"/>
+    <text x="200" y="99" text-anchor="middle" font-size="14" font-weight="700" letter-spacing="1.6" fill="#93c5fd">STUDIO MOTION PACK · V4</text>
+
+    <text x="76" y="186" font-size="64" font-weight="800" letter-spacing="-1.5" fill="#ffffff">Motion Design Stack</text>
+    <text x="76" y="242" font-size="30" font-weight="500" fill="#cbd5e1">60 fps 16:9 Discord &amp; 9:16 Instagram Reels</text>
+
+    <text x="76" y="310" font-size="24" font-weight="500" fill="#94a3b8">
+      <tspan fill="#93c5fd">15</tspan> skills · <tspan fill="#5eead4">HyperFrames</tspan> · <tspan fill="#ffffff">GSAP 3.12</tspan> · <tspan fill="#c4b5fd">EasingWizard MCP</tspan>
+    </text>
+    <text x="76" y="348" font-size="24" font-weight="500" fill="#94a3b8">
+      Studio lighting · Real Foley SFX · <tspan fill="#fdba74">-14 LUFS</tspan> FFmpeg · 16:9 &amp; 9:16 templates
+    </text>
+  </g>
+
+  <!-- Right 3D glass timeline & omnibar illustration -->
+  <g transform="translate(1030, 76)">
+    <!-- Back glass preview window -->
+    <rect x="16" y="18" width="468" height="230" rx="20" fill="#111622" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.5"/>
+    <line x1="36" y1="20" x2="464" y2="20" stroke="#ffffff" stroke-opacity="0.5" stroke-width="1.5"/>
+    <!-- Animated candlestick / motion waveform graphic inside window -->
+    <g opacity="0.9">
+      <rect x="52" y="140" width="12" height="54" rx="4" fill="#334155"/>
+      <rect x="78" y="122" width="12" height="72" rx="4" fill="#334155"/>
+      <rect x="104" y="132" width="12" height="62" rx="4" fill="#475569"/>
+      <rect x="130" y="98" width="12" height="96" rx="4" fill="#60a5fa"/>
+      <rect x="156" y="112" width="12" height="82" rx="4" fill="#60a5fa"/>
+      <rect x="182" y="80" width="12" height="114" rx="4" fill="#93c5fd"/>
+      <path d="M 230 176 C 275 162, 290 112, 340 104 C 382 98, 408 66, 446 62" fill="none" stroke="#60a5fa" stroke-width="3.5" stroke-linecap="round"/>
+      <circle cx="446" cy="62" r="6" fill="#93c5fd"/>
+    </g>
+    <text x="52" y="64" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#ffffff">60 FPS · 3D CAMERA · STUDIO GRADE</text>
+
+    <!-- Timeline tracks bar -->
+    <rect x="16" y="266" width="468" height="58" rx="14" fill="url(#glass)" stroke="#ffffff" stroke-opacity="0.2"/>
+    <rect x="32" y="280" width="110" height="10" rx="5" fill="#60a5fa"/>
+    <rect x="150" y="280" width="150" height="10" rx="5" fill="#5eead4"/>
+    <rect x="308" y="280" width="158" height="10" rx="5" fill="#a78bfa"/>
+    <rect x="32" y="298" width="434" height="8" rx="4" fill="#ffffff" fill-opacity="0.22"/>
+    <rect x="32" y="298" width="286" height="8" rx="4" fill="#fdba74"/>
+    <!-- Playhead -->
+    <line x1="296" y1="262" x2="296" y2="328" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="296" cy="264" r="5" fill="#ffffff"/>
+  </g>
+</svg>
