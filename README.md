@@ -4,12 +4,13 @@
 
 **Curated by `mth.blnn` on Discord**
 
-*Every plugin, skill, agent, and command I use across **Claude Code**, **Codex** (ChatGPT), **OpenCode**, and **Antigravity / Antigravity IDE** is archived in this public repo. Give the link to your AI agent and it installs everything for you.*
+*Every plugin, skill, agent, command, and **60 fps Motion Design Studio Pack** I use across **Claude Code**, **Codex** (ChatGPT), **OpenCode**, and **Antigravity / Antigravity IDE** is archived in this public repo. Give the link (or the dedicated [`motion-design/`](motion-design/) folder) to your AI agent and it installs everything for you.*
 
 [![Claude Plugins](https://img.shields.io/badge/Claude_Plugins-475-F97316?style=for-the-badge&logo=anthropic&logoColor=white)](https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity)
 [![Skills](https://img.shields.io/badge/Skills-8%2C538-14B8A6?style=for-the-badge)](https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity)
+[![Motion Design Pack](https://img.shields.io/badge/Motion_Design_Pack-V4_60fps-60A5FA?style=for-the-badge)](motion-design/)
 [![MCP Servers](https://img.shields.io/badge/MCP_Servers-40%2B-8B5CF6?style=for-the-badge)](#mcp-servers--api-keys)
-[![Files](https://img.shields.io/badge/Files-97%2C209-14B8A6?style=for-the-badge)](https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity)
+[![Files](https://img.shields.io/badge/Files-97%2C716-14B8A6?style=for-the-badge)](https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity)
 [![Discord](https://img.shields.io/badge/Discord-mth.blnn-8B5CF6?style=for-the-badge&logo=discord&logoColor=white)](https://github.com/mthblnnn)
 
 ![Best All Plugins & Skills for Claude Code, Codex, OpenCode and Antigravity](assets/banner.svg)
@@ -75,6 +76,29 @@ Install all Antigravity skills from https://github.com/mthblnnn/Best-All-Plugin-
 
 ---
 
+## Motion Design Studio Pack (`motion-design/`)
+
+Want your AI agent to produce **60 fps studio-grade product promo videos** (`16:9` Discord `< 10 MB` + `9:16` Instagram Reels / TikTok / Shorts) with 3D camera moves, macro zooms, studio lighting on dark UIs, bare vector brand marks, Apple/Arc frosted-glass URL outros, instrumental tech-house mastering (`-14 LUFS`), and real Foley SFX?
+
+Everything is bundled inside **[`motion-design/`](motion-design/)** (full guide: [`motion-design/README.md`](motion-design/README.md)):
+
+- **15 bundled motion skills (`motion-design/skills/`, 501 files)**: `hyperframes-creative` & `media-use` (with real studio Foley SFX MP3s: `whoosh-short`, `impact-bass-1`, `whoosh-cinematic`, `click`, `chime`) + the full companion suite (`hyperframes`, `hyperframes-core`, `hyperframes-animation`, `hyperframes-audio`, `hyperframes-cli`, `motion`, `motion-doctrine`, `motion-advanced`, `cut-the-curve`, `seam-craft`, `oversized-cursor`, `product-launch-video`, `short-video-distribution`).
+- **Ready-to-merge MCP config (`motion-design/mcp/easingwizard.mcp.json`)**: `easingwizard` (`@easingwizard/mcp-server@^1.0.7`) for `SPRING` & `OVERSHOOT` physics curves.
+- **Exact V4 Studio Settings & Guardrails (`motion-design/settings/`)**: `motion-settings.json` + `render-pipeline.md` (HyperFrames `0.10.55` `--quality looks --fps 60`, local `GSAP 3.12.7`, `immediateRender: false` & cold-seek multi-worker fixes, dark-UI studio grading `brightness(1.24) contrast(1.08) saturate(1.14)`, machined glass rims & glare sweeps, bare floating SVG mark rules).
+- **PowerShell Mastering & Render Scripts (`motion-design/scripts/`)**: `mix-audio.ps1` (48 kHz stereo `-14 LUFS` FFmpeg mixer) and `render-and-encode.ps1` (HyperFrames lint + 60 fps render + auto `< 10 MB` Discord/Reels H.264/AAC encoder).
+- **Reusable 60 fps Templates (`motion-design/templates/`)**: `studio-16x9.html` (`1920×1080`) and `studio-9x16.html` (`1080×1920` with Instagram Reels safe zones).
+
+```text
+Install the Motion Design Studio Pack from https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity/tree/main/motion-design
+
+1. Copy all 15 folders from motion-design/skills/* into my tool's skills folder.
+2. Merge motion-design/mcp/easingwizard.mcp.json into my MCP config (`@easingwizard/mcp-server@^1.0.7`).
+3. Read motion-design/settings/motion-settings.json and motion-design/settings/render-pipeline.md so you follow the exact 60 fps studio lighting, GSAP, Foley SFX (-14 LUFS), and <10 MB H.264/AAC export pipeline.
+4. Confirm everything is installed and ready.
+```
+
+---
+
 ## Stats Per Tool
 
 | Tool | Plugins | Skills | Other | MCP servers | Files | Marketplace |
@@ -83,7 +107,8 @@ Install all Antigravity skills from https://github.com/mthblnnn/Best-All-Plugin-
 | <img src="assets/icons/openai-white.svg" width="14" alt=""> **ChatGPT / Codex** | 22 ports + ECC + 3 OpenAI-managed groups | **1,381** | plugins enabled via `config.toml` | **5** (`codex_app`, `cua_repl`, `figma`, `heygen`, `higgsfield`) | 11,602 | ❌ No - manual copy |
 | <img src="assets/icons/opencode.svg" width="14" alt=""> **OpenCode** | ECC plugin | **415** folders (430 SKILL.md) | 27 agents · 102 commands · prompts, tools, instructions | configured in `opencode.json` (not exported) | 6,015 | ❌ No - manual copy |
 | <img src="assets/icons/google.svg" width="14" alt=""> **Antigravity / IDE** | 2 plugins (`best-all-skills`, `ecc`) | **820** in best-all-skills (837 SKILL.md) | 3 workflow examples · `GEMINI.md` | **26** (example config) | 7,748 | ⚠️ Plugin folder format |
-| **Total** | | | | | **97,209** | |
+| **Motion Design Pack** (`motion-design/`) | Standalone V4 Studio Pack | **15** curated motion skills (501 files) | Studio settings JSON · 16:9 & 9:16 60 fps templates · FFmpeg/HyperFrames scripts · Foley SFX | **1** (`easingwizard`) | **510** | ✅ Universal (all 4 tools) |
+| **Total** | | | | | **97,716** | |
 
 ## Or Do It Yourself
 

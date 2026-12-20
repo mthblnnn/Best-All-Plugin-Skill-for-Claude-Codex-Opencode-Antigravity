@@ -27,5 +27,9 @@ Original marketplaces for the plugins in this repository:
 | piercelamb-plugins | https://github.com/piercelamb/deep-project |
 | thedotmack | https://github.com/thedotmack/claude-mem |
 | financial-services-archive | local plugin archive |
+| hyperframes | https://hyperframes.studio (CLI & motion skills) |
+| easingwizard-mcp | https://easingwizard.com (`@easingwizard/mcp-server`) |
+| gsap | https://gsap.com (GreenSock Animation Platform) |
+| mixkit | https://mixkit.co/free-stock-music/ (royalty-free music reference) |
 
 Every plugin belongs to its original authors and stays under its original license.
