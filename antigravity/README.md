@@ -37,8 +37,21 @@ Restart Antigravity afterwards. Skills are loaded progressively: only their name
 
 > Servers using `npx` download their package on first launch. Remote servers may ask for an OAuth login on first use.
 
+## Install plugins
+
+Antigravity plugins are folders under `~/.gemini/config/plugins/<name>/` containing a `plugin.json` and optional `skills/`, `mcp.json`, `hooks.json`:
+
+```powershell
+# Windows - example: the ECC plugin
+Copy-Item -Recurse "antigravity\plugins\ecc" "$env:USERPROFILE\.gemini\config\plugins\ecc"
+```
+
+> [!NOTE]
+> The ECC `PreToolUse` hook needs an external trusted runtime that is not available in Antigravity, so it was disabled (`hooks.json` set to `{}`, original kept in `hooks.json.bak`). Without this, every tool call is denied with "ECC could not bind a trusted external hook runtime". Re-enable it only if you install that runtime.
+
 ## Notes
 
 - `SKILLS.md` lists every skill that was installed on the reference machine.
 - Antigravity plugins also support skills: a plugin folder with a `plugin.json` and a `skills/` directory is a valid package.
+- `GEMINI.md` holds ECC's global instructions for Gemini-based agents (copied to `~/.gemini/GEMINI.md`).
 - Claude Code-specific features (hooks, `$ARGUMENTS` commands) do not carry over.

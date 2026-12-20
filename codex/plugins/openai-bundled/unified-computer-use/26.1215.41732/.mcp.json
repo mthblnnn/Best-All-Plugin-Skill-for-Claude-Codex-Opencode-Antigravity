@@ -41,7 +41,7 @@
         "BROWSER_USE_CODEX_APP_VERSION": "26.1215.41732",
         "NODE_REPL_TRUSTED_SERVICES": "{\"browser\":\"@oai/browser-desktop/service\",\"sky\":\"@oai/sky/service\"}",
         "SKY_CUA_NATIVE_PIPE": "1",
-        "SKY_CUA_NATIVE_PIPE_DIRECTORY": "\\\\.\\pipe\\codex-computer-use-bf8e2516-9201-44fa-89ae-b780f9826f6d",
+        "SKY_CUA_NATIVE_PIPE_DIRECTORY": "\\\\.\\pipe\\codex-computer-use-abb15b9d-c632-4d2e-924a-6e334b32b51b",
         "CODEX_CLI_PATH": "C:\\Program Files\\WindowsApps\\OpenAI.Codex_26.1215.5372.0_x64__2p2nqsd0c76g0\\app\\resources\\codex.exe",
         "NODE_REPL_UNTRUSTED_ENV_ALLOWLIST": "CODEX_WINDOWS_REGISTERED_CORE,CUA_REPL_OMIT_CONFIRMATION_POLICY,CUA_REPL_CONFIRMATION_POLICY_CONFIG,CUA_REPL_ENABLED_SURFACES,CUA_REPL_BROWSER_ENV,CUA_REPL_CONFIRMATION_POLICY_CONFIG",
         "NODE_REPL_LAZY_TRUSTED_WORKER": "0",

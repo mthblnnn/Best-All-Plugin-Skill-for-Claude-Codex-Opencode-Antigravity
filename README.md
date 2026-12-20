@@ -9,7 +9,7 @@
 [![Claude Plugins](https://img.shields.io/badge/Claude_Plugins-475-F97316?style=for-the-badge&logo=anthropic&logoColor=white)](https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity)
 [![Skills](https://img.shields.io/badge/Skills-8%2C538-14B8A6?style=for-the-badge)](https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity)
 [![MCP Servers](https://img.shields.io/badge/MCP_Servers-40%2B-8B5CF6?style=for-the-badge)](#mcp-servers--api-keys)
-[![Files](https://img.shields.io/badge/Files-91%2C088-14B8A6?style=for-the-badge)](https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity)
+[![Files](https://img.shields.io/badge/Files-97%2C209-14B8A6?style=for-the-badge)](https://github.com/mthblnnn/Best-All-Plugin-Skill-for-Claude-Codex-Opencode-Antigravity)
 [![Discord](https://img.shields.io/badge/Discord-mth.blnn-8B5CF6?style=for-the-badge&logo=discord&logoColor=white)](https://github.com/mthblnnn)
 
 ![Best All Plugins & Skills for Claude Code, Codex, OpenCode and Antigravity](assets/banner.svg)
@@ -80,10 +80,10 @@ Install all Antigravity skills from https://github.com/mthblnnn/Best-All-Plugin-
 | Tool | Plugins | Skills | Other | MCP servers | Files | Marketplace |
 |---|---|---|---|---|---|---|
 | <img src="assets/icons/claude.svg" width="14" alt=""> **Claude Code** | 475 entries | **8,538** | 1,121 commands · 793 agents · 42 hook configs | **40+** (32 configs) | 71,826 | ✅ **Yes** - `best-all-plugins` |
-| <img src="assets/icons/openai-white.svg" width="14" alt=""> **ChatGPT / Codex** | 22 ports + 3 OpenAI-managed groups | **207** | plugins enabled via `config.toml` | **5** (`codex_app`, `cua_repl`, `figma`, `heygen`, `higgsfield`) | 6,315 | ❌ No - manual copy |
-| <img src="assets/icons/opencode.svg" width="14" alt=""> **OpenCode** | - | **128** folders (143 SKILL.md files) | 27 agents · 85 commands | configured in `opencode.json` (not exported) | 5,323 | ❌ No - manual copy |
-| <img src="assets/icons/google.svg" width="14" alt=""> **Antigravity / IDE** | 1 plugin (`best-all-skills`) | **820** | 3 workflow examples | **26** (example config) | 7,606 | ⚠️ Plugin folder format |
-| **Total** | | | | | **91,088** | |
+| <img src="assets/icons/openai-white.svg" width="14" alt=""> **ChatGPT / Codex** | 22 ports + ECC + 3 OpenAI-managed groups | **1,381** | plugins enabled via `config.toml` | **5** (`codex_app`, `cua_repl`, `figma`, `heygen`, `higgsfield`) | 11,602 | ❌ No - manual copy |
+| <img src="assets/icons/opencode.svg" width="14" alt=""> **OpenCode** | ECC plugin | **415** folders (430 SKILL.md) | 27 agents · 102 commands · prompts, tools, instructions | configured in `opencode.json` (not exported) | 6,015 | ❌ No - manual copy |
+| <img src="assets/icons/google.svg" width="14" alt=""> **Antigravity / IDE** | 2 plugins (`best-all-skills`, `ecc`) | **820** in best-all-skills (837 SKILL.md) | 3 workflow examples · `GEMINI.md` | **26** (example config) | 7,748 | ⚠️ Plugin folder format |
+| **Total** | | | | | **97,209** | |
 
 ## Or Do It Yourself
 
